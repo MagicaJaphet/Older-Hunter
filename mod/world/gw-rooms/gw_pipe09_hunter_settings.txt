@@ -1,0 +1,4 @@
+Palette: 11
+Effects: Darkness-0.6086956-30-30, SilenceWater-0.2065217-40-40, WaterViscosity-1-50-50, DirtyWater-1-60-60, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><678.4952><519.8><0.5><0.5891304, OMNI><so_wat-tubwater.ogg><555.5504><323.012><0.3478261><0.1, 
+FadePalette: 35, 0.6847826

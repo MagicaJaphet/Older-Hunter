@@ -1,0 +1,8 @@
+Template: NONE
+CeilingDrips: 0.75
+Clouds: 1
+Palette: 10
+EffectColorB: 21
+Effects: BrokenZeroG-0.01086957-20-20, Fog-0.5326087-30-30, 
+AmbientSounds: OMNI><so_sfx-deeplake.ogg><591.5511><556.9791><0.4565217><1, OMNI><msc-lowgroans.ogg><703.0528><234.2832><0.1956522><1, OMNI><am_rain-rumbles.ogg><708.6153><385.8365><0.5><1, 
+FadePalette: 34, 0.2282609

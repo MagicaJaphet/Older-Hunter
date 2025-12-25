@@ -1,0 +1,12 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.6847826
+Clouds: 1
+Grime: 0
+Palette: 23
+EffectColorA: 3
+Effects: BrokenZeroG-0.01086957-20-20, SilenceWater-0.6739131-30-30, LightBurn-0.09782609-40-40, Contrast-0.01086957-50-50, Darkness-0.5217391-60-60, 
+PlacedObjects: LightFixture><485.0499><1389.001><RedLight~17.32051~-10~0, LightFixture><421.9999><936.9998><RedLight~17.32051~-10~0, LightFixture><320.0204><976.0444><RedLight~17.32051~-10~61, LightFixture><372><397><RedSubmersible~17.32051~-10~61, LightSource><275.3215><1206.34><0.3153395~Environment~-568~103~50~86.60254~0~0~None~0~0, LightSource><600.0755><1668.033><0.2283829~Environment~-355~41~50~86.60254~0~0~None~0~0, LightFixture><552.9807><1789.027><RedLight~-450.6795~-9~61, LightFixture><211.0533><1909.981><RedLight~17.32051~-10~0, 
+AmbientSounds: SPOT><SO_WAT-OpenFlow.ogg><680.0139><399.8005><0.326087><1><391.0138><1712.801><-98.35535><-36.35535><0><1, OMNI><waterGurgleLOOP1.wav><205.6502><149.8267><0.5><1, OMNI><SO_WAT-ProperDrips.ogg><273.6857><360.3244><0.5><1, OMNI><AM_IND-ElectricHum02.ogg><313.9052><452.1238><0.2391304><0.7847826, OMNI><AM_RAIN-QuietThunder.ogg><90.05969><424.8114><0.5><1, OMNI><AM_IND-SuperStructure.ogg><756.5084><493.9498><0.3152174><1, 
+FadePalette: 21, 0.6847826, 0.3695652, 0.3695652
+MorePalette0: 10, 0.25, 0.25, 0.25

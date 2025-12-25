@@ -1,0 +1,3 @@
+[MERGE]
+PlacedObjects: LightFixture><339.3328><618.7233><RedLight~17.32051~-10~52, LightFixture><152.6208><476.8873><RedLight~17.32051~-10~31, LightFixture><921.7755><580.1368><RedLight~17.32051~-10~92, LightFixture><902.9099><296.215><RedLight~17.32051~-10~94, LightSource><667.7562><565.2078><1~Environment~-552~-154~50~86.60254~1~0~None~0~0, , 
+[ENDMERGE]

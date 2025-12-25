@@ -1,0 +1,16 @@
+Template: NONE
+DangerType: Flood
+WaveSpeed: 0.4992439
+WaveLength: 0.9996219
+WaveAmplitude: 0.04815428
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 1
+Palette: 27
+EffectColorA: 2
+EffectColorB: 0
+Effects: BrokenZeroG-0.05434782-20-20, Contrast-0.01086957-30-30, SilenceWater-0.3586957-40-40, HeatWave-0.3913043-50-50, 
+PlacedObjects: LightFixture><416.7296><1919.198><RedLight~17.32051~-10~0, LightFixture><841><1880><RedLight~17.32051~-10~96, LightFixture><764.009><1840.928><RedLight~17.32051~-10~0, LightFixture><376.0001><2302><RedLight~17.32051~-10~0, LightFixture><928.4457><2078.599><RedLight~17.32051~-10~0, LightFixture><1224><1962><RedLight~17.32051~-10~96, LightFixture><1486.922><2019.889><RedLight~17.32051~-10~96, LightFixture><519><1217><RedSubmersible~17.32051~-10~96, LightFixture><425><1049><RedSubmersible~17.32051~-10~0, LightFixture><347><1292><RedSubmersible~17.32051~-10~0, LightFixture><780><1177><RedSubmersible~17.32051~-10~0, LightFixture><813><1003><RedSubmersible~17.32051~-10~0, Hazer><513.4382><1695.403><0~0~7~10, Hazer><500.399><1783.117><0~0~7~10, Hazer><389.5232><1699.304><0~0~7~10, 
+AmbientSounds: OMNI><SO_WAT-MoreDrips.ogg><717.37><412.152><0.5><1, OMNI><SO_SFX-BlackWidow2.ogg><712.2244><507.4484><0.2282609><1, OMNI><SO_SFX-LakeBottom.ogg><498.1939><569.308><0.5><1, OMNI><rwtw_ar_dripworks.ogg><417.949><142.7304><0.2826087><1.215217, 
+FadePalette: 10, 0.7717391, 0.7717391, 0.7717391, 0.7717391
+MorePalette0: 26, 0.2173913, 0.2173913, 0.2173913, 0.2173913

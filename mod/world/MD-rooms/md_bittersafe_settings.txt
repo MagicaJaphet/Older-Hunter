@@ -1,0 +1,10 @@
+Template: NONE
+DangerType: Flood
+Clouds: 1
+BkgDroneVolume: 0
+Palette: 32
+EffectColorA: 11
+Effects: Bloom-0.1630435-20-20, BrokenZeroG-0.2391304-30-30, 
+PlacedObjects: LightSource><285.2063><471.1952><0.1956522~Environment~-725~-184~-3.999969~-104.3975~0~0~None~0~0, LightSource><275.9999><476><0.07608695~Environment~-214~-75~-3.999969~-104.3975~0~1~None~0~0, LightFixture><663.4351><394.9243><RedLight~17.32051~-10~1, LightFixture><553.9999><69.00002><RedLight~17.32051~-10~1, DangleFruit><363.8436><506.6252><0~0~2~3, DangleFruit><396.9999><491><0~0~2~3, DangleFruit><421.9999><505><0~0~2~3, DangleFruit><340.7538><500.2607><0~0~2~3, 
+AmbientSounds: OMNI><AM_RAIN-QuietThunder.ogg><254.0854><365.1364><0.3369565><1, OMNI><AM_SUB-BlankState.ogg><113.0677><481.8323><0.4782609><1, OMNI><AM_IND-SuperStructure.ogg><96.3653><189.9134><0.2173913><1, 
+FadePalette: 10, 0.7391304

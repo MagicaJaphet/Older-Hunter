@@ -1,0 +1,16 @@
+Template: NONE
+DangerType: Flood
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0.04828316
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 1
+BkgDroneVolume: 0.01739137
+Palette: 42
+EffectColorA: 2
+EffectColorB: 21
+Effects: LightBurn-0.2282609-20-20, Bloom-0.1847826-30-30, 
+PlacedObjects: LightFixture><1382.05><590.491><RedLight~17.32051~-10~0, LightFixture><262.2111><344.8038><RedLight~17.32051~-10~5, LightFixture><945.564><373.4266><RedLight~17.32051~-10~63, CustomDecal><1063.646><115.6363><-6~455~911~440~982~-14~0~0~0.2826087~1~0.4891304~scavmark ms_scavtrader~0.4347826~0.1304348~0.4347826~0.1304348~0.4347826~0.1304348~0.4347826~0.1304348, SteamPipe><1419.689><369.8097><-53~73, SteamPipe><1167.165><333.0691><-32~82, SteamPipe><1101.425><317.9354><0~100, SteamPipe><660.2747><375.3012><75~57, SteamPipe><687.8798><330.6522><50~83, 
+AmbientSounds: OMNI><SO_WAT-LilDrips.ogg><703.2534><430.55><0.5><1, SPOT><MSC-UnrelentingBreakage.ogg><704.7849><190.1969><0.1630435><0.9217392><1283.785><781.1969><-35.35534><-35.35534><0><1, OMNI><MSC-ShadowGully.ogg><356.6762><337.0641><0.2282609><1.058696, OMNI><AM_RAIN-MehThunder.ogg><81.64093><493.8324><0.5><1, SPOT><SO_IND-HVAC.ogg><706.3434><327.0731><0.3369565><0.8630434><1858.343><503.0731><-63.35535><-110.3553><0><0.328261, 
+FadePalette: 33, 0.8043478, 0.8043478

@@ -1,0 +1,10 @@
+Template: NONE
+CeilingDrips: 1
+Clouds: 1
+Grime: 0.7282609
+Palette: 10
+EffectColorB: 21
+Effects: BrokenZeroG-0.01086957-20-20, Fog-0.5760869-26-66, LightRain-0.3369565-26-97, GreenSparks-0.5652174-263-279, FireFlies-0-118-136, BkgOnlyLightning-1-66-102, ExtraLoudThunder-0.6956522-348-63, 
+AmbientSounds: OMNI><so_wat-rainishdrips.ogg><711.5123><370.9496><1><1, OMNI><msc-lowgroans.ogg><710.7104><239.6961><0.2934783><1, OMNI><msc-shadowgully.ogg><733.4439><170.5491><0.5><1, OMNI><am_rain-mehthunder.ogg><611.6238><298.3448><0.7173913><1, OMNI><am_rain-rumbles.ogg><744.0903><461.1205><0.5><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_99 - lost firefly<eA>vol<eB>0.2565215<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>123.913<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>1<eA>stopAtGate<eB>1<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>944.5815<tB>529.8578<tA>fireChance<tB>1<tA>entrance<tB>1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>658.4838<tB>360.6178<tA>handlePos<tB>-148.3553<tB>-96.35535, 
+FadePalette: 34, 0.2065217, 0.2065217, 0.2065217

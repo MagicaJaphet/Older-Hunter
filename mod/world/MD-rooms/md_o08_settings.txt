@@ -1,0 +1,14 @@
+Template: NONE
+DangerType: FloodAndRain
+RainIntensity: 0.8478261
+RumbleIntensity: 0.3043478
+Clouds: 1
+Grime: 0.2282609
+Palette: 10
+EffectColorA: 18
+EffectColorB: 14
+Effects: BrokenZeroG-0.2826087-20-20, ZeroG-0.7282609-10-112, FireFlies-0.1413043-229-76, LightBurn-0.1086956-277-153, 
+PlacedObjects: LightSource><1536.49><316.738><0.5163886~EffectColor1~-217~104~50~86.60254~1~0~None~0~0, LightSource><1536.044><314.2192><0.2155583~EffectColor2~-616~68~-91~207.6025~1~0~None~0~0, ZapCoil><1140.594><83.12448><43~218, LightFixture><1171.201><210.2321><ZapCoilLight~17.32051~-10~34, LightSource><258.1416><647.9064><0.2282609~Environment~-454~8~-228~-322.3975~0~0~None~0~0, LightFixture><501.0535><233.2281><RedLight~17.32051~-10~6, LightSource><947.1498><1255.469><0.07103298~Environment~-540~16~-515~-142.3975~1~0~None~0~0, LightSource><1764.416><1253.313><0.0854532~Environment~-511~17~-503.9395~-156.4152~1~0~None~0~0, ZapCoil><925.8517><1274.769><248~32, LightFixture><1051.373><1289.616><ZapCoilLight~17.32051~-10~41, LightFixture><1816.706><970.5456><RedLight~17.32051~-10~9, LightFixture><1518.932><1321.835><RedLight~17.32051~-10~74, LightFixture><297.1233><978.8425><RedLight~17.32051~-10~13, LightSource><298.9972><1349.13><0.2173916~White~272~-66~-185.6135~-204.536~0~0~None~0~0, 
+AmbientSounds: OMNI><AM_IND-DeepHum.ogg><714.3822><311.3383><0.5><1, OMNI><AM_IND-SuperStructure.ogg><743.6574><491.3227><0.2391304><0.8826087, OMNI><AM_RAIN-MehThunder.ogg><712.3113><159.4404><0.326087><0.9021739, OMNI><so_wat-moredrips.ogg><688.8076><253.0548><0.5><1, SPOT><SO_IND-Survey.ogg><697.3939><250.6111><0.5><1><299.8384><1356.333><25.64465><-552.3553><0><0.654348, 
+FadePalette: 23, 0.2065217, 0.2065217, 0.2065217, 0.2065217
+MorePalette0: 33, 0.1086956, 0.09782609, 0.09782609, 0.09782609

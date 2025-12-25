@@ -1,0 +1,8 @@
+Template: NONE
+Clouds: 1
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 32
+Effects: BrokenZeroG-0.1195652-20-20, Contrast-0.02173913-30-30, 
+AmbientSounds: OMNI><AM_RAIN-QuietThunder.ogg><710.9395><328.6859><0.3478261><1, OMNI><AM_IND-SuperStructure.ogg><710.1567><490.8742><0.1413043><0.9413043, 
+FadePalette: 21, 0.2608696

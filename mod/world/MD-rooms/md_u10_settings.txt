@@ -1,0 +1,9 @@
+Template: NONE
+CeilingDrips: 0.8260869
+Clouds: 1
+Palette: 10
+EffectColorB: 21
+Effects: BrokenZeroG-0.01086957-20-20, GreenSparks-0.1413043-30-30, Fog-0.1847826-40-40, Contrast-0.02173913-50-50, 
+PlacedObjects: LightSource><693.1969><1352.312><0.1638137~White~-330~-61~-718~-203.3975~1~0~None~0~0, LightFixture><1461.696><1088.959><RedLight~17.32051~-10~61, LightSource><1701.045><1211.267><0.08695652~White~-360~83~50~86.60254~1~0~None~0~0, LightFixture><1439><1367><RedLight~17.32051~-10~61, LightFixture><64.03168><1270.076><RedLight~17.32051~-10~61, 
+AmbientSounds: OMNI><AM_IND-Midsex03.ogg><127.0983><226.0759><0.2826087><1, OMNI><AM_RAIN-Rumbles.ogg><691.05><291.9981><0.4021739><1, OMNI><AM_IND-SuperStructure.ogg><715.9252><491.6855><0.25><1, OMNI><SO_WAT-LilDrips.ogg><687.5103><432.0503><0.5><1, SPOT><MSC-RitualMetal.ogg><624.4099><100.9285><0.1413043><1.352174><1858.33><1205.924><-146.3553><-48.35535><0><0.5891306, 
+FadePalette: 35, 0.326087, 0.326087

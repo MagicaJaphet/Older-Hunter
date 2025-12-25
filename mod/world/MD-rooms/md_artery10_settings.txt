@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.8260869
+RainIntensity: 0
+RumbleIntensity: 0.2173913
+Clouds: 1
+RandomItemSpearChance: 0.4826086
+Palette: 10
+Effects: BrokenZeroG-0.1195652-458-575, Desaturation-0.4782609-755-487, Contrast-0.02173913-734-575, HeatWave-0.07608695-468-653, WaterFluxRumble-0.3043478-20-20, WaterFluxFrequency-0.04347826-27-63, WaterFluxMinLevel-0.173913-258-168, WaterFluxSpeed-0.2282609-297-40, WaterFluxMinDelay-0.06521739-235-104, WaterFluxMaxLevel-0.2391304-44-105, 
+PlacedObjects: LightFixture><429.054><388.0398><RedSubmersible~17.32051~-10~0, LightFixture><260><93><RedSubmersible~17.32051~-10~0, LightFixture><164><530><RedSubmersible~17.32051~-10~61, LightFixture><588.4255><1734.182><RedSubmersible~17.32051~-10~93, LightFixture><281.6616><1817.327><RedSubmersible~17.32051~-10~0, LightFixture><684.8932><1262.331><RedLight~17.32051~-10~46, LightFixture><167.8615><1138.916><RedLight~17.32051~-10~2, SteamPipe><282.1306><2049.911><57~68, WallSteamer><165.0655><1742.328><67~-51, SteamPipe><526.9277><2223.159><-45~-48, WallSteamer><625.0001><1753><-2~-61, WallSteamer><435.0001><1649><14~-60, WallSteamer><324><2654><14~-60, WallSteamer><523><2374><-91~-44, WallSteamer><742><2768><-38~-80, WallSteamer><148><2921><19~-71, LightFixture><23><2801><RedLight~17.32051~-10~0, LightFixture><151><2637><RedLight~17.32051~-10~0, LightFixture><776><2486><RedLight~17.32051~-10~61, PlayerPushback><140.3432><176.3554><0~100, CGDrySpot><70.96869><1885.949><-63.00287~-138.2092~225^99~False~Offset, 
+AmbientSounds: OMNI><so_wat-moredrips.ogg><705.5677><249.8118><0.5869565><1, OMNI><so_sfx-underwatersub.ogg><749.8492><327.8264><0.2934783><1, SPOT><so_ind-noisemech.ogg><748.0715><-111.0632><0.3369565><1><406.7803><2999.77><-44.35535><-92.35535><0><1, SPOT><so_ind-heatduct.ogg><715.9614><189.0538><0.3152174><1><425.5361><165.539><-182.3553><-17.35535><0><0.7956523, SPOT><so_sfx-blackwidow2.ogg><722.1914><339.192><0.5><1><430.7661><113.6773><-214.3553><-47.35535><0><0.9586958, 
+FadePalette: 26, 0.3152174, 0.2608696, 0.2065217, 0.173913
+MorePalette0: 35, 0.3369565, 0.2391304, 0.1521739, 0.06521739

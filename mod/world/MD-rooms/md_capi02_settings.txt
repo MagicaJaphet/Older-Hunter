@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: Flood
+Clouds: 1
+Palette: 10
+EffectColorA: 18
+EffectColorB: 0
+Effects: Contrast-0-20-20, SilenceWater-0.1630435-30-30, HeatWave-0.1847826-40-40, BrokenZeroG-0.4782609-47-100, ZeroG-0.3804348-32-107, 
+PlacedObjects: LightFixture><409.0692><882.4379><RedSubmersible~17.32051~-10~0, LightFixture><493.1443><676.6388><RedSubmersible~-169.6795~-59~0, LightFixture><687.9385><805.9332><RedSubmersible~17.32051~-10~78, LightFixture><1051.879><928.1532><RedSubmersible~17.32051~-10~0, LightFixture><1490.63><929.6602><RedSubmersible~17.32051~-10~0, LightFixture><1491.872><1025.096><RedLight~17.32051~-10~0, LightFixture><1493.284><385.553><RedSubmersible~17.32051~-10~33, LightFixture><1846.829><607.1467><RedSubmersible~17.32051~-10~0, MSArteryPush><1774.589><701.7031><-1~77, MSArteryPush><1773><827.0002><-1~77, MSArteryPush><1775.116><550.5035><-1~77, MSArteryPush><1682><381.9999><71~13, MSArteryPush><1482.314><456.4474><3~-50, MSArteryPush><1595><385.9999><76~1, MSArteryPush><1421><685.0001><37~-113, 
+AmbientSounds: OMNI><SO_SFX-BlackWidow2.ogg><719.0585><160.1913><0.5><1, OMNI><SO_SFX-Heartbeat1.ogg><563.6553><581.5739><0.5434783><0.3934783, OMNI><SO_SFX-Heartbeat2.ogg><728.1996><479.988><0.4130435><0.5695652, OMNI><waterGurgleLOOP2.wav><733.1132><339.1041><0.2934783><0.8630434, 
+FadePalette: 27, 0.1521739, 0.1413043, 0.173913
+MorePalette0: 45, 0.1521739, 0.1630435, 0.1956522

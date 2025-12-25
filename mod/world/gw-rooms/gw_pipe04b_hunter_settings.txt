@@ -1,0 +1,4 @@
+Palette: 11
+Effects: Darkness-0.4782609-30-30, 
+AmbientSounds: SPOT><SO_WAT-OpenFlow.ogg><713.8199><492.4374><1><1><505.8199><371.4374><-116.3553><-38.35535><0><0.1, 
+FadePalette: 35, 0.6086956

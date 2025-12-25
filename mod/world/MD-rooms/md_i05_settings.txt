@@ -1,0 +1,14 @@
+Template: NONE
+DangerType: Flood
+RainIntensity: 0.173913
+RumbleIntensity: 0.1630435
+Clouds: 0
+Grime: 1
+Palette: 10
+EffectColorA: 19
+EffectColorB: 2
+Effects: Contrast-0.01086957-20-20, BrokenZeroG-0.0326087-30-104, LightBurn-1-21-129, 
+PlacedObjects: LightSource><498.9484><1894.491><0.1086903~Environment~-778~163~-466~136.6025~1~0~None~0~0, LightSource><1074.911><1057.18><0.1985487~EffectColor1~-1434~252~50~86.60254~1~0~None~0~0, 
+AmbientSounds: OMNI><so_sfx-deeplake.ogg><709.3679><567.8385><0.2608696><1.019565, OMNI><AM_IND-DeepHum.ogg><684.8157><184.9389><0.4565217><1, OMNI><AM_RAIN-Rumbles.ogg><727.4901><461.3002><0.2934783><1, SPOT><RWTW_AmbDrips_04.ogg><710.9487><385.0224><0.5><1><533.9557><1785.275><-327.3553><-126.3553><0><0.3065219, SPOT><so_wat-splashes.ogg><602.2692><491.4491><0.5><1><424.7345><1735.586><-82.35535><-78.35535><0><1, SPOT><so_wat-splashes.ogg><546.8857><531.397><0.5><1><775.8856><1740.396><-95.35535><-79.35535><0><0.2304349, 
+FadePalette: 25, 0.08695652, 0.3586957, 0.3586957
+MorePalette0: 0, 0, 0, 0

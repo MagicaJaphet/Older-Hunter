@@ -1,0 +1,10 @@
+Template: NONE
+Clouds: 0.9673913
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 32
+EffectColorA: 19
+EffectColorB: 2
+Effects: BrokenZeroG-0.06521739-20-20, LightBurn-0.2173913-30-30, 
+AmbientSounds: SPOT><AM_IND-Welder.ogg><741.3605><368.3567><0.3695652><0.2369565><221.3605><468.3567><-35.35534><-35.35534><0><0.404348, SPOT><AM_NAT-ForestRain.ogg><723.4465><355.5573><0.5><1><486.67><170.7537><-35.35534><-35.35534><0><0.3826088, OMNI><AM_RAIN-RollingThunder.ogg><711.3791><310.9093><0.2282609><1, 
+FadePalette: 21, 0.05434782

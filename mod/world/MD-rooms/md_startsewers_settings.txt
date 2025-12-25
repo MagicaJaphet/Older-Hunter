@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 0.7717391
+Clouds: 0.9130435
+BkgDroneVolume: 0.1478262
+BkgDroneNoThreatVolume: 0.5652174
+Palette: 42
+EffectColorB: 17
+Effects: BrokenZeroG-0.1630435-20-20, Fog-0.3478261-12-58, Darkness-0.1847826-30-30, 
+PlacedObjects: LightFixture><3117.557><499.7029><RedLight~17.32051~-10~45, LightFixture><1912.176><524.7371><RedLight~17.32051~-10~48, LightFixture><2322.036><560.3598><RedLight~17.32051~-10~36, LightFixture><936.4614><340.7337><RedLight~17.32051~-10~12, LightFixture><1654.897><457.604><RedLight~17.32051~-10~72, NoSpearStickZone><2850.094><156.5193><0~100, 
+AmbientSounds: OMNI><so_wat-moredrips.ogg><680.559><214.8092><0.5><1, OMNI><so_wat-rainishdrips.ogg><226.0175><305.9492><0.25><1, OMNI><AM_ENV-LightWind.ogg><64.43481><146.0765><0.2282609><0.8434783, SPOT><so_ind-fridge.ogg><584.6423><80.9185><0.2065217><1><2904.021><83.69772><-35.35534><-35.35534><0><1, OMNI><rwtw_ar_dripworks.ogg><227.9138><379.6352><0.173913><1, SPOT><am_rain-mehthunder.ogg><716.9467><156.2865><0.5><1><2262.946><719.2866><-168.3553><-215.3553><0><1, OMNI><SO_SFX-LakeBottom.ogg><697.4489><562.7708><0.1195652><1, SPOT><SO_IND-Fridge.ogg><722.9479><366.9709><0.3913043><1><1086.948><523.9709><-35.35534><-35.35534><0><1, 
+FadePalette: 33, 0.7717391, 0.75, 0.7391304, 0.7173913
+WetTerrain: OFF

@@ -1,0 +1,8 @@
+Template: NONE
+Clouds: 1
+Palette: 10
+EffectColorB: 21
+Effects: Darkness-0.7934783-20-20, Fog-0.4782609-17-89, 
+AmbientSounds: OMNI><AM_IND-ElectricHum01.ogg><639.8494><336.9236><0.3152174><0.8043478, OMNI><AM_ENV-LightWind.ogg><700.2255><516.4485><0><0.4717391, OMNI><so_sfx-underwatersub.ogg><495.6013><574.1337><0.5><1, 
+FadePalette: 32, 0.3478261
+MorePalette0: 0, 0.3043478

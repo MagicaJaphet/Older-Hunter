@@ -1,0 +1,12 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 0.6630435
+Clouds: 0.9130435
+WaterReflectionAlpha: 0.2934783
+Palette: 10
+EffectColorA: 18
+EffectColorB: 21
+Effects: BrokenZeroG-0.01086957-20-20, LightBurn-0.1304348-287-15, LightRain-0.4021739-24-122, BkgOnlyLightning-0.3043478-95-83, GreenSparks-0.1956522-591-510, DenseFog-0.25-106-101, Contrast-0.0326087-30-30, 
+PlacedObjects: LightFixture><3438.585><784.431><RedSubmersible~17.32051~-10~98, LightSource><3808.919><1457.701><0.1086956~White~-421~14~-524.9324~-60.39948~1~0~None~0~0, LightBeam><4130.831><1157.361><-365~289~-6~503~131~410~-576~30~0.3782607~0~0~1~None~0~0, 
+AmbientSounds: OMNI><Deep Weird Wind.wav><642.9299><561.3374><0.1413043><0.9804348, OMNI><MSC-HeavyCreaking.ogg><687.8542><231.8293><0.2173913><1, OMNI><AM_RAIN-RollingThunder.ogg><730.4014><86.076><0.5><1, SPOT><SO_WAT-ProperDrips.ogg><454.9498><340.5078><0.5434783><1><3501.951><1250.508><-272.3553><-46.35535><0><0.328261, OMNI><SO_SFX-Corrosion.ogg><222.0238><439.5514><0.2282609><1.293478, OMNI><RWTW_LightRain_LOOP.ogg><313.2048><261.5552><0.2391304><1, 
+FadePalette: 34, 0.4891304, 0.4891304, 0.4891304, 0.4891304, 0.4891304

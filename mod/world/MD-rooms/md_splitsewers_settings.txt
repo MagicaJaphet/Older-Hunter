@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 0.6304348
+Clouds: 1
+Palette: 42
+EffectColorA: 11
+EffectColorB: 19
+Effects: Fog-0.3586957-20-20, LightRain-0.3913043-30-30, 
+PlacedObjects: LightSource><806.2054><2377.74><0.07608695~EffectColor1~-317~-193~-13~-260.3975~0~1~None~0~0, LightSource><3017.571><2248.063><0.5978261~EffectColor2~-590~-85~-842~-102.3975~1~0~None~0~0, LightFixture><1440.703><1381.306><RedLight~17.32051~-10~0, LightFixture><1930.214><1126.697><RedLight~17.32051~-10~97, LightFixture><676.121><1127.097><RedLight~17.32051~-10~54, LightFixture><87.33078><1267.643><RedLight~17.32051~-10~7, LightFixture><324.2125><638.8149><RedLight~17.32051~-10~35, LightFixture><599.3011><516.7288><RedLight~17.32051~-10~53, LightFixture><1477.686><492.4955><RedLight~17.32051~-10~44, LightFixture><2468.097><684.7386><RedLight~17.32051~-10~29, LightFixture><2148.135><318.8985><RedLight~17.32051~-10~24, LightFixture><2965.779><267.448><RedLight~17.32051~-10~98, LightSource><2206.112><473.8558><0.08695652~EffectColor1~0~100~50~86.60254~0~1~None~0~0, LightFixture><372.6908><396.0599><RedLight~17.32051~-10~51, SeedCob><1518.691><2205.56><0~0~7~10, DeadSeedCob><1485.305><2239.294><, DeadSeedCob><1436.255><2184.55><, DeadSeedCob><1579.841><2189.379><, 
+AmbientSounds: OMNI><MSC-MetalVariety.ogg><137.7612><412.6997><0.1304348><1, OMNI><MSC-ShadowGully.ogg><141.0909><284.9282><0.3043478><1.097826, OMNI><AM_RAIN-QuietThunder.ogg><723.4277><327.0635><0.5><1, SPOT><AM_RAIN-Rumbles.ogg><488.1942><537.9522><0.4891304><1><1170.194><2401.953><-35.35534><-35.35534><0><1, SPOT><AM_RAIN-Rumbles.ogg><721.1492><296.6727><0.5><1><337.1491><2346.672><-92.35535><-95.35535><0><1, SPOT><SO_WAT-Splashes.ogg><700.3821><325.5999><0.5><1><628.3821><891.5999><-35.35534><-35.35534><0><0.7630436, SPOT><SO_WAT-Splashes.ogg><725.1532><324.8714><0.3478261><1><2754.153><338.8714><-34.35535><-77.35535><0><0.4369566, 
+FadePalette: 33, 0.6739131, 0.6739131, 0.6956522, 0.6956522, 0.6956522, 0.7608696, 0.7608696, 0.7608696

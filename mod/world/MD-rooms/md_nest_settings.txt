@@ -1,0 +1,9 @@
+Template: NONE
+CeilingDrips: 0.05434782
+Clouds: 1
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 32
+Effects: BrokenZeroG-0.01086957-20-20, Darkness-0.25-30-30, 
+AmbientSounds: OMNI><SO_IND-Humm.ogg><719.6266><518.1548><0.2717391><1, OMNI><AM_RAIN-QuietThunder.ogg><458.9426><496.5539><0.3804348><1, 
+FadePalette: 42, 0.4021739

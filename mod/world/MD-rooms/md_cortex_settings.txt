@@ -1,0 +1,20 @@
+Template: NONE
+DangerType: FloodAndRain
+CeilingDrips: 1
+RainIntensity: 0.7173913
+RumbleIntensity: 0.7391304
+Clouds: 1
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+RandomItemDensity: 0.7608696
+RandomItemSpearChance: 0.7217391
+WaterReflectionAlpha: 0.25
+Palette: 23
+EffectColorA: 19
+EffectColorB: 1
+Effects: BrokenZeroG-0.4891304-20-20, ZeroG-0.8152174-23-77, SilenceWater-0.7282609-348-125, BkgOnlyLightning-0.4130435-783-306, GreenSparks-0.4673913-518-303, FireFlies-0.2173913-741-365, WaterDepth-0.1304348-765-427, ZeroGSpecks-0.2282609-286-16, SSSwarmers-0.01086957-940-264, Darkness-0.4565217-0-0, Contrast-0.08695652-30-30, 
+PlacedObjects: LightSource><609.5142><150.2792><1~EffectColor1~-717~81~-51.88971~272.2088~1~0~None~0~0, LightSource><1553.825><499.435><0.6541456~EffectColor1~-424~-154~50~86.60254~1~0~None~0.8043478~0, LightSource><1443.579><500.8503><0.2831925~Environment~-223~-63~-376.1559~-8.448547~1~0~None~0.6630435~0, LightFixture><2473.058><81.19327><RedLight~17.32051~-10~97, LightSource><2891.565><125.6553><0.4236517~EffectColor1~-234~69~50~86.60254~1~0~Flash~0.9456522~0, SteamPipe><1337.726><1025.052><87~41, WallSteamer><1138.38><1031.8><62~95, SteamPipe><1256.564><1034.676><-7~83, LightFixture><752.8126><1309.644><RedLight~17.32051~-10~27, LightFixture><689.1736><1310.85><RedLight~-286.6795~-12~52, LightFixture><1230.759><1164.882><RedLight~17.32051~-10~30, LightFixture><1498.336><869.2173><RedLight~17.32051~-10~34, LightFixture><1864.71><1088.807><RedLight~17.32051~-10~11, LightSource><1652.897><1290.331><0.3175474~EffectColor1~-289~-145~-58~-124.3975~1~0~None~0~0, WallMycelia><2434.725><102.6311><-80~85, WallMycelia><2964.827><569.6018><-86~4, WallMycelia><1673.6><154.4258><-94~105, WallMycelia><1338.583><155.3696><-125~104, WallMycelia><578.1965><284.7126><-74~120, WallMycelia><984.6997><125.2588><-120~107, WallMycelia><603.3501><1238.923><-101~114, WallMycelia><317.8081><1248.533><-147~85, LightFixture><2762.5><972.8571><RedLight~17.32051~-10~18, LightFixture><2314.431><1316.665><RedLight~17.32051~-10~97, LightSource><2488.626><1255.42><0.2934783~White~-243~-331~50~86.60254~1~0~None~0~0, LightFixture><2172.122><1339.097><RedLight~17.32051~-10~28, LightSource><3183.553><1279.051><1~Environment~189~-461~-613.3008~-141.2715~1~0~Fade~0.7173661~0, LightSource><1447.793><532.0439><0.3478261~Environment~-1280~411~-51.88971~272.2088~1~0~None~0~0, LightSource><1044.02><1332.704><0.2831925~Environment~-638~-725~-535.1559~-278.4485~1~0~None~0.6630435~0, LightSource><2965.032><482.3982><0.3478265~Environment~-1212~-17~-51.88971~272.2088~1~0~None~0~0, WallMycelia><2911.995><1146.726><-214~79, CoralNeuron><818.3054><447.1673><432~259, CoralNeuron><2605.933><681.8321><-248~-208, CoralStem><2418.635><1257.351><-1~-275, CoralStem><826.7><1338.998><-4~-275, 
+AmbientSounds: OMNI><so_sfx-underwatersub.ogg><724.4428><475.0531><0.5><1, OMNI><so_sfx-blackwidow2.ogg><724.0287><373.5521><0.1630435><1, OMNI><so_ind-noisemech.ogg><701.0215><247.5512><0.1304348><1, OMNI><msc-lowgroans.ogg><703.8027><144.0331><0.2173913><1, OMNI><am_rain-quietthunder.ogg><613.655><590.176><0.5108696><1, OMNI><SO_IND-Survey.ogg><358.6933><378.3015><0><0.9217392, OMNI><rwtw_ar_barkingdevice.ogg><140.8166><161.0797><0.2608696><0.2565218, 
+FadePalette: 26, 0.423913, 0.423913, 0.423913, 0.423913, 0.423913, 0.423913
+MorePalette0: 10, 0, 0, 0, 0, 0, 0
+BackgroundOffset: 0,543.4781

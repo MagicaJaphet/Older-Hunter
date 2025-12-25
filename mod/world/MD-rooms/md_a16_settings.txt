@@ -1,0 +1,14 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0.7065217
+Clouds: 1
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 23
+EffectColorA: 2
+Effects: BrokenZeroG-0.1413043-20-20, Contrast-0.02173913-30-30, LightBurn-1-40-40, 
+PlacedObjects: LightFixture><350.0507><495.2322><RedLight~17.32051~-10~8, LightFixture><72.3974><267.2297><RedLight~17.32051~-10~8, LightFixture><761.9999><485><RedLight~17.32051~-10~8, LightFixture><814.6742><125.6916><RedLight~17.32051~-10~8, WallMycelia><179.8025><138.3664><-189~116, CoralStem><73.16302><67.31865><0~100, CoralStem><311.0001><59.99998><0~100, 
+AmbientSounds: OMNI><AM_IND-Midsex01.ogg><741.6287><158.3469><0.2173913><1, OMNI><AM_IND-DeepHum.ogg><326.6914><41.19196><0.5><1, OMNI><AM_RAIN-QuietThunder.ogg><718.9812><320.6991><0.326087><1, OMNI><MSC-HeavyCreaking.ogg><715.1823><309.0618><0.1413043><1.371739, 
+FadePalette: 35, 0.1630435
+MorePalette0: 21, 0.1304348

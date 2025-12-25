@@ -1,0 +1,15 @@
+Template: NONE
+CeilingDrips: 1
+WaveSpeed: 1
+WaveAmplitude: 0.06521739
+SecondWaveAmplitude: 0
+Clouds: 1
+Grime: 0.6413044
+RandomItemDensity: 0.4782609
+WaterReflectionAlpha: 0.5217391
+Palette: 10
+EffectColorB: 21
+Effects: BrokenZeroG-0.01086957-20-20, Fog-0.4021739-316-265, LightBurn-0-13-103, FireFlies-0.1521739-466-437, BkgOnlyLightning-1-116-76, ExtraLoudThunder-0.4021739-270-168, LightRain-0.2282609-475-509, HeavyRain-0-234-96, Contrast-0.01086957-30-30, 
+PlacedObjects: ExitSymbolHidden><1494.316><456.1899><, 
+AmbientSounds: OMNI><AM_ENV-CityTone.ogg><619.0582><546.5568><0.5><0.9413043, OMNI><so_wat-rainishdrips.ogg><699.6247><372.4063><0.5217391><1, OMNI><msc-lowgroans.ogg><708.4126><236.6799><0.2173913><1, OMNI><am_rain-rumbles.ogg><523.688><331.8181><0.5108696><1, SPOT><waterGurgleLOOP3.wav><754.8217><543.8406><0.6195652><1><1306.822><482.8405><-35.35534><-35.35534><0><0.3173914, SPOT><MSC-UnrelentingBreakage.ogg><722.8822><111.8499><0.3478261><1><1681.882><1387.849><-35.35534><-35.35534><0><0.2847827, 
+FadePalette: 34, 0.173913, 0.173913, 0.173913

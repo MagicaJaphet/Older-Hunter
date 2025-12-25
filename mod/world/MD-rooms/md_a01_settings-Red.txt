@@ -1,0 +1,18 @@
+Template: NONE
+DangerType: Flood
+RainIntensity: 0.1956522
+RumbleIntensity: 0.6304348
+WaveSpeed: 0.5002556
+WaveLength: 0.9998721
+WaveAmplitude: 0.0006214406
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 1
+Grime: 0.25
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 10
+Effects: BrokenZeroG-0.1956522-20-20, Desaturation-0.5326087-30-30, Contrast-0.01086957-40-40, 
+PlacedObjects: SuperStructureFuses><364.614><248.0856><109~122, LightFixture><311.803><132.9429><RedLight~17.3205~-10~68, LightFixture><415.569><593.085><RedLight~17.32051~-10~12, SteamPipe><569.0979><80.87987><39~8, LightFixture><333.7878><1192.946><RedLight~17.32051~-10~38, 
+AmbientSounds: OMNI><so_ind-noisemech.ogg><717.6942><277.7022><0><1, OMNI><msc-structurestrain.ogg><720.5776><165.4343><0><0.823913, OMNI><am_rain-rumbles.ogg><716.9328><388.0811><0.3913043><1, OMNI><so_ind-mechhum01.ogg><388.3909><440.8324><0.3913043><0.7847826, OMNI><MSC-LowGroans.ogg><767.1537><556.8719><0.2934783><1, 
+FadePalette: 29, 0.173913, 0.173913

@@ -1,0 +1,12 @@
+Template: NONE
+DangerType: Rain
+Clouds: 0.9565217
+BkgDroneVolume: 0.1695653
+BkgDroneNoThreatVolume: 0.4347826
+Palette: 15
+EffectColorA: 3
+EffectColorB: 21
+Effects: BrokenZeroG-0.02173913-20-20, LightRain-0.3152174-30-30, Fog-0.5-40-40, Contrast-0.01086957-50-50, 
+PlacedObjects: ColoredLightBeam><-143.2525><116.3597><-36~-126~190~-130~559~-70~33~197~0.9978263~0~0~0~None~0~0~EffectColor2~EffectColor2, DeadSeedCob><239.8054><252.2957><, SeedCob><198.945><203.7979><0~0~50~50, ColoredLightBeam><-177.0203><105.8403><-36~-126~190~-130~559~-70~33~197~0.9978263~0~0~0~None~0~0~EffectColor2~EffectColor2~EffectColor2, ColoredLightBeam><19.00032><99.99998><-36~-126~190~-130~559~-70~33~197~0.9978263~0~0~0~None~0~0~EffectColor2~EffectColor2~EffectColor2, ColoredLightBeam><-153.9999><115><-36~-126~190~-130~559~-70~33~197~0.9978263~0~0~0~None~0~0~EffectColor2~EffectColor2~EffectColor2~EffectColor2, 
+AmbientSounds: OMNI><so_wat-rainishdrips.ogg><693.5047><161.3><0.5><1, SPOT><so_wat-lildrips.ogg><698.1404><237.3925><0.5><1><409.1403><119.3923><-35.35534><-35.35534><0><0.4913045, SPOT><so_wat-lildrips.ogg><169.3203><238.0878><0.5><1><410.3203><1292.088><-35.35534><-35.35534><0><0.4695654, SPOT><so_wat-lildrips.ogg><357.6829><340.4192><0.5><1><413.683><2161.419><-35.35534><-35.35534><0><0.4152175, OMNI><so_sfx-coldnight.ogg><2.709656><409.3041><0.1413043><0.823913, OMNI><am_win-strongwnd2.ogg><748.5682><498.938><0.4021739><1, OMNI><am_rain-rumbles.ogg><395.0529><161.2839><0.3478261><1, 
+FadePalette: 33, 0.7282609, 0.8043478, 0.8043478

@@ -1,0 +1,22 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 1
+RainIntensity: 0.2608696
+RumbleIntensity: 0.6086956
+WaveSpeed: 0.4975772
+WaveLength: 0.9987886
+WaveAmplitude: 0.000458628
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.9239131
+Grime: 0.173913
+Palette: 12
+EffectColorA: 19
+EffectColorB: 21
+Effects: BrokenZeroG-0.2065217-826-538, Darkness-0-278-20, SkyAndLightBloom-0-265-317, LightRain-0.8152174-0-0, Fog-0.4782609-493-457, LightBurn-0.2826087-216-99, GreenSparks-0.4130435-0-0, BkgOnlyLightning-1-19-150, ExtraLoudThunder-0.1630435-677-373, 
+PlacedObjects: LightSource><328.4401><525.7892><0.694344~EffectColor1~468~-87~82.7543~-93.57416~1~0~None~0~0, DeadTokenStalk><784.942><317.0586><-50~-90, DeadTokenStalk><657.2564><310.1529><7~-57, DeadTokenStalk><926.9186><162.4328><-20~-53, DeadTokenStalk><581.0837><296.9648><38~-61, InsectGroup><970.1812><163.4914><-275~47~0~0~FireFly~0.3913043, 
+AmbientSounds: DIR><AM_ENV-WallHum.ogg><843.1067><591.8605><0.3804348><1><86.24143><0, SPOT><AM_IND-Utility03.ogg><657.1237><530.3449><0.3695652><1><475.1236><530.3449><151.6447><-95.35535><0><0.3717393, OMNI><AM_ENV-LushNight.ogg><644.9615><335.5537><0><1, SPOT><AM_ENV-LightWind.ogg><731.567><522.9193><0.5><1><509.567><317.9193><-195.3553><-127.3553><0><0.3065219, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>NA_04 - Silicon<eA>vol<eB>0.5065221<eA>prio<eB>0.4021739<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>6<eA>fadeIn<eB>130.4348<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>690.2886<tB>384.9462<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>530.2887<tB>298.9462<tA>handlePos<tB>669.6447<tB>-105.3553, Spot<tA>event<tB>StopMusicEvent<eA>songName<eB>na_43 - isolation<eA>prio<eB>1<eA>type<eB>AllSongs<eA>fadeOut<eB>200<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>301.9354<tB>356.425<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>1899.907<tB>322.375<tA>handlePos<tB>-35.35534<tB>-35.35534, 
+FadePalette: 10, 0.7282609, 0.6521739
+BackgroundOffset: 0,652.1738
+BackgroundType: atc_oe_spire

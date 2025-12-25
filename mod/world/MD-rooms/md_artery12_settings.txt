@@ -1,0 +1,14 @@
+Template: NONE
+DangerType: Flood
+WaveLength: 0
+SecondWaveLength: 0.1666667
+Clouds: 1
+BkgDroneVolume: 0.1152175
+RandomItemDensity: 0.6630435
+RandomItemSpearChance: 0.4173912
+WaterReflectionAlpha: 0.4782609
+Palette: 23
+Effects: BrokenZeroG-0.2608696-20-20, LightBurn-0.2826087-30-30, SilenceWater-0.8369565-40-40, 
+PlacedObjects: LightFixture><2356.711><579.3038><RedLight~17.32051~-10~72, LightFixture><2027.77><552><RedLight~17.32051~-10~72, LightFixture><1333.981><509.907><RedLight~17.32051~-10~72, LightFixture><887.9991><574.9989><RedLight~17.32051~-10~72, LightFixture><1795.342><245.6789><RedLight~17.32051~-10~72, LightFixture><2784><238><RedLight~17.32051~-10~72, LightFixture><2662.075><500.381><RedLight~17.32051~-10~72, LightFixture><3439><460.0061><RedLight~17.32051~-10~72, LightFixture><3125.594><526.9192><RedLight~17.32051~-10~72, LightFixture><3581.034><317.9952><RedLight~17.32051~-10~72, LightFixture><3776.001><611><RedLight~17.32051~-10~72, LightFixture><4072.496><238.5685><RedLight~17.32051~-10~72, LightFixture><4396.977><598.1484><RedLight~17.32051~-10~72, LightFixture><4819.999><399><RedLight~17.32051~-10~72, LightFixture><4673.999><245><RedLight~17.32051~-10~72, CoralNeuron><2346.282><206.427><31~78, WallMycelia><2357.503><281.3559><-64~35, WallMycelia><2242.406><190.3231><4~57, WallMycelia><2493.364><210.7393><-62~53, WallMycelia><1142.333><280.318><0~100, WallMycelia><1271.675><198.9039><-5~67, WallMycelia><996.6532><191.6622><31~61, WallMycelia><3558.019><217.9193><-48~105, WallMycelia><3597.853><516.5468><-200~83, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><106.0535><278.7127><0.1630435><0.8043478, OMNI><AM_RAIN-Rumbles.ogg><168.8482><433.1198><0.3695652><1, OMNI><SO_IND-HeatDuct.ogg><288.4797><201.949><0.3913043><1, DIR><MSC-HeavyCreaking.ogg><708.6873><307.6798><0.3369565><0.6086956><-1.091216><1, 
+FadePalette: 17, 0.4456522, 0.4456522, 0.4456522, 0.4456522, 0.4456522

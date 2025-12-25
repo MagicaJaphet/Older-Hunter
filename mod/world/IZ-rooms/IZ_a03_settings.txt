@@ -1,0 +1,12 @@
+Template: NONE
+CeilingDrips: 1
+Clouds: 1
+Grime: 1
+Palette: 10
+EffectColorB: 21
+Effects: BrokenZeroG-0.01086957-20-20, Fog-0.7282609-233-136, FireFlies-0.2173913-30-30, 
+PlacedObjects: DangleFruit><405.1847><529.1732><-534~6~2~3, DangleFruit><786.6992><468.7686><-911~-32~2~3, DangleFruit><685.0475><548.6943><-818~-182~2~3, DangleFruit><169.2505><499.8><-313~-251~2~3, DangleFruit><757.3961><540.1366><-902~-389~2~3, ProjectedImagePosition><753.1956><406.2918><, CustomDecal><496.5865><22.38478><35.08408~795.2388~-578.8871~654.9025~-397.6194~-35.08408~-375~41~0.05434782~1~0~Rust3~0.4669535~1~1~1~0.01086957~1~0.1847826~1, BubbleGrass><403.1433><438.0808><-142~67~4~9, BubbleGrass><294.8564><431.6392><-38~154~4~9, BubbleGrass><550.4268><437.8435><2~154~4~9, Filter><349.35><424.6323><1~76~-90~36~White|Red, Filter><562.2559><441.7><17~41~0~0~White|Red, LanternOnStick><392.4448><513.8228><-11~-136, LanternOnStick><625.4492><521.7672><10~-124, 
+AmbientSounds: SPOT><SO_WAT-OpenFlow.ogg><870.0305><462.8023><0.4021739><0.9804348><649.0305><358.8023><-118.3553><-28.35535><0><0.5565219, SPOT><SO_WAT-OpenFlow.ogg><865.5902><340.3215><0.4347826><1><308.5902><361.3215><-68.35535><-56.35535><0><0.502174, SPOT><SO_WAT-RunningWater.ogg><850.1359><213.3967><0.4782609><1><505.1359><326.3967><-56.35535><-48.35535><0><0.4804349, OMNI><watergurgleloop1.wav><689.8763><297.0949><0.5><1, OMNI><AM_ENV-LightWind.ogg><734.5507><523.733><0.5><0.5108696, OMNI><so_sfx-underwatersub.ogg><554.6139><571.8356><0.2934783><1, 
+Triggers: Spot<tA>event<tB>StopMusicEvent<eA>songName<eB>NO SONG<eA>prio<eB>1<eA>type<eB>AllSongs<eA>fadeOut<eB>200<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>50.14563<tB>277.8629<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB>White|Yellow|Red|Rivulet|Artificer|Saint|Spear|Gourmand<tA>pos<tB>426.1456<tB>424.8629<tA>handlePos<tB>-104.3553<tB>-411.3553, 
+FadePalette: 34, 0.1630435
+MorePalette0: 21, 0

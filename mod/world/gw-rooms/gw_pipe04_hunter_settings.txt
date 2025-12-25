@@ -1,0 +1,13 @@
+DangerType: Flood
+WaveSpeed: 0.4976555
+WaveLength: 0.9988278
+WaveAmplitude: 0.03627275
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Palette: 11
+EffectColorA: 18
+Effects: LightBurn-1-30-30, Contrast-0.02173913-13-90, DirtyWater-0.04347826-40-40, SilenceWater-0.7391304-50-50, 
+PlacedObjects: LightSource><635.1702><428.0666><0.1847826~EffectColor1~-118~99~50~86.60254~1~0~None~0~0, CustomDecal><240.0266><155.0518><-11~144~77~129~104~5~-220~160~0.1956522~1~0~blackrust1~1~0~1~0~1~0~1~0, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><702.3221><519.1585><0.3804348><0.6086956, SPOT><so_wat-openflow.ogg><682.2927><414.0546><0.5><0.9413043><487.2927><349.0546><-35.35534><-35.35534><0><0.2195653, 
+FadePalette: 35, 0.6086956
+MorePalette0: 10, 0.3913043

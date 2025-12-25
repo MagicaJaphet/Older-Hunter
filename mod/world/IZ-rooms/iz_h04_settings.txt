@@ -1,0 +1,11 @@
+Template: NONE
+Clouds: 0.5760869
+BkgDroneVolume: 0.3326088
+Palette: 10
+EffectColorA: 12
+EffectColorB: 19
+Effects: BrokenZeroG-0.2391304-20-20, LightRain-0.2608696-30-30, Fog-0.4130435-40-40, Contrast-0-31-103, GreenSparks-0.423913-50-50, BkgOnlyLightning-1-60-60, ExtraLoudThunder-0.3804348-70-70, 
+PlacedObjects: LightFixture><151.5174><900.7217><RedLight~17.32051~-10~28, SteamPipe><178.9069><720.0974><37~-47, SteamPipe><164.3368><641.6658><46~0, ColoredLightBeam><-106.6861><792.8743><3~249~429~212~286~-206~118~125~0.8565229~0~0~1~Flash~0.8586956~0~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2, ColoredLightBeam><-108.4802><793.5576><4~247~427~212~287~-210~423.2942~205.7222~0.3497726~0~0~1~Flash~0.8505289~0~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2, 
+AmbientSounds: OMNI><MSC-LowGroans.ogg><562.7108><411.8039><0.3152174><0.9413043, OMNI><AM_RAIN-Rumbles.ogg><442.235><536.9495><0.3695652><1, SPOT><so_ind-noisemech.ogg><720.9327><218.5814><0.3043478><1><737.9249><1009.568><-41.35535><-26.35535><0><0.3173914, SPOT><SO_IND-NoiseMech.ogg><708.3817><357.4112><0.2173913><1><870.2529><113.8828><-10.35535><-15.35534><0><0.2739132, OMNI><MSC-MetalVariety.ogg><309.198><285.2781><0.07608695><1, OMNI><AM_IND-SuperStructure.ogg><707.555><556.7057><0.2717391><1, OMNI><Noise Wind.wav><361.8988><80.36639><0.3152174><1, OMNI><MSC-UnrelentingBreakage.ogg><106.6992><344.2321><0.1956521><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>oh_03 - a drifting age<eA>vol<eB>0.6586953<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>0<eA>fadeIn<eB>19.56522<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>338.5524<tB>382.4693<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>572.9615<tB>834.9328<tA>handlePos<tB>-35.35534<tB>-35.35534, 
+FadePalette: 35, 0.1086956, 0.1086956

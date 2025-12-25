@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.5652174
+Clouds: 1
+BkgDroneVolume: 0.2565218
+Palette: 33
+EffectColorA: 11
+Effects: BrokenZeroG-0.04347826-20-20, Fog-0.1413043-30-30, Darkness-0.1956522-40-40, 
+PlacedObjects: LightFixture><519.4131><2657.885><RedLight~17.32051~-10~59, LightFixture><171.8221><446.108><RedLight~17.32051~-10~10, LightFixture><495><54.99998><RedLight~17.32051~-10~96, 
+AmbientSounds: OMNI><SO_WAT-LilDrips.ogg><459.9068><457.8758><0.3369565><1, OMNI><MSC-UnrelentingBreakage.ogg><710.5576><185.4453><0.1413043><1, OMNI><AM_RAIN-QuietThunder.ogg><142.4422><325.0552><0.5><1, OMNI><AM_IND-SuperStructure.ogg><741.6991><489.2691><0.173913><1, SPOT><SO_WAT-RainishDrips.ogg><721.3323><357.8177><0.5><1><-6.667664><143.8177><-35.35534><-35.35534><0><0.328261, 
+FadePalette: 44, 0.2608696, 0.25, 0.2717391, 0.2717391, 0.2717391

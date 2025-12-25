@@ -1,0 +1,15 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 0
+WaveSpeed: 0.5132037
+WaveLength: 0.9933981
+WaveAmplitude: 3.93638E-06
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.9673913
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 32
+EffectColorB: 21
+AmbientSounds: OMNI><am_rain-rollingthunder.ogg><721.5583><177.0573><0.5><1, SPOT><am_ind-deephum.ogg><691.0701><548.5875><0.5><1><327.0701><362.5875><-401.3553><-101.3553><0><0.7630436, OMNI><so_ind-heatduct.ogg><711.6972><159.2834><0.1956522><1, OMNI><msc-ritualmetal.ogg><713.7612><472.5503><0.1521739><1, OMNI><OM.wav><539.5795><330.3954><0.25><1, OMNI><so_wat-rainishdrips.ogg><433.908><455.3224><0.08695652><1, 
+FadePalette: 2, 0.1630435

@@ -1,0 +1,10 @@
+Template: NONE
+DangerType: Flood
+Clouds: 1
+BkgDroneVolume: 0.09347833
+WaterReflectionAlpha: 0.2934783
+Palette: 33
+Effects: Darkness-0.1630435-20-20, SilenceWater-0.8152174-30-30, 
+PlacedObjects: LightFixture><635.3003><397.7596><RedLight~17.32051~-10~8, 
+AmbientSounds: OMNI><SO_WAT-LilDrips.ogg><682.3478><427.9244><0.5><1, OMNI><MSC-LowGroans.ogg><263.2971><179.4444><0.07608695><1.48913, OMNI><AM_RAIN-QuietThunder.ogg><253.6144><438.086><0.5><1, SPOT><SO_WAT-Splashes.ogg><715.178><322.9366><0.3152174><1><727.178><341.9366><-35.35534><-35.35534><0><0.3934784, 
+FadePalette: 42, 0.173913

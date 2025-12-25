@@ -1,0 +1,9 @@
+Template: NONE
+DangerType: Rain
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 10
+Effects: BrokenZeroG-0.8913044-20-20, 
+PlacedObjects: LightFixture><585.6987><499.4777><RedLight~17.32051~-10~26, SuperStructureFuses><438.4102><625.9868><107~46, 
+AmbientSounds: OMNI><so_ind-noisemech.ogg><698.7178><490.5526><0.1956522><1, OMNI><weird deep hole.wav><667.5224><240.9487><0.1086956><1, 
+FadePalette: 23, 0.5326087

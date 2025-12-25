@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: None
+Clouds: 1
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 23
+EffectColorA: 18
+Effects: BrokenZeroG-0.02173913-20-20, Contrast-0.3369565-30-30, 
+PlacedObjects: LightSource><915.9564><530.7296><1~EffectColor1~-552~-44~-282.0002~-145.3974~0~0~None~0~0, LightSource><858.8876><215.7692><0.1086956~Environment~-1092~40~-282.0002~-145.3974~1~0~None~0~0, ZapCoil><378.2592><535.1102><218~29, LightFixture><468.9935><554.7072><ZapCoilLight~17.32051~-10~61, 
+AmbientSounds: OMNI><SO_SFX-DataTrans2.ogg><732.421><328.1837><0.1847826><1, OMNI><SO_SFX-LakeBottom.ogg><646.0789><551.3964><0.5><1, OMNI><MSC-LowGroans.ogg><713.059><199.1911><0.1847826><1, OMNI><AM_RAIN-QuietThunder.ogg><520.4837><382.1993><0.4565217><1, 
+FadePalette: 26, 0.1630435

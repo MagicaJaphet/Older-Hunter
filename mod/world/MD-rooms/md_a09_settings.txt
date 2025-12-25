@@ -1,0 +1,10 @@
+Template: NONE
+Clouds: 0.9891304
+Palette: 42
+EffectColorA: 6
+Effects: BrokenZeroG-0.06521739-20-20, LightRain-0.3369565-30-30, Fog-0.2826087-40-40, 
+PlacedObjects: LightFixture><-15.2269><472.9487><RedLight~17.32051~-10~23, LightFixture><491.4706><32.69405><RedLight~17.32051~-10~100, CustomDecal><453.392><187.2431><-7~296~294~267~342~-52~-336~-6.999985~0.5646389~0.8578498~0~nightglobe~0.3369565~0.4021043~0.3369565~0.4021043~0.3369565~0.4021043~0.3369565~0.4021043, 
+AmbientSounds: OMNI><so_wat-moredrips.ogg><698.049><223.1939><0.5><1, OMNI><so_wat-rainishdrips.ogg><426.5862><495.3195><0.5><1, OMNI><msc-metalvariety.ogg><697.4079><491.3772><0.09782609><1.117391, 
+FadePalette: 33, 0.75
+BackgroundOffset: 0,-434.7825
+BackgroundType: atc_default_msc

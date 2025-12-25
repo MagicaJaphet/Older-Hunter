@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 1
+Clouds: 0.9347826
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 33
+EffectColorA: 20
+EffectColorB: 6
+Effects: BrokenZeroG-0.01086957-20-20, LightRain-0.4347826-30-30, GreenSparks-0.1195652-40-40, BkgOnlyLightning-0.4673913-50-50, Contrast-0.02173913-60-60, Fog-0.2391304-70-70, 
+PlacedObjects: DeadSeedCob><775.3035><870.7957><, SeedCob><746.8372><898.0778><0~0~7~10, DeadSeedCob><521.5517><488.5258><, DeadSeedCob><571.8602><471.6875><, ExitSymbolHidden><294.863><426.3181><, LightSource><474.6092><487.826><0.1847826~Environment~-659~123~50~86.60254~1~0~None~0~0, LightSource><475.965><955.0049><0.1847826~Environment~-659~123~50~86.60254~1~0~None~0~0, LightSource><738.9753><1813.959><0.1847826~Environment~-659~123~50~86.60254~1~0~None~0~0, GreenToken><733.1806><1494.883><0~100~0~0~0~Hunter~~1~0~0~0~1~0~0~0, DeadTokenStalk><717.4266><1474.981><-49~68, DeadTokenStalk><791.9999><1471><15~73, DeadTokenStalk><758.0422><1444.893><11~101, 
+AmbientSounds: OMNI><SO_WAT-RainishDrips.ogg><732.6848><353.4234><0.5><1, OMNI><SO_WAT-MoreDrips.ogg><730.3264><414.4348><0.5><1, OMNI><AM_RAIN-RollingThunder.ogg><730.1913><225.1918><0.5><1, OMNI><AM_WIN-StrongWnd2.ogg><731.1399><291.417><0.2173913><1, OMNI><MSC-MetalVariety.ogg><753.2681><103.1992><0.1413043><1, OMNI><MSC-Subtundra.ogg><726.212><510.3036><0.5><1, OMNI><SO_IND-MechHum03.ogg><575.1681><157.1084><0.3478261><0.9608696, 
+FadePalette: 8, 0.2826087, 0.2826087, 0.2826087, 0.2826087, 0.2826087, 0.2934783

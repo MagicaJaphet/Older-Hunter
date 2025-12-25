@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: FloodAndRain
+RainIntensity: 0.8804348
+RumbleIntensity: 0.6630435
+Clouds: 1
+Palette: 10
+EffectColorA: 2
+EffectColorB: 13
+Effects: BrokenZeroG-0.4673913-237-20, ZeroG-0.1413043-5-30, LightBurn-0.3478261-27-150, SunBlock-1-175-59, SilenceWater-0.9021739-172-116, ReflectiveWater-0.2391304-782-373, 
+PlacedObjects: LightSource><354.4923><872.1529><0.08419269~EffectColor2~-395~-427~-225.4447~-297.7827~1~0~None~0~0, LightSource><598.7867><233.075><0.107743~EffectColor2~-487~178~50~86.60254~1~0~None~0~0, LightFixture><724.974><759.1221><RedLight~17.32051~-10~6, LightFixture><640.3585><209.918><RedLight~17.32051~-10~11, LightFixture><444.1174><867.0654><RedLight~17.32051~-10~63, LightFixture><-43.12599><577.0071><RedLight~17.32051~-10~6, 
+AmbientSounds: OMNI><AM_IND-ElectricHum03.ogg><685.8><261.9967><0.2282609><0.55, OMNI><msc-heavycreaking.ogg><4.308655><70.55823><0.1521739><1.234783, OMNI><am_rain-rollingthunder.ogg><105.8629><343.3349><0.5><1, OMNI><so_nat-lildrips.ogg><705.3502><416.6325><0.5><1, 
+FadePalette: 23, 0.1847826
+MorePalette0: 45, 0.2934783

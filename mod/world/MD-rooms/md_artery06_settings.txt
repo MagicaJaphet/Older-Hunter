@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.8695652
+Clouds: 1
+Palette: 10
+EffectColorA: 2
+Effects: Contrast-0.01086957-20-20, SilenceWater-0.7282609-30-30, WaterGlowworm-0.1413043-40-40, HeatWave-0.4347826-50-50, 
+PlacedObjects: LightFixture><4584.938><565.6801><RedLight~17.32051~-10~43, LightFixture><4152.001><511><RedLight~17.32051~-10~0, LightFixture><3954.001><344><RedLight~17.32051~-10~0, LightFixture><4189.001><170><RedSubmersible~17.32051~-10~0, LightFixture><1994><358><RedLight~17.32051~-10~0, LightFixture><2209><574><RedLight~17.32051~-10~43, LightFixture><2573><552><RedLight~17.32051~-10~43, LightFixture><2313><196><RedSubmersible~17.32051~-10~43, LightFixture><2805><157><RedSubmersible~17.32051~-10~0, LightFixture><2127><525><RedLight~17.32051~-10~0, LightFixture><340><421><RedLight~17.32051~-10~43, LightFixture><643><416><RedLight~17.32051~-10~43, LightFixture><684><397><RedLight~17.32051~-10~0, LightFixture><401><140><RedSubmersible~17.32051~-10~43, LightFixture><651><96.00002><RedSubmersible~17.32051~-10~43, LightFixture><268><126><RedSubmersible~17.32051~-10~43, LightFixture><3518><399><RedLight~17.32051~-10~43, LightFixture><3202><297><RedLight~17.32051~-10~43, LightFixture><3318><601><RedLight~17.32051~-10~43, LightFixture><3380><38><RedSubmersible~17.32051~-10~43, LightFixture><3032><94><RedSubmersible~17.32051~-10~43, LightFixture><3683><51><RedSubmersible~17.32051~-10~43, LightFixture><2951><560><RedLight~17.32051~-10~0, 
+AmbientSounds: OMNI><waterGurgleLOOP2.wav><719.5785><264.3528><0.3152174><1, OMNI><SO_WAT-MoreDrips.ogg><748.0516><412.7752><0.5><1, OMNI><SO_SFX-BlackWidow2.ogg><763.4376><507.9306><0.2826087><1, OMNI><SO_IND-HeatDuct.ogg><712.3521><341.578><0.4565217><1, OMNI><AM_RAIN-Rumbles.ogg><721.3631><168.8542><0.4891304><0.9021739, 
+FadePalette: 25, 0.1521739, 0.1521739, 0.1521739, 0.1521739, 0.1521739
+MorePalette0: 26, 0.1521739, 0.1521739, 0.1521739, 0.1521739, 0.1521739

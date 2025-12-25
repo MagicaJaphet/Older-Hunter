@@ -1,0 +1,9 @@
+Template: NONE
+Clouds: 1
+Grime: 0
+Palette: 26
+Effects: SSSwarmers-0.04347826-22-84, BrokenZeroG-0.4130435-20-20, ZeroG-0.6195652-30-30, 
+PlacedObjects: ZapCoil><248.8356><511.8639><44~94, LightFixture><269.5755><564.5648><ZapCoilLight~17.32051~-10~31, SuperStructureFuses><573.1503><212.118><118~164, LightSource><1096.985><331.8005><0.3043478~Environment~-548~-14~-216~-351.3975~0~0~None~0~0, SuperStructureFuses><469.6971><621.8779><206~62, LightFixture><794.9822><49.14249><RedLight~17.32051~-10~0, InsectGroup><490.0129><120.0169><37~155~0~0~FireFly~0.1195652, LightFixture><358.2753><456.0516><RedLight~17.32051~-10~100, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><760.5882><648.5705><0><1, OMNI><so_ind-noisemech.ogg><710.7012><248.306><0.3586957><1, OMNI><am_rain-rumbles.ogg><765.6576><201.1268><0.5><1, OMNI><am_sub-blankstate.ogg><702.6923><87.80505><0.6195652><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>RW_88 - Flux<eA>vol<eB>0.4304352<eA>prio<eB>0.7065217<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>84.78261<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>689.6662<tB>219.4316<tA>fireChance<tB>1<tA>entrance<tB>2<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>830.9778<tB>135.9402<tA>handlePos<tB>-35.35534<tB>-35.35534, 
+FadePalette: 10, 0.7717391

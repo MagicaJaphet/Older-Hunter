@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 1
+Clouds: 1
+Grime: 0.2173913
+RandomItemSpearChance: 0.4499999
+WaterReflectionAlpha: 0
+Palette: 34
+EffectColorB: 21
+Effects: BrokenZeroG-0.01086957-20-20, Fog-0.5108696-30-30, LightRain-0.3152174-40-40, GreenSparks-0.04347826-50-50, BkgOnlyLightning-0.75-60-60, SilenceWater-0.7282609-70-70, 
+PlacedObjects: DeadTokenStalk><163.7052><514.757><-46~-89, DeadTokenStalk><245.0001><468.0001><-71~-79, 
+AmbientSounds: OMNI><SO_WAT-RainishDrips.ogg><710.681><354.4377><0.5><1, OMNI><SO_NAT-LilDrips.ogg><487.125><472.3439><0.5><0.9413043, OMNI><Noise Wind.wav><715.1479><160.578><0.25><0.8434783, OMNI><AM_RAIN-QuietThunder.ogg><705.1707><591.8958><0.5><1, OMNI><MSC-HeavyCreaking.ogg><681.321><305.5891><0.2282609><1.41087, OMNI><rwtw_medrain_loop.ogg><699.328><178.6479><0.25><1, 
+FadePalette: 10, 0.7065217, 0.7282609, 0.75, 0.75

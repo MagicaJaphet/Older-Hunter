@@ -1,0 +1,12 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 1
+Clouds: 0.9673913
+BkgDroneVolume: 0.1152175
+Palette: 42
+EffectColorA: 5
+EffectColorB: 21
+Effects: BrokenZeroG-0.05434782-20-20, LightRain-0.2391304-30-30, Fog-0.5-40-40, 
+AmbientSounds: OMNI><SO_WAT-RainishDrips.ogg><709.9069><355.573><0.5><1, OMNI><AM_RAIN-Rumbles.ogg><606.8682><549.9113><0.2717391><1, OMNI><AM_WIN-StrongWnd2.ogg><169.1309><421.3488><0.2608696><1, OMNI><MSC-ShadowGully.ogg><414.6993><166.4833><0.2282609><1.176087, OMNI><MSC-MetalVariety.ogg><687.6627><277.1164><0.1304348><1, 
+FadePalette: 35, 0, 0, 0
+MorePalette0: 33, 0.5760869, 0.6630435, 0.7173913

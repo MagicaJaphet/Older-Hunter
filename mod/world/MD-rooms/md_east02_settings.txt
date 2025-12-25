@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.7173913
+RainIntensity: 0.05434782
+Clouds: 1
+Grime: 0.3695652
+Palette: 23
+EffectColorA: 19
+Effects: BrokenZeroG-0.0326087-20-20, LightBurn-0.3478261-30-30, Contrast-0.01086957-40-40, 
+PlacedObjects: LightSource><807.6011><555.4532><0.1185064~EffectColor1~-310~18~-337.0092~-181.3932~0~0~None~0~0, LightSource><304.971><448.6329><0.1523995~Environment~-236~79~-251.0088~-215.3947~0~0~None~0~0, SuperStructureFuses><723.4637><83.84106><25~265, SuperStructureFuses><630.0354><88.96913><49~264, WallMycelia><166.6544><525.5743><-35~70, WallMycelia><444.8626><532.3546><-37~79, WallMycelia><306.2051><534.9813><-31~74, 
+AmbientSounds: OMNI><AM_IND-DeepHum.ogg><670.304><352.7101><0.4021739><1, OMNI><so_wat-lildrips.ogg><713.0606><266.3094><0.5><1, OMNI><msc-heavycreaking.ogg><619.6854><136.8249><0.1847826><0.4913043, OMNI><am_rain-rollingthunder.ogg><380.1511><187.1738><0.3913043><0.9608696, 
+FadePalette: 35, 0.3043478
+MorePalette0: 10, 0.3369565

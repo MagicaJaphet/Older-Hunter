@@ -1,0 +1,17 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 1
+WaveSpeed: 0.5041929
+WaveLength: 0.9979035
+WaveAmplitude: 0.04611598
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.9565217
+BkgDroneVolume: 0.1152175
+Palette: 44
+EffectColorA: 11
+Effects: Fog-0.5760869-20-20, LightRain-0.2934783-19-72, GreenSparks-0.2173913-30-30, Contrast-0.02173913-40-40, 
+PlacedObjects: SeedCob><526.6983><196.5262><0~0~7~10, DeadSeedCob><565.685><176.326><, DeadSeedCob><477.0768><188.4346><, SteamPipe><358.3434><136.5731><-72~69, SteamPipe><355.361><204.8336><-54~-34, SuperStructureFuses><76.93829><547.3174><65~176, 
+AmbientSounds: OMNI><AM_ENV-WinterTrees.ogg><680.0208><390.0511><0.3369565><0.7847826, OMNI><SO_WAT-RainishDrips.ogg><541.5767><598.3497><0.5><1, OMNI><MSC-MetalVariety.ogg><715.2818><276.0526><0.173913><1, OMNI><AM_WIN-NiceWnd.ogg><267.6902><284.4381><0.5><1, 
+FadePalette: 32, 0.3695652
+MorePalette0: 42, 0.1956522

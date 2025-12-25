@@ -1,0 +1,8 @@
+Template: NONE
+Palette: 6
+EffectColorA: 2
+EffectColorB: 0
+Effects: Fog-0.7173913-20-20, LightRain-0.5652174-30-30, GreenSparks-0.1521739-40-40, 
+PlacedObjects: DangleFruit><1567.272><2220.301><0~0~2~3, DangleFruit><1594.05><2201.241><0~0~2~3, 
+AmbientSounds: OMNI><AM_ENV-Outside.ogg><687.6072><477.4189><0.1630435><1, OMNI><AM_ENV-LightWind.ogg><337.0819><415.9325><0.5><0.726087, OMNI><so_wat-rainishdrips.ogg><697.1396><368.3333><0.5><1, 
+FadePalette: 42, 0.4673913, 0.5652174, 0.5543478, 0.5869565, 1, 0.7717391

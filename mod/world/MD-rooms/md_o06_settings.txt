@@ -1,0 +1,17 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.5869565
+RainIntensity: 0.7282609
+RumbleIntensity: 0.7826087
+Clouds: 1
+Grime: 0.1304348
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 23
+EffectColorA: 18
+EffectColorB: 1
+Effects: ElectricDeath-0.1956522-283-17, WaterDepth-1-282-71, Darkness-0.7391304-26-18, BrokenZeroG-0.1630435-30-30, Bloom-0.4673913-40-40, Contrast-0-50-50, 
+PlacedObjects: LightFixture><1848.19><63.68811><RedLight~17.32051~-10~0, LightFixture><2847.519><507.801><RedLight~15.3205~109~15, ExitSymbolHidden><2148.7><99.76024><, LightSource><2216.427><729.3275><0.3045561~EffectColor1~-559~-174~-176~-345.3975~1~0~None~0~0, 
+AmbientSounds: OMNI><SO_SFX-Drowning.ogg><815.8673><644.3503><0.3043478><1, OMNI><am_rain-rumbles.ogg><723.4268><220.5639><0.5><1, OMNI><AM_IND-Utility02.ogg><181.4229><374.4345><0.5><1, 
+Triggers: PreRegionBump<tA>event<tB>MusicEvent<eA>songName<eB>Moon Alarm that is a song because I couldn't fucking convert it into an ambience.<eA>vol<eB>0.06086996<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>74<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>1<eA>stopAtGate<eB>1<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>686.0502<tB>335.5095<tA>fireChance<tB>1<tA>entrance<tB>3<tA>karma<tB>0<tA>slugcats<tB>, 
+FadePalette: 25, 0, 0.1956522, 0.4565217

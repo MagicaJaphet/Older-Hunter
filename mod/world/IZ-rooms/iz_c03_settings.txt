@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 1
+Clouds: 1
+Palette: 34
+EffectColorA: 3
+EffectColorB: 21
+Effects: BrokenZeroG-0.01086957-20-20, Fog-0.2391304-30-30, LightRain-0.4130435-40-40, GreenSparks-0.2282609-50-50, BkgOnlyLightning-0.1195652-60-60, BorderPushBack-1-70-70, 
+PlacedObjects: CustomDecal><574.3788><1932.342><-23~147~157~221~186~53~-339~-152~0~1~0~crackdweller1~0.1086956~1~0.1086956~1~0.1086956~1~0.1086956~1, 
+AmbientSounds: OMNI><SO_WAT-RainishDrips.ogg><726.5658><351.0611><0.5><1, OMNI><MSC-MetalVariety.ogg><712.0975><278.6294><0.25><1, OMNI><AM_RAIN-RollingThunder.ogg><634.6671><546.068><0.5><1, OMNI><AM_ENV-Outside.ogg><725.1994><475.7346><0.5><0.7456522, 
+FadePalette: 10, 0.7826087, 0.7934783, 0.8152174, 0.7826087, 0.7826087

@@ -1,0 +1,16 @@
+Template: NONE
+DangerType: FloodAndRain
+CeilingDrips: 0.6086956
+RainIntensity: 0.75
+RumbleIntensity: 0.7173913
+Clouds: 1
+BkgDroneVolume: 0.3043478
+BkgDroneNoThreatVolume: 1
+Palette: 23
+EffectColorA: 18
+EffectColorB: 21
+Effects: BrokenZeroG-0.5108696-20-20, LightBurn-1-23-101, SSSwarmers-0.01086957-69-67, SilenceWater-1-74-85, Contrast-1-147-99, LethalWater-0.7391304-137-122, ZeroG-0.02173913-167-168, ZeroGSpecks-0.1521739-241-117, 
+PlacedObjects: LightSource><782.5908><1158.947><1~Environment~-178~-258~50~86.60254~0~0~None~0~0, LightSource><63.99902><1232><1~Environment~850~-342~-58~-161.3929~0~0~None~0~0, LightSource><195.1113><276.0112><1~Environment~463~-132~50~86.60254~0~0~None~0~0, LightSource><793.0223><250.97><0.5326087~Environment~-546~281~-664~360.6025~0~0~None~0~0, LightSource><543.0645><750.0123><0.5326087~EffectColor1~-546~281~-380~-202.3975~0~0~None~0~0, ColoredLightBeam><272.3459><639.9408><-99~947~120~953~836~131~73.06299~243.0094~0.4106717~0~0~1~None~0~0~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1, LightningMachine><485.494><53.3353><30.97656~235.8348~0~0~117~98.60254~-100~-4.371139E-06~0.2165919~0~0~0.4049311~0.6478258~0.3~0.5543478~1~1~0.7065217~1~1~1, LightningMachine><584.9999><54.99999><30.97656~235.8348~0~0~14~96.60254~93~-17~0.2165919~0~0~0.4049311~0.6478258~0.3~0.5543478~1~1~0.7065217~1~1~1, WallMycelia><591.566><1393.845><0~100, WallMycelia><182.9999><1165><-139~108, CoralStem><573.1727><1435.079><0~-130, WallMycelia><462.9998><99.0001><-108~85, CGDrySpot><93.82544><13.69388><52~217~173^104~True~None, LightSource><487.3279><171.1763><1~Environment~-130~-100~50~86.60254~0~0~None~0~0, ColoredLightBeam><348.3796><948.9304><-228~422~-76~597~240~24~64~147~0.5746387~0~0~0~None~0~0~EffectColor2~EffectColor2, ColoredLightBeam><379.35><932.5458><-21~99~130~168~209~-103~64~147~0.3797826~0~0~0~None~0~0~EffectColor2~EffectColor2~EffectColor2, 
+AmbientSounds: SPOT><waterGurgleLOOP2.wav><724.3088><263.6912><0.3586957><0.8630434><429.3087><63.69117><-35.35534><-35.35534><0><0.3934784, OMNI><SO_WAT-LilDrips.ogg><526.1191><510.1512><0.5><1, OMNI><SO_SFX-Morse.ogg><190.8173><424.9384><0.1739132><0.6869565, OMNI><AM_IND-ElectricHum02.ogg><288.9998><240.45><0.4021739><0.2565217, DIR><AM_IND-Welder.ogg><725.5532><369.9646><0.2934783><0.2369565><86.47388><0, OMNI><AM_IND-ElectricHum03.ogg><416.267><313.0507><0.3152174><0.2956522, OMNI><AM_RAIN-QuietThunder.ogg><400.2097><609.0541><0.3369565><1, OMNI><MSC-HeavyCreaking.ogg><532.0654><124.8269><0.1847826><1, 
+FadePalette: 26, 0.3695652, 0.3695652
+MorePalette0: 10, 0.4565217, 0.4565217

@@ -1,0 +1,7 @@
+[FIND]LightSource><3681.977><696.9487><0.3043478~Environment~602~-498~50~86.60254~0~0~None~0~0, 
+[REPLACE]
+[FIND]LightSource><2946.169><904.8566><0.4565217~Environment~464~-522~46~18.60254~0~0~None~0~0, 
+[REPLACE]
+[MERGE]
+PlacedObjects: LightSource><3681.977><696.9487><0.1413043~Environment~602~-498~-4~-51.39746~0~0~None~0~0, LightSource><2946.169><904.8566><0.1521739~Environment~464~-522~46~18.60254~0~0~None~0~0, 
+[ENDMERGE]

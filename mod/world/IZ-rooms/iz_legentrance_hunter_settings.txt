@@ -1,0 +1,9 @@
+Template: NONE
+CeilingDrips: 1
+Clouds: 1
+Palette: 10
+EffectColorA: 21
+EffectColorB: 21
+Effects: BrokenZeroG-0.01086957-20-20, LightRain-1-30-30, Fog-0.7173913-40-40, BkgOnlyLightning-1-50-50, ExtraLoudThunder-0.6086956-60-60, GreenSparks-0.4021739-70-70, 
+AmbientSounds: OMNI><so_wat-rainishdrips.ogg><709.899><372.8274><1><1, OMNI><msc-unrelentingbreakage.ogg><735.5015><551.7><0.3586957><1, OMNI><msc-shadowgully.ogg><715.4421><171.3055><0.5><1, OMNI><msc-lowgroans.ogg><500.9262><299.5946><0.5><1, OMNI><am_rain-rumbles.ogg><717.2767><236.8018><0.5><1, OMNI><am_rain-rollingthunder.ogg><608.6854><468.5751><0.5><1, 
+FadePalette: 35, 0.07608695, 0.07608695

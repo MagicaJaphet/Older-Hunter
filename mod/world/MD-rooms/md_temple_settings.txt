@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: FloodAndRain
+CeilingDrips: 0.8695652
+Clouds: 1
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 33
+EffectColorA: 20
+EffectColorB: 21
+Effects: BrokenZeroG-0.1521739-20-20, Contrast-0.09782609-91-59, Bloom-0.3043478-55-93, 
+PlacedObjects: LightSource><690.3821><194.5485><0.02490765~White~-598~152~-668~63.60254~1~1~None~0~0, LightBeam><594.5529><147.1593><-749~1503~-529~1540~367~12~-432~292~0.3931759~1~0~1~None~0~0, ColoredLightBeam><514.3181><491.6458><-155~204~-34~198~37~27~106~-135~0.6065216~0~0~1~None~0~0~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2, ColoredLightBeam><511.8232><857.371><-155~204~-72~210~47~35~106~-135~0.6065216~0~0~1~None~0~0~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2~EffectColor2, 
+AmbientSounds: OMNI><so_wat-lildrips.ogg><702.6127><236.6652><0.2717391><1, OMNI><so_nat-lildrips.ogg><701.1938><383.5494><0.1956522><1, OMNI><am_rain-quietthunder.ogg><706.4352><566.5754><0.5><1, SPOT><AM_IND-SuperStructure.ogg><729.3336><485.389><0.2391304><1.156522><1213.567><70.34605><-1129.355><174.6447><0><0.7195653, SPOT><rwtw_deeprumble_02.ogg><746.6512><312.4239><0.5><1><519.9634><1713.239><-488.3553><-646.3553><0><1, 
+FadePalette: 21, 0.5978261, 0.5978261, 0.5978261

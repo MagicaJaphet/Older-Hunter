@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0.1195652
+Clouds: 1
+Palette: 23
+EffectColorA: 1
+Effects: BrokenZeroG-0.02173913-20-20, LightBurn-0.25-30-30, 
+PlacedObjects: LightSource><128.6156><613.485><0.06510063~Environment~-148~-176~-108~-316.3975~1~0~None~0~0, 
+AmbientSounds: OMNI><AM_IND-DeepHum.ogg><720.5556><305.6921><0.5><1, OMNI><msc-lowgroans.ogg><713.5504><546.2627><0.06521739><1, OMNI><am_rain-rumbles.ogg><695.0713><415.5898><0.5><1, 
+FadePalette: 10, 0.4456522

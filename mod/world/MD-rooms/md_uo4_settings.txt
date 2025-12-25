@@ -1,0 +1,19 @@
+Template: NONE
+DangerType: FloodAndRain
+CeilingDrips: 1
+RainIntensity: 1
+RumbleIntensity: 0.5978261
+Clouds: 1
+Grime: 0.173913
+RandomItemDensity: 0.6086956
+RandomItemSpearChance: 0.3956521
+Palette: 10
+EffectColorB: 21
+Effects: BrokenZeroG-0.02173913-20-20, Fog-0.4021739-94-64, SkyBloom-1-49-85, Contrast-0.04347826-45-106, BkgOnlyLightning-0.4347826-58-109, GreenSparks-0.326087-40-119, BorderPushBack-1-30-30, ElectricDeath-0.5652174-40-40, 
+PlacedObjects: LightFixture><417.4095><488.1772><RedLight~17.32051~-10~0, LightFixture><511.0698><320.1547><RedLight~-159.6795~-75~0, LightFixture><796.912><459.8669><RedLight~17.32051~-10~0, LightFixture><841.3063><235.0572><RedLight~-357.6795~-73~0, SteamPipe><643.3505><650.9869><88~-5, SteamPipe><367.3889><341.8939><49~73, LightFixture><603.9447><1851.955><RedLight~17.32051~-10~85, LightFixture><792.3853><1395.591><RedLight~17.32051~-10~0, LightFixture><1137.279><1003.325><RedLight~17.32051~-10~35, 
+AmbientSounds: OMNI><AM_RAIN-Rumbles.ogg><719.8628><295.5848><0.2934783><1, OMNI><AM_WIN-StrongWnd2.ogg><721.8><507.2524><0><1, OMNI><AM_WIN-HowlingWnd.ogg><717.104><401.9208><0.2717391><1, OMNI><AM_IND-Midsex01.ogg><711.5177><158.6992><0><1, OMNI><AM_IND-Midsex02.ogg><717.6178><562.9116><0.3804348><1, OMNI><MSC-MetalVariety.ogg><499.2941><210.9451><0.09782609><1, OMNI><msc-lowgroans.ogg><726.6428><220.61><0.3043478><1, 
+Triggers: PreRegionBump<tA>event<tB>MusicEvent<eA>songName<eB>RW_83 - Accidented Condition<eA>vol<eB>0.3543482<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>26.08696<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>1<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>664.9313<tB>344.1656<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB>, 
+FadePalette: 35, 0.2173913, 0.1847826, 0.1956522
+MorePalette0: 21, 0.2173913, 0.173913, 0.1304348
+BackgroundOffset: 108.6956,573
+BackgroundType: atc_oe_spire

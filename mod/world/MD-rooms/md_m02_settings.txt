@@ -1,0 +1,16 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0.07608695
+RumbleIntensity: 0.5869565
+Clouds: 1
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 23
+EffectColorA: 0
+Effects: LightBurn-0.2282609-20-20, Contrast-0.05434782-30-30, BrokenZeroG-0.5326087-40-40, SSSwarmers-0.04347826-37-109, 
+PlacedObjects: LightSource><2199.407><1439.608><0.2065058~Environment~-596~1~-253~-236.3975~1~0~None~0~0, LightSource><2657.006><2192.09><0.2065058~Environment~-596~1~-253~-236.3975~1~0~None~0~0, LightSource><0.1595154><1867.939><0.2065058~Environment~-596~1~-253~-236.3975~1~0~None~0~0, LightSource><734.0087><621.0981><0.2065058~Environment~-874~-36~-253~-236.3975~1~0~None~0~0, LightSource><2568.001><580.9999><0.2065058~Environment~-874~-36~-253~-236.3975~1~0~None~0~0, LightSource><999.0014><1388.021><0.2065058~Environment~-874~-36~-253~-236.3975~1~0~None~0~0, CoralStem><1454.131><581.1859><-94~-5, CoralStem><1595.343><475.2752><101~4, CoralStem><404.265><610.0737><-13~171, WallMycelia><422.6429><532.416><-126~126, CoralStem><2674.487><2097.399><192~-184, WallMycelia><1386.906><2255.219><-126~126, 
+AmbientSounds: OMNI><SO_WAT-LilDrips.ogg><711.3288><429.3534><0.5><1, OMNI><SO_IND-NoiseMech.ogg><734.9163><268.1112><0.1413043><1, OMNI><SO_IND-Survey.ogg><749.9724><95.05191><0.2391304><1, OMNI><MSC-UnrelentingBreakage.ogg><732.6607><190.869><0.09782609><1, OMNI><AM_RAIN-Rumbles.ogg><727.0565><347.6993><0.5><1, OMNI><AM_IND-Midsex02.ogg><714.31><520.6876><0.5><1, 
+FadePalette: 35, 0.1304348, 0.1521739, 0.1630435, 0.1521739, 0.1521739, 0.1521739, 0.1521739, 0.1521739, 0.1304348
+RoomSpecificScriptActive: ON
+WetTerrain: OFF
+MorePalette0: 21, 0.1195652, 0.1195652, 0.1086956, 0.1195652, 0.1195652, 0.1195652, 0.1195652, 0.1195652, 0.1195652

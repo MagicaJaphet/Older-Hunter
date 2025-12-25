@@ -1,0 +1,9 @@
+Template: NONE
+CeilingDrips: 1
+RumbleIntensity: 0.3369565
+Clouds: 1
+Palette: 10
+Effects: ElectricDeath-0.2826087-282-72, BrokenZeroG-0.4130435-20-20, ZeroG-0.173913-271-28, WaterGlowworm-0.25-38-90, Contrast-0.02173913-418-324, SilenceWater-0.25-42-134, WaterDepth-0.0326087-30-30, HeatWave-0.6630435-213-121, 
+PlacedObjects: LightFixture><272.2048><71.80901><RedSubmersible~17.32051~-10~0, LightFixture><751.5202><308.335><RedSubmersible~48.3205~149~0, LightFixture><173.1978><712.4708><RedLight~3.320496~131~32, LightFixture><628.4707><673.448><RedLight~17.32051~-10~64, LightFixture><548.1068><888.1398><RedLight~-108.6795~37~34, CustomDecal><296.0571><509.053><-18~143~261~161~254~-62~-457~43~0~1~0~rustb2~0.2717391~0~0.2717391~0~0.2717391~0~0.2717391~0, SteamPipe><581.2839><777.072><-48~48, SteamPipe><610.1883><876.8178><-83~-50, WallSteamer><209.4716><615.4869><-47~103, 
+AmbientSounds: OMNI><so_wat-openflow.ogg><726.6262><579.5929><0.3043478><0.3152174, OMNI><so_sfx-blackwidow2.ogg><707.8004><493.1936><0.2065217><1, OMNI><so_sfx-drowning.ogg><705.5997><294.8681><0.5><1, OMNI><am_rain-rumbles.ogg><710.601><205.6166><0.1847826><1, SPOT><SO_IND-Boiler.ogg><709.1368><366.6649><0.3043478><0.9608696><493.1325><373.6614><-35.35534><-35.35534><0><0.578261, 
+FadePalette: 27, 0.2173913

@@ -1,0 +1,11 @@
+Template: NONE
+CeilingDrips: 0.7717391
+Clouds: 0.9130435
+Palette: 10
+EffectColorA: 13
+EffectColorB: 18
+Effects: BrokenZeroG-0.0326087-20-20, LightBurn-0.3804348-26-67, SunBlock-1-27-106, Contrast-0.0326087-30-30, 
+PlacedObjects: LightFixture><3513.502><3.788895><RedLight~17.32051~-10~27, LightFixture><3499.001><642><RedLight~17.32051~-10~27, LightFixture><2520><640><RedLight~17.32051~-10~27, LightFixture><1635><86><RedLight~17.32051~-10~27, LightFixture><1435.995><631.153><RedLight~17.32051~-10~27, LightFixture><411><25><RedLight~17.32051~-10~27, LightFixture><483><620><RedLight~17.32051~-10~27, LightSource><626.9329><424.8069><0.05434782~Environment~-325~75~-460~-295.3975~1~0~None~0~0, LightSource><2302.1><38.57726><0.1617631~Environment~-742~315~50~86.60254~1~0~None~0~0, LightSource><3556.958><602.7979><0.07608695~EffectColor2~-626~-36~-467~-207.3974~1~0~None~0~0, CoralStem><3018.806><528.832><-227~-273, WallMycelia><2924.536><466.3031><-103~112, WallMycelia><3685.997><414.0023><-103~112, WallMycelia><1207><530><-103~112, CoralStem><1526.95><366.9622><-216~5, WallMycelia><513.8404><446.9545><-222~56, CoralStem><339.9999><488><294~-11, LightSource><197.7301><26.80798><0.1067677~EffectColor1~-390~298~50~86.60254~1~0~None~0~0, 
+AmbientSounds: OMNI><so_wat-properdrips.ogg><699.3885><206.6661><0.5><1, OMNI><msc-heavycreaking.ogg><141.144><90.86127><0.1521739><1.234783, OMNI><am_rain-rumbles.ogg><283.4455><297.2921><0.423913><1, OMNI><am_ind-superstructure.ogg><680.95><328.7472><0.25><1, OMNI><AM_IND-DeepHum.ogg><665.327><425.8503><0.5><1, 
+FadePalette: 35, 0.3478261, 0.3478261, 0.3478261, 0.3478261
+MorePalette0: 23, 0.1195652, 0.1195652, 0.09782609, 0.04347826

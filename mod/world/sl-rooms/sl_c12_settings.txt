@@ -1,0 +1,7 @@
+DangerType: Flood
+CeilingDrips: 0.6304348
+Effects: RockFlea-0.1521739-281-117, 
+PlacedObjects: WaterNut><1264.316><340.6723><-345~221~2~3, WaterNut><1241.945><339.5577><-307~137~2~3, WaterNut><1222.649><332.617><-282~56~2~3, WaterNut><746.808><334.5587><-844~136~2~3, WaterNut><767.335><338.9312><-866~216~2~3, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_85 - ascent<eA>vol<eB>0.5065215<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>725.8136<tB>388.5724<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB>White|Yellow|Rivulet|Artificer|Saint|Spear|Gourmand<tA>pos<tB>1481.814<tB>111.5724<tA>handlePos<tB>-63.35535<tB>-51.35535, 
+FadePalette: 9, 0.6956522, 0.5869565, 0.4565217
+RoomSpecificScriptActive: ON

@@ -1,0 +1,11 @@
+CeilingDrips: 0.7282609
+WaveSpeed: 0.1304348
+WaveAmplitude: 0.1630435
+SecondWaveAmplitude: 0
+Clouds: 0.1086956
+Grime: 0.5217391
+WaterReflectionAlpha: 0.5
+Palette: 11
+EffectColorB: 13
+Effects: Darkness-0.423913-30-30, WaterViscosity-0.4021739-40-40, DirtyWater-0.2391304-50-50, 
+FadePalette: 35, 0.7391304

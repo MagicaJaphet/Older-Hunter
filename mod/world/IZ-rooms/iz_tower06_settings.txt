@@ -1,0 +1,10 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.8152174
+Clouds: 1
+Palette: 34
+EffectColorB: 2
+Effects: LightBurn-1-20-20, BrokenZeroG-0.01086957-30-30, Desaturation-0.3913043-40-40, SilenceWater-0.7826087-50-50, 
+PlacedObjects: CustomDecal><62.14317><265.8517><4~381~115~382~235~44~-90~-284~0.206124~0.43518~0~blackrust1~1~1~1~1~1~1~1~1, 
+AmbientSounds: OMNI><SO_SFX-Drowning.ogg><232.1743><114.4351><0.3152174><1, OMNI><AM_RAIN-QuietThunder.ogg><62.69757><417.469><0.5><1, OMNI><MSC-StructureStrain.ogg><264.6293><229.1526><0.423913><1, SPOT><waterGurgleLOOP2.wav><690.6396><266.3568><0.5><1><678.6401><144.3566><-114.3553><-23.35535><0><0.1, OMNI><RWTW_AmbDrips_03.ogg><335.0646><368.0749><0.5><1, 
+FadePalette: 10, 0.6195652

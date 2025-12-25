@@ -1,0 +1,8 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Palette: 10
+PlacedObjects: LightFixture><394.9061><462.0959><RedLight~17.32051~-10~78, LightFixture><566.6547><54.41964><RedLight~17.32051~-10~4, 
+AmbientSounds: OMNI><msc-ritualmetal.ogg><703.8381><521.6174><0.1086956><0.9217392, OMNI><am_rain-quietthunder.ogg><695.897><164.3644><0.2608696><1, OMNI><am_ind-electrichum03.ogg><724.5525><365.7184><0.3586957><0.2565217, 
+FadePalette: 35, 0.06521739

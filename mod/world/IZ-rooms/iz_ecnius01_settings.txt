@@ -1,0 +1,9 @@
+Template: NONE
+Palette: 10
+EffectColorA: 19
+EffectColorB: 21
+Effects: BrokenZeroG-0.01086957-20-20, Fog-0.8478261-30-30, 
+PlacedObjects: LightSource><312.655><1117.624><0.5763364~EffectColor1~-346~76~50~86.60254~1~0~Flash~0.8043478~0, WaterNut><1261.802><406.4495><0~0~2~3, WaterNut><1332><414><0~0~2~3, WaterNut><1220><416><0~0~2~3, 
+AmbientSounds: OMNI><so_wat-openflow.ogg><243.6964><454.7876><0.5><1, OMNI><weird deep hole.wav><714.6929><253.8026><0.2717391><1, OMNI><msc-unrelentingbreakage.ogg><706.1521><550.1744><0.1304348><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>moon_siren<eA>vol<eB>0.1043482<eA>prio<eB>0.3043478<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>302.1979<tB>276.4715<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB>White|Yellow|Rivulet|Artificer|Saint|Spear|Gourmand<tA>pos<tB>509.1845<tB>995.4344<tA>handlePos<tB>-88.35535<tB>-56.35535, Spot<tA>event<tB>StopMusicEvent<eA>songName<eB>NO SONG<eA>prio<eB>1<eA>type<eB>AllSongs<eA>fadeOut<eB>278.2606<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>685.4304<tB>217.8364<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB>White|Yellow|Rivulet|Artificer|Saint|Spear|Gourmand<tA>pos<tB>1760.431<tB>349.8365<tA>handlePos<tB>-136.3553<tB>-126.3553, 
+FadePalette: 34, 0.1847826, 0.1847826, 0.1847826

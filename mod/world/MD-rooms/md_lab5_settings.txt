@@ -1,0 +1,12 @@
+Template: NONE
+DangerType: None
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04392117
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 1
+Palette: 23
+Effects: BrokenZeroG-0.02173913-20-20, Contrast-1-30-30, 
+PlacedObjects: LightFixture><86.2818><529.8833><RedLight~17.32051~-10~50, LightFixture><269.0061><128.9724><RedLight~17.32051~-10~50, LightFixture><816.9999><391><RedLight~17.32051~-10~50, LightFixture><-6.103516E-05><148><RedLight~17.32051~-10~50, LightSource><586.7436><615.7893><0.1630435~Environment~-821~-80~59~-229.3975~0~0~None~0~0, 
+FadePalette: 26, 0.1304348

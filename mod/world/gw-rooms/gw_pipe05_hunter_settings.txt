@@ -1,0 +1,5 @@
+Palette: 11
+EffectColorA: 12
+EffectColorB: 13
+Effects: Darkness-0.2717391-30-30, WaterViscosity-0.08695652-40-40, DirtyWater-0.1956522-50-50, 
+FadePalette: 35, 0.6304348, 0.6304348

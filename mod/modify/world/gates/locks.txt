@@ -1,0 +1,5 @@
+GATE_GW_IZ : 3 : 2
+GATE_SB_IZ : 2 : 5
+GATE_SH_IZ : 3 : 2
+GATE_HI_GW : 2 : 2
+GATE_IZ_MD : 1 : 1

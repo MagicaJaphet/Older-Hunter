@@ -1,0 +1,11 @@
+Template: NONE
+CeilingDrips: 1
+Clouds: 1
+Palette: 10
+EffectColorA: 12
+EffectColorB: 21
+Effects: BrokenZeroG-0.0326087-20-20, Fog-0.5652174-30-30, LightRain-0.5-152-269, BkgOnlyLightning-1-56-73, ExtraLoudThunder-0.5652174-33-106, GreenSparks-0.5-28-147, 
+PlacedObjects: ColoredLightBeam><2051.41><1055.708><1~217~180~195~189~-12~-462~-32~0.3675079~0~0~1~None~0~0~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1, LightBeam><1298.619><902.349><304~641~778~623~710~11~-71~-199~0.6717629~0~0~1~None~0~0, LightSource><2137.945><1177.073><0.1630435~EffectColor1~-116~-103~50~86.60254~1~0~None~0~0, 
+AmbientSounds: OMNI><msc-shadowgully.ogg><697.8057><174.9526><0.5652174><1, OMNI><msc-unrelentingbreakage.ogg><715.9355><552.4393><0.3586957><1, OMNI><am_rain-mehthunder.ogg><710.5798><262.6449><0.6086956><1, OMNI><am_rain-quietthunder.ogg><699.306><446.5485><0.7065217><1, OMNI><am_rain-rollingthunder.ogg><661.8207><80.58861><0.5108696><1, OMNI><am_rain-rumbles.ogg><670.504><361.45><0.3695652><1, OMNI><SO_WAT-RainishDrips.ogg><654.0874><629.5701><0.8043478><1, 
+FadePalette: 34, 0.2065217, 0.1304348, 0.08695652, 0.08695652, 0.08695652, 0.08695652
+WetTerrain: OFF

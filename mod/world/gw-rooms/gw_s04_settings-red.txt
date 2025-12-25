@@ -1,0 +1,3 @@
+Palette: 11
+FadePalette: 35, 0.5978261
+MorePalette0: 10, 0.5

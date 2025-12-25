@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 1
+RainIntensity: 0
+RumbleIntensity: 0.05434782
+Clouds: 1
+WaterReflectionAlpha: 0.3804348
+Palette: 10
+EffectColorA: 19
+Effects: BrokenZeroG-0.1630435-20-20, ZeroG-0.02173913-20-92, LightBurn-0.4347826-30-30, Desaturation-0.7065217-218-92, Contrast-0.01086957-242-146, SilenceWater-0.5869565-35-108, HeatWave-0.6413044-40-40, 
+PlacedObjects: LightFixture><238.2832><395.6948><RedLight~-87.6795~98~63, LightFixture><488.8558><398.9197><RedLight~17.32051~-10~72, LightFixture><361.1838><397.573><RedLight~17.32051~-10~61, LightFixture><575.0862><129.2112><RedSubmersible~17.32051~-10~13, LightFixture><786.8366><397.384><RedLight~17.32051~-10~17, LightFixture><925.6848><539.1735><RedLight~17.32051~-10~28, LightFixture><868.1813><520.8121><RedLight~17.32051~-10~18, LightFixture><1328.356><157.6263><RedSubmersible~17.32051~-10~68, LightFixture><1200.706><156.1669><RedSubmersible~17.32051~-10~21, LightFixture><1243.611><53.14418><RedSubmersible~17.32051~-10~25, LightFixture><1239.569><542.4135><RedLight~17.32051~-10~93, LightFixture><1485.096><659.7982><RedLight~17.32051~-10~78, LightFixture><1601.483><318.3007><RedLight~17.32051~-10~64, LightSource><1802.829><566.3301><1~EffectColor1~-225~19~-308~-215.3975~1~0~None~0~0, LightFixture><1886.305><336.4554><RedLight~-115.6795~-83~14, LightFixture><2095.83><523.8171><RedLight~17.32051~-10~21, LightFixture><2400.137><337.3953><RedLight~17.32051~-10~5, LightFixture><2115.948><380.9738><RedLight~17.32051~-10~21, LightFixture><2849.448><481.1934><RedLight~17.32051~-10~48, LightFixture><2370.396><654.114><RedLight~17.32051~-10~81, LightFixture><2007.009><23.16971><RedSubmersible~17.32051~-10~97, LightFixture><2492.971><166.4863><RedSubmersible~17.32051~-10~55, 
+AmbientSounds: OMNI><so_wat-moredrips.ogg><685.8004><245.4878><0.5108696><1, OMNI><so_sfx-heartbeat1.ogg><712.0568><457.8019><0.2065217><1, OMNI><so_sfx-underwatersub.ogg><702.5883><328.5705><0.3804348><1, OMNI><so_sfx-blackwidow2.ogg><705.5756><570.152><0.25><1, OMNI><so_ind-heatduct.ogg><703.8921><191.3316><0.4456522><1, 
+FadePalette: 26, 0.1521739, 0.1630435, 0.1521739

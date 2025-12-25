@@ -1,0 +1,5 @@
+Template: NONE
+DangerType: Flood
+Grime: 0.1195652
+Palette: 35
+FadePalette: 10, 0.8043478

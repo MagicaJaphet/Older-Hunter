@@ -1,0 +1,9 @@
+Template: NONE
+CeilingDrips: 0.6413044
+WaterReflectionAlpha: 0.3478261
+Palette: 11
+EffectColorA: 12
+EffectColorB: 13
+Effects: Darkness-0.3695652-30-30, 
+AmbientSounds: OMNI><so_wat-lildrips.ogg><710.6969><448.5572><0.8369565><1, OMNI><AM_IND-Warehouse01.ogg><88.39038><347.5827><0.3369565><1, 
+FadePalette: 35, 0.75

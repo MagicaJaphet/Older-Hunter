@@ -1,0 +1,7 @@
+Clouds: 0.08695652
+WaterReflectionAlpha: 0.3478261
+Palette: 11
+EffectColorB: 20
+Effects: Fog-0.5326087-343-334, Darkness-0.05434782-23-99, WaterDepth-0.06521739-30-30, 
+AmbientSounds: OMNI><AM_ENV-Outside.ogg><717.3999><478.9232><0.5><1, OMNI><AM_ENV-Woods.ogg><501.6175><329.3382><0.4347826><1, 
+FadePalette: 35, 0.7826087, 0.7934783

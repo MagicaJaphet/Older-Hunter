@@ -1,0 +1,10 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 1
+Clouds: 0.9130435
+Palette: 33
+EffectColorA: 11
+EffectColorB: 21
+Effects: BrokenZeroG-0.05434782-20-20, Fog-0.2173913-30-30, LightRain-0.4130435-40-40, GreenSparks-0.0326087-50-50, 
+AmbientSounds: OMNI><AM_RAIN-RollingThunder.ogg><710.8207><309.0629><0.5><1, OMNI><AM_WIN-StrongWnd2.ogg><153.3157><419.8278><0.2282609><1, OMNI><MSC-MetalVariety.ogg><180.072><172.9088><0.1521739><1, 
+FadePalette: 42, 0.1956522, 0.2065217, 0.173913, 0.1630435, 0.1630435, 0.1847826

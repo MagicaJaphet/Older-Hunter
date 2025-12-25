@@ -1,0 +1,13 @@
+Template: NONE
+CeilingDrips: 1
+Clouds: 1
+WaterReflectionAlpha: 0.7282609
+Palette: 10
+EffectColorA: 19
+EffectColorB: 21
+Effects: BrokenZeroG-0.02173913-20-20, LightRain-0.2391304-30-30, BkgOnlyLightning-1-43-76, ExtraLoudThunder-0.1630435-50-91, GreenSparks-0.2717391-47-113, Fog-0.4021739-45-143, DenseFog-0.25-40-40, 
+PlacedObjects: CustomDecal><2126.363><1194.303><-7~94~102~69~128~-19~99.00317~-335.0787~0~0~0~rust2~0.5760869~0.2391304~0.5760869~0.2391304~0.5760869~0.2391304~0.5760869~0.2391304, LightFixture><2888.878><498.6595><RedSubmersible~17.32051~-10~11, LightFixture><2726.995><707.0101><RedSubmersible~17.32051~-10~100, LightBeam><318.7682><1473.735><336~254~836~130~772~-357~-345.019~-239.7426~0.7260875~0~0~1~None~0~0, LightSource><720.423><1292.185><0.1413043~Environment~-811~45~50~86.60254~1~0~None~0~0, LightSource><434.1014><1468.193><0.2282609~Environment~-177~31~-416~-344.3975~1~0~None~0~0, LightSource><1110.899><1492.024><0.2717378~Environment~-361~-44~-416~-344.3975~1~0~None~0~0, 
+AmbientSounds: OMNI><so_wat-rainishdrips.ogg><692.55><368.4984><1><1, OMNI><am_rain-rollingthunder.ogg><401.6801><440.587><0.6413044><1, OMNI><msc-shadowgully.ogg><719.743><177.4499><0><1, OMNI><MSC-MetalVariety.ogg><706.0621><279.3187><0.1521739><1, OMNI><AM_WIN-HowlingWnd.ogg><713.1825><547.8318><0.4021739><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>bm_sh_crypts<eA>vol<eB>0.3108693<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>26<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>681.0536<tB>323.0573<tA>fireChance<tB>1<tA>entrance<tB>3<tA>karma<tB>0<tA>slugcats<tB>White|Yellow|Rivulet|Artificer|Saint|Spear|Gourmand<tA>pos<tB>2684.053<tB>1025.057<tA>handlePos<tB>-227.3553<tB>-120.3553, 
+FadePalette: 34, 0.25, 0.2282609, 0.2391304, 0.2608696, 0.2282609, 0.2282609
+MorePalette0: 21, 0, 0, 0.1956522, 0.08695652, 0.09782609, 0.09782609

@@ -1,0 +1,10 @@
+CeilingDrips: 0.8043478
+Clouds: 0.06521739
+WaterReflectionAlpha: 0.1630435
+Palette: 11
+EffectColorB: 6
+Effects: WaterViscosity-0.4130435-11-63, DirtyWater-0.4782609-268-63, WaterDepth-0.06521739-246-214, Contrast-0.02173913-30-30, SilenceWater-0.9347826-40-40, 
+PlacedObjects: CustomDecal><371.1577><244.0726><-4~394~156~393~158~-3~-343~-125~0.1630435~1~1~pebbles headache~1~0.2717391~0.3913043~1~0.3804348~0~0.3804348~0.1086956, DangleFruit><780.5558><515.1921><0~0~2~3, DangleFruit><812.6287><482.341><0~0~2~3, DangleFruit><164.6243><522.8445><0~0~2~3, DangleFruit><141.8127><466.1899><0~0~2~3, LightSource><491.3158><1522.828><1~White~-660~200~-28~-274.3975~1~0~None~0~0, LightSource><487.8045><1521.942><0.07608695~White~-359~-25~-165~-201.3975~1~1~None~0~0, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><697.4058><524.6254><0.3586957><1, OMNI><AM_IND-Factory01.ogg><731.0986><222.076><0.3478261><0.823913, SPOT><so_wat-moredrips.ogg><710.7829><247.9473><0.5><1.136956><463.7829><154.9473><-123.3553><-39.35535><0><0.6760871, 
+FadePalette: 35, 0.7608696, 0.6956522
+MorePalette0: 9, 0.06521739, 0.09782609

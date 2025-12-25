@@ -1,0 +1,10 @@
+Template: NONE
+DangerType: FloodAndRain
+Clouds: 0.8695652
+WaterReflectionAlpha: 0.5760869
+Palette: 42
+EffectColorA: 1
+Effects: Darkness-0.1086956-20-20, SilenceWater-0.6847826-30-30, LightBurn-0.2934783-40-40, 
+PlacedObjects: LightFixture><1060.846><402.3773><RedLight~17.32051~-10~93, LightSource><540.9485><547.9753><0.04347826~Environment~-414~-5~41~-144.3975~1~1~None~0~0, LightFixture><905><162><RedLight~-126.6795~117~93, 
+AmbientSounds: OMNI><SO_WAT-LilDrips.ogg><703.2824><433.5526><0.5><1, OMNI><MSC-ShadowAlley.ogg><212.3988><384.6164><0.2173913><1.117391, SPOT><AM_RAIN-MehThunder.ogg><702.5936><340.1768><0.4456522><1><646.5936><642.1768><-78.35535><-158.3553><0><1, DIR><SO_WAT-RainishDrips.ogg><698.6907><357.059><0.5><1><37.59175><0, SPOT><waterGurgleLOOP1.wav><707.9477><278.4697><0.5><1><713.9477><-43.53033><-35.35534><-35.35534><0><0.6108697, 
+FadePalette: 33, 0.7826087

@@ -1,0 +1,12 @@
+Template: NONE
+CeilingDrips: 1
+Clouds: 0.8913044
+WaterReflectionAlpha: 0
+Palette: 10
+EffectColorA: 20
+EffectColorB: 21
+Effects: BrokenZeroG-0.01086957-20-20, Fog-0.4347826-30-30, LightRain-0.3695652-40-40, BkgOnlyLightning-1-50-50, ExtraLoudThunder-0.4673913-60-60, GreenSparks-0.3586957-70-70, SilenceWater-0.25-80-80, 
+PlacedObjects: ColoredLightBeam><158.547><601.0896><-26~174~825~119~761~-208~-271~-199~0.7042482~0~0~1~None~0~0~Environment~Environment, InsectGroup><224.3547><215.3546><-245~-1~0~0~FireFly~0.3155458, 
+AmbientSounds: OMNI><AM_ENV-CityTone.ogg><733.2066><562.9453><0.3695652><1, SPOT><so_wat-lildrips.ogg><693.5999><444.8268><0.5><1><353.6151><220.84><-35.35534><-35.35534><0><0.3065219, OMNI><msc-shadowgully.ogg><710.1871><176.5706><0.5><1, OMNI><msc-lowgroans.ogg><693.6506><233.6316><0.1956522><1, OMNI><so_wat-rainishdrips.ogg><269.3856><400.8359><0.5><1, 
+FadePalette: 34, 0.1847826
+MorePalette0: 38, 0.06521739

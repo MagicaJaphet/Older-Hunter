@@ -1,0 +1,9 @@
+Template: NONE
+WaveAmplitude: 0
+SecondWaveAmplitude: 0.3478261
+Clouds: 0
+Palette: 35
+Effects: Fog-0-20-20, 
+PlacedObjects: BrokenShelterWaterLevel><327.9295><374.8382><, 
+AmbientSounds: OMNI><so_sfx-underwatersub.ogg><738.564><502.5605><0.5869565><1, OMNI><msc-unrelentingbreakage.ogg><605.4391><572.5652><0.1630435><0.8434783, OMNI><AM_RAIN-Rumbles.ogg><725.1506><298.6183><0.5><1, 
+FadePalette: 10, 0.6847826

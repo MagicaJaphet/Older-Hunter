@@ -1,0 +1,9 @@
+Template: NONE
+CeilingDrips: 1
+Clouds: 1
+Palette: 10
+Effects: BrokenZeroG-0.4347826-20-20, ZeroG-0.2717391-34-73, SilenceWater-0.326087-31-122, HeatWave-0.4347826-36-96, Contrast-0.01086957-30-30, WaterDepth-0.01086957-40-40, 
+PlacedObjects: LightFixture><748.1016><635.3718><RedSubmersible~17.32051~-10~0, LightFixture><1305.828><454.5298><RedSubmersible~17.32051~-10~0, LightFixture><1202.187><725.9192><RedLight~17.32051~-10~0, LightFixture><140.2905><773.3405><RedLight~17.32051~-10~49, 
+AmbientSounds: OMNI><am_rain-rumbles.ogg><704.736><202.5505><0.08695652><1, OMNI><SO_SFX-DeepLake.ogg><694.2488><387.05><0.5><1, SPOT><SO_IND-Boiler.ogg><718.412><534.1328><0.5><1><937.5344><262.3086><3.644653><-14.35534><0><0.4804349, OMNI><so_sfx-blackwidow2.ogg><698.6765><489.436><0.25><0.9021739, 
+FadePalette: 27, 0.2282609, 0.2282609
+MorePalette0: 38, 0.173913, 0.173913

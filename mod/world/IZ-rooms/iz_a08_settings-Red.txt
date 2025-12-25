@@ -1,0 +1,10 @@
+Template: NONE
+Clouds: 1
+Palette: 10
+EffectColorA: 19
+EffectColorB: 21
+Effects: Darkness-0-20-20, Fog-0.4782609-17-89, Contrast-0.01086957-30-30, 
+PlacedObjects: LightFixture><693.4069><551.124><RedLight~17.32051~-10~47, KarmaFlower><397.4427><299.9466><0~0~22~50, 
+AmbientSounds: OMNI><AM_IND-ElectricHum01.ogg><639.8494><336.9236><0.3152174><0.8043478, OMNI><AM_ENV-LightWind.ogg><700.2255><516.4485><0><0.4717391, OMNI><so_sfx-underwatersub.ogg><495.6013><574.1337><0.5><1, SPOT><Basic Mech.ogg><714.3336><445.111><0.5><1><643.3336><576.111><-35.35534><-35.35534><0><0.2304349, 
+FadePalette: 34, 0.2608696
+MorePalette0: 0, 0

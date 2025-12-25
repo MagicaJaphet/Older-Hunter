@@ -1,0 +1,12 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 1
+Clouds: 0.9891304
+Grime: 0.6956522
+Palette: 34
+EffectColorA: 3
+EffectColorB: 0
+Effects: BrokenZeroG-0.07608695-212-54, LightBurn-0-92-270, Fog-0.3586957-20-20, LightRain-0.4347826-30-30, SilenceWater-0.4673913-40-40, BkgOnlyLightning-0.1956522-50-50, GreenSparks-0.09782609-60-60, 
+PlacedObjects: LightFixture><3365.458><1119.575><RedLight~17.32051~-10~35, LightFixture><451.1473><764.3853><RedLight~17.32051~-10~25, LightFixture><724.735><359.6862><RedSubmersible~17.32051~-10~77, LightFixture><764.606><486.8117><RedSubmersible~17.32051~-10~41, LightFixture><785.6389><257.4265><RedSubmersible~17.32051~-10~49, LightFixture><1034.155><1266.166><RedLight~17.32051~-10~11, WallMycelia><2634.759><763.6828><0~100, WallMycelia><2993.288><624.3832><-66~94, WallMycelia><3385><1229><-66~94, LightFixture><2974.121><1415.08><RedLight~17.32051~-10~82, 
+AmbientSounds: OMNI><SO_WAT-RainishDrips.ogg><718.1172><354.8504><0.5><1, OMNI><SO_WAT-ProperDrips.ogg><727.3305><435.8562><0.2065217><1, OMNI><SO_WAT-MoreDrips.ogg><636.0268><499.0518><0.2282609><1, OMNI><SO_ENV-StrongWnd.ogg><512.1615><182.6794><0.173913><1.391304, OMNI><AM_RAIN-Rumbles.ogg><477.8073><596.0583><0.2608696><1, OMNI><AM_IND-SuperStructure.ogg><721.8211><489.1606><0.1847826><1, OMNI><rwtw_medrain_loop.ogg><706.2457><173.7><0.25><1, 
+FadePalette: 10, 0.8478261, 0.8586956, 0.8586956, 0.8913044, 0.8913044, 0.9130435, 0.9347826

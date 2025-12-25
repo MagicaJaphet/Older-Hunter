@@ -1,0 +1,12 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0.06521739
+RumbleIntensity: 0.25
+Clouds: 1
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 23
+Effects: BrokenZeroG-0.05434782-20-20, Contrast-0.01086957-30-30, Darkness-0.25-40-40, 
+PlacedObjects: LightFixture><642.1758><397.053><RedLight~17.32051~-10~100, LightFixture><251.9999><468><RedLight~17.32051~-10~100, LightFixture><433.7941><225.4153><RedLight~17.32051~-10~100, WallMycelia><249.7><140.7437><-114~111, WallMycelia><465.1873><146.7792><-114~111, CoralStem><148.1763><152.5641><192~-4, 
+AmbientSounds: OMNI><SO_WAT-LilDrips.ogg><717.3018><428.5265><0.5><1, OMNI><SO_IND-NoiseMech.ogg><724.2316><264.8008><0.1086956><1, OMNI><SO_IND-WeirdVent.ogg><534.0734><540.4061><0.2065217><0.7847826, OMNI><MSC-MetalVariety.ogg><743.4742><565.0517><0.1195652><1, OMNI><AM_RAIN-Rumbles.ogg><712.1446><299.67><0.5><1, SPOT><MSC-LowGroans.ogg><707.8141><293.6894><0.2934783><1><938.8141><200.6894><-139.3553><-59.35535><0><0.2956523, 
+FadePalette: 35, 0.2065217

@@ -1,0 +1,8 @@
+Template: NONE
+DangerType: FloodAndRain
+Clouds: 1
+Palette: 23
+EffectColorA: 1
+Effects: BrokenZeroG-0.08695652-20-20, LightBurn-0.1086956-30-30, Contrast-0.0326087-40-40, SSSwarmers-0.05434782-50-50, ZeroG-0.08695652-60-60, 
+PlacedObjects: LightFixture><1096.282><538.6939><RedLight~17.32051~-10~70, LightFixture><1147.019><278.0361><RedLight~17.32051~-10~70, LightFixture><2025.479><582.3596><RedLight~17.32051~-10~70, LightFixture><130.9999><495.0055><RedLight~17.32051~-10~70, LightFixture><197.9999><239><RedLight~17.32051~-10~70, LightFixture><173.3069><942.9985><RedLight~17.32051~-10~70, LightFixture><260.2003><1395.208><RedLight~17.32051~-10~70, LightFixture><1356><1019><RedLight~17.32051~-10~70, LightFixture><1198.374><1436.442><RedLight~17.32051~-10~70, LightFixture><1882><1021.999><RedLight~17.32051~-10~70, LightFixture><1883.993><1363><RedLight~17.32051~-10~70, SuperStructureFuses><2012.668><132.2526><50~162, WallMycelia><150.8574><640.4333><-5~97, 
+FadePalette: 26, 0.1847826, 0.1956522, 0.1847826, 0.1847826

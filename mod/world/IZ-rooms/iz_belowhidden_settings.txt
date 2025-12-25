@@ -1,0 +1,17 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.8043478
+WaveSpeed: 0.4921029
+WaveLength: 0.9960514
+WaveAmplitude: 9.685838E-17
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 1
+Grime: 1
+WaterReflectionAlpha: 0.2826087
+Palette: 10
+Effects: BrokenZeroG-0.2065217-20-20, Fog-0-19-61, Darkness-0.5978261-22-111, SilenceWater-0.5760869-304-90, WaterDepth-0.08695652-30-30, 
+PlacedObjects: LightFixture><553.3546><744.5632><RedLight~17.32051~-10~53, LightBeam><362.5985><351.9314><118~521~285~514~358~-5~-290~-198~0.37262~0~0~1~None~0~0, 
+AmbientSounds: OMNI><so_wat-properdrips.ogg><728.6622><386.6797><0.6304348><1, OMNI><so_ind-noisemech.ogg><710.0284><281.698><0><1, OMNI><msc-lowgroans.ogg><699.9232><489.8154><0.1195652><1, OMNI><AM_RAIN-Rumbles.ogg><585.6962><385.9612><0.3695652><1, OMNI><AM_ENV-LightWind.ogg><679.5567><591.4486><0.3913043><0.6869565, 
+FadePalette: 35, 0.2173913
+MorePalette0: 0, 0.09782609

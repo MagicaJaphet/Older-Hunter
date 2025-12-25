@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.9347826
+RainIntensity: 0.2065217
+RumbleIntensity: 0.3369565
+Grime: 0.3478261
+Palette: 22
+EffectColorA: 19
+Effects: Desaturation-0-20-20, SilenceWater-0.7391304-28-61, Contrast-0.0326087-28-105, BrokenZeroG-0.1413043-30-30, ZeroG-0.2282609-40-40, 
+PlacedObjects: LightFixture><412.1963><1109.123><RedLight~17.32051~-10~84, LightFixture><1095.344><512.3757><RedSubmersible~17.32051~-10~4, LightBeam><819.3066><733.0511><-150~209~214~148~217~-29~-103.3805~110.9833~0.7369564~1~0~1~None~0~0, InsectGroup><1596.147><689.3168><-125~109~-201~127~FireFly~0.5, LightSource><2089.104><655.4482><1~EffectColor1~-375~-17~50~86.60254~1~0~None~0~0, 
+AmbientSounds: OMNI><AM_IND-Midsex01.ogg><652.3223><150.0635><0.3804348><1, OMNI><msc-metalvariety.ogg><338.8571><108.4189><0.1086956><1, OMNI><am_rain-rumbles.ogg><479.8574><519.9187><0.4347826><1, 
+FadePalette: 25, 0.6086956, 0.7173913, 0.7608696
+MorePalette0: 10, 0.5978261, 0.6630435, 0.7173913

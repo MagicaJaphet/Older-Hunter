@@ -1,0 +1,8 @@
+CeilingDrips: 0.7608696
+Clouds: 0.8586956
+Palette: 11
+EffectColorB: 12
+Effects: Fog-0.3152174-30-30, SunBlock-0-40-40, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><689.8578><518.6685><0.4347826><1, OMNI><AM_ENV-WinterTrees.ogg><730.0862><387.8853><0.5><1, OMNI><AM_IND-Factory01.ogg><703.8402><217.1203><0.1086956><1.136956, OMNI><so_sfx-doomsday.ogg><700.054><294.2897><0><1, OMNI><so_sfx-morse.ogg><686.804><160.1926><0><1, OMNI><so_nat-lildrips.ogg><245.949><233.5194><0.5><1, 
+FadePalette: 35, 0.6956522, 0.7065217
+MorePalette0: 9, 0.2173913, 0.2173913

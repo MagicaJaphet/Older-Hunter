@@ -1,0 +1,7 @@
+Template: NONE
+Palette: 11
+EffectColorB: 12
+AmbientSounds: OMNI><SO_WAT-LilDrips.ogg><706.0533><429.964><0.5><1, OMNI><AM_ENV-WinterTrees.ogg><-26.38263><339.3503><0.5><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_39 - lack of comfort<eA>vol<eB>0.3<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>32.6087<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>65<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>556.3043<tB>361.5575<tA>fireChance<tB>1<tA>entrance<tB>1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>870.3043<tB>431.5575<tA>handlePos<tB>-217.3553<tB>-194.3553, 
+FadePalette: 35, 0.7282609, 0.7391304
+MorePalette0: 9, 0.1956522, 0.1521739

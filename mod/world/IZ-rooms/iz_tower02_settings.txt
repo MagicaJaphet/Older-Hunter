@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 1
+WaveSpeed: 0.5004572
+WaveLength: 0.9997714
+WaveAmplitude: 0.04828822
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Palette: 34
+EffectColorB: 21
+Effects: BrokenZeroG-0.01086957-20-20, Fog-0.2717391-30-30, Contrast-0-40-40, LightRain-0.3913043-50-50, WaterDepth-0-60-60, SilenceWater-0.4891304-70-70, BkgOnlyLightning-0.4782609-80-80, GreenSparks-0.2282609-90-90, 
+AmbientSounds: SPOT><SO_WAT-MoreDrips.ogg><725.6115><415.8942><0.5><1><295.6115><383.8941><-262.3553><-73.35535><0><0.1, OMNI><SO_WAT-RainishDrips.ogg><84.4104><476.6788><1><1, OMNI><AM_RAIN-RollingThunder.ogg><368.6861><558.9395><0.5108696><1, OMNI><MSC-HeavyCreaking.ogg><599.845><609.426><0.3478261><1, OMNI><Noise Wind.wav><685.3404><162.8216><0.4021739><1, 
+FadePalette: 10, 0.7608696

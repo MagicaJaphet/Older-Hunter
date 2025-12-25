@@ -1,0 +1,11 @@
+Template: NONE
+Clouds: 1
+BkgDroneVolume: 0.01739137
+Palette: 23
+EffectColorA: 2
+EffectColorB: 2
+Effects: BrokenZeroG-0.6195652-20-20, ZeroG-0.2282609-30-30, SkyBloom-1-40-40, 
+PlacedObjects: LightFixture><121.8633><2094.835><RedLight~17.32051~-10~6, LightFixture><62.37241><1897.658><RedLight~17.32051~-10~8, LightFixture><726.2924><2105.805><RedLight~17.32051~-10~72, LightFixture><839.0527><1779.783><RedLight~17.32051~-10~75, GravityDisruptor><470.5836><1889.531><, WallMycelia><375.2798><2162.198><0~100, LightFixture><469.6788><1890.188><DeepProcessing~17.32051~-10~36, 
+AmbientSounds: OMNI><AM_IND-Midsex01.ogg><101.3018><386.527><0><1, OMNI><MSC-ShadowGully.ogg><691.8168><229.8302><0><1, OMNI><SO_IND-NoiseMech.ogg><410.9163><137.1388><0.1413044><1, OMNI><msc-unrelentingbreakage.ogg><741.3534><448.614><0.2717391><0.6086956, DIR><SO_IND-Survey.ogg><776.0561><333.4509><0.3043478><1><117.8277><0, SPOT><SO_SFX-Doomsday.ogg><402.174><289.565><0.3586957><1><480.5736><1876.959><-35.35534><-35.35534><0><1, SPOT><rwtw_ar_device.ogg><688.5803><101.4332><0.2065217><0.2369565><1139.673><2246.443><-56.35535><-51.35535><0><1, SPOT><so_sfx-drowning.ogg><167.804><274.1926><0.326087><1><453.067><416.4949><-152.3553><-96.35535><0><0.3391306, 
+FadePalette: 35, 0.6521739, 0.6630435, 0.6630435
+MorePalette0: 10, 0.75, 0.75, 0.7608696

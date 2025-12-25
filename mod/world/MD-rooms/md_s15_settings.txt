@@ -1,0 +1,12 @@
+Template: NONE
+DangerType: None
+Grime: 1
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 23
+EffectColorA: 19
+Effects: ZeroGSpecks-0-42-78, Bloom-0.09782609-298-135, BrokenZeroG-0.08695652-20-20, 
+PlacedObjects: LightSource><923.7382><638.4496><0.4565217~EffectColor1~-376~122~-42~-188.3975~0~0~None~0~0, LightFixture><647.448><437.2216><RedLight~17.32051~-10~90, 
+AmbientSounds: OMNI><SO_SFX-Drowning.ogg><652.0336><660.8029><0.4456522><1, OMNI><SO_IND-MechHum02.ogg><725.0211><296.3011><0.3586957><0.4326087, OMNI><MSC-LowGroans.ogg><739.9493><421.7332><0.2282609><1, OMNI><AM_RAIN-QuietThunder.ogg><574.6328><461.1496><0.5><1, 
+FadePalette: 17, 0.3043478
+WetTerrain: OFF

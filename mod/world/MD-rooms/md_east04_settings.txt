@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.7717391
+RainIntensity: 0.04347826
+RumbleIntensity: 0.4456522
+Clouds: 1
+Palette: 10
+EffectColorA: 3
+Effects: BrokenZeroG-0.02173913-20-20, Fog-0.1195652-30-30, Contrast-0.02173913-20-102, 
+PlacedObjects: SuperStructureFuses><1554.117><7.253517><351~72, WallMycelia><1112.14><605.4575><-45~29, WallMycelia><1510.978><577.5513><-71~40, LightSource><1357.57><671.6159><0.1521739~Environment~-698~-196~-48~-319.3974~1~0~None~0~0, LightFixture><177.8558><421.6113><RedLight~17.32051~-10~55, LightSource><175.4039><654.8279><0.1086956~Environment~1077~-578~-46.00119~-359.3966~1~0~None~0~0, LightSource><1171.765><109.4931><0.09782609~Environment~-680~307~50~86.60254~1~0~None~0~0, LightSource><701.4011><607.2797><0.109038~White~-663~74~-617.9924~-219.3593~0~0~Fade~0.3254567~0, 
+AmbientSounds: OMNI><so_wat-moredrips.ogg><719.8218><251.3133><0.5><1, OMNI><so_ind-noisemech.ogg><744.6118><521.3342><0.1630435><1, OMNI><so_ind-mechhum02.ogg><711.9486><392.7263><0.4347826><0.4913043, OMNI><AM_ENV-LightWind.ogg><720.9483><317.974><0.2173913><1, OMNI><am_rain-rumbles.ogg><553.3461><463.8723><0.5><1, 
+FadePalette: 35, 0.2934783, 0.2934783
+MorePalette0: 23, 0.5434783, 0.5543478

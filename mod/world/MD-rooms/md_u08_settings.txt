@@ -1,0 +1,8 @@
+Template: NONE
+Clouds: 1
+Palette: 35
+EffectColorA: 18
+Effects: BrokenZeroG-0.02173913-20-20, LightBurn-0.1195652-30-30, FireFlies-0.09782609-40-40, GreenSparks-0.3913043-50-50, SilenceWater-0.6847826-60-60, 
+PlacedObjects: LightSource><311.0392><1381.465><0.01086957~EffectColor1~-485~-280~-314~-523.3975~1~1~None~0~0, LightSource><411.8201><1239.646><0~EffectColor1~-684~219~50~86.60254~1~1~None~0~0, LightSource><772.2804><1418.081><0~EffectColor1~-452~-203~-191~-585.3975~1~1~None~0~0, LightSource><847.0078><1313.884><0.7071851~EffectColor1~-327~31~50~86.60254~1~0~None~0~0, LightFixture><411.6736><346.2651><RedLight~-398.6795~70~2, LightFixture><684.0766><355.1501><RedLight~17.32051~-10~73, 
+AmbientSounds: OMNI><AM_IND-Midsex03.ogg><733.2194><552.4476><0.326087><1, OMNI><AM_RAIN-Rumbles.ogg><730.198><456.778><0.2391304><1, OMNI><MSC-MetalVariety.ogg><702.431><281.3123><0.1847826><0.8630434, OMNI><AM_IND-DeepHum.ogg><697.5615><344.4403><0.4673913><1, 
+FadePalette: 10, 0.8260869, 0.8260869

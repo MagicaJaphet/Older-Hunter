@@ -1,0 +1,12 @@
+Template: NONE
+DangerType: FloodAndRain
+CeilingDrips: 0.8369565
+RainIntensity: 0.6630435
+RumbleIntensity: 0.5217391
+Clouds: 1
+Palette: 10
+EffectColorA: 1
+Effects: BrokenZeroG-0.01086957-20-20, SilenceWater-0.8043478-30-30, GreenSparks-0.2934783-40-40, BkgOnlyLightning-0.09782609-32-100, LightBurn-0.1521739-50-50, BorderPushBack-1-60-60, Contrast-0.01086957-70-70, 
+PlacedObjects: LightSource><444.8781><678.2556><0.04480511~White~-1060~-672~-514.0156~-380.4838~1~0~None~0~0, LightSource><1702.131><543.6216><0.07608695~Environment~-589~1~-365.0303~-316.2965~1~0~None~0~0, LightSource><1388.977><63.04209><0.02306598~White~-1060~-672~-261.0187~96.50726~1~0~None~0~0, LightFixture><1631.685><244.9849><RedLight~17.32051~-10~5, LightFixture><990.067><493.002><RedLight~17.32051~-10~5, LightFixture><313.1745><525.8791><RedLight~17.32051~-10~81, 
+AmbientSounds: OMNI><MSC-MetalVariety.ogg><55.56219><190.3188><0.1630435><1, OMNI><AM_IND-Midsex02.ogg><207.9193><384.1065><0.3369565><1, OMNI><SO_WAT-MoreDrips.ogg><706.2737><414.8014><0.5><1, OMNI><waterGurgleLOOP3.wav><757.9946><247.5501><0.2391304><0.7847826, SPOT><SO_NAT-WindTunnel.ogg><689.793><544.5547><0.3586957><0.726087><1008.793><337.5547><-66.35535><-37.35535><0><0.2956523, 
+FadePalette: 35, 0.1304348, 0.1304348, 0.1304348

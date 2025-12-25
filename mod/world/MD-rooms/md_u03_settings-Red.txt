@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: Flood
+Clouds: 1
+BkgDroneVolume: 0
+Palette: 23
+EffectColorA: 2
+EffectColorB: 17
+Effects: BrokenZeroG-0.05434782-20-20, Darkness-0.2826087-250-101, Contrast-0.04347826-247-37, GreenSparks-0.04347826-8-102, SilenceWater-0.8586956-30-30, WaterDepth-0.04347826-625-495, 
+PlacedObjects: PCPlayerSensitiveLightSource><270.1918><608.3441><0.1956522~0.5294654~0.10869~EffectColor1~-257~82~-168~-4~-179~-341.3975~0, InsectGroup><647.3277><521.6014><-318~116~-563~-56~FireFly~0.1521739, LightSource><728.8253><624.5624><0.1847826~Environment~-262~87~-231.7529~-493.2742~1~0~None~0~0, LightFixture><400.3955><672.3279><RedLight~17.32051~-10~72, LightFixture><74.73883><557.4497><RedLight~17.32051~-10~28, LightFixture><1251><469><RedLight~17.32051~-10~0, ZapCoil><431.7728><697.3019><323~31, LightFixture><1864.037><215.381><RedSubmersible~17.32051~-10~0, LightFixture><602.811><714.6246><ZapCoilLight~17.32051~-10~61, 
+AmbientSounds: SPOT><AM_IND-SuperStructure.ogg><725.8295><492.8165><0.1847826><1><585.9125><852.8239><-814.3553><-145.3553><0><1, OMNI><AM_IND-Midsex03.ogg><575.8748><282.6563><0.2282609><1, OMNI><AM_RAIN-QuietThunder.ogg><527.5936><111.8232><0.2391304><1, SPOT><MSC-ElectricPulse.ogg><136.415><159.431><0.2826087><1.821739><-7.173889><721.9409><-35.35534><-35.35534><0><0.7956523, SPOT><rwtw_ar_dripworks.ogg><703.0701><171.3373><0.2826087><1><1347.07><745.3373><-219.3553><-183.3553><0><1, SPOT><rwtw_deeprumble_01.ogg><704.6157><324.1018><0.5><1><2856.626><570.4678><-256.3553><-125.3553><0><1, 
+FadePalette: 35, 0.173913, 0.1956522, 0.25, 0.2282609

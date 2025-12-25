@@ -1,0 +1,9 @@
+Template: NONE
+Clouds: 0.9456522
+Palette: 10
+EffectColorA: 12
+EffectColorB: 21
+Effects: Fog-0.7608696-20-20, SilenceWater-0.3369565-253-45, GreenSparks-0.2173913-40-79, BkgOnlyLightning-1-30-96, ExtraLoudThunder-0.3695652-246-117, Lightning-0-41-99, BrokenZeroG-0.01086957-110-145, AboveCloudsView-0.02173913-186-187, LightRain-0.2826087-30-30, DenseFog-0.5652174-40-40, 
+AmbientSounds: OMNI><msc-unrelentingbreakage.ogg><693.2333><613.4493><0.1413043><1, OMNI><AM_RAIN-RollingThunder.ogg><524.4774><392.9487><0.423913><1, OMNI><AM_WIN-StrongWnd2.ogg><701.9483><507.9739><0.2826087><1, OMNI><MSC-ShadowGully.ogg><141.2089><240.6957><0.2391304><1, OMNI><rwtw_medrain_loop.ogg><707.5805><171.8938><0.1521739><1.078261, 
+FadePalette: 34, 0.2934783, 0.2934783, 0.2934783
+MorePalette0: 38, 0.05434782, 0.05434782, 0.05434782

@@ -1,0 +1,17 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0.06521739
+WaveSpeed: 0
+Clouds: 1
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 1
+Palette: 44
+EffectColorA: 19
+EffectColorB: 21
+Effects: BrokenZeroG-0.7717391-20-20, ZeroG-0.9347826-16-70, Desaturation-0-524-18, Contrast-0.1086956-946-431, LightBurn-0.5652174-563-361, SunBlock-1-177-156, SSMusic-0.6086956-275-11, 
+PlacedObjects: ColoredLightBeam><-93.20471><123.019><-62~3087~4223~3185~4134~1~565~490~0.9960599~0~0~0~Flash~0.705236~0~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1, ColoredLightBeam><25.06006><3166.305><8~-2971~4083~-2995~4124~12~489~-194~0.997826~0~0~0~Flash~0.7061456~0~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1, CellDistortion><2044.055><1805.044><-2164~-18~50~86.60254~0.1196634~0.4130435~0.2932753~0.1086956, EnergySwirl><1986.114><1785.726><EffectColor2~-2405~-249~165.5724~357.6239~1, 
+AmbientSounds: OMNI><MSC-LowGroans.ogg><487.7653><544.4494><0.2608696><1, OMNI><SO_IND-FactoryM.ogg><436.8513><432.3275><0.3586959><0.4326087, OMNI><Mech Multiactive Highpass.wav><527.5408><133.0542><0><1, OMNI><SO_IND-Survey.ogg><264.4257><367.6545><0.3369565><1, OMNI><rwtw_ar_morana.ogg><320.8405><216.3794><0.3478261><1.9, OMNI><rwtw_ar_gearworks.ogg><701.4445><509.2036><0.5><1, OMNI><rwtw_ar_synthhell.ogg><612.2673><263.5508><0.4347826><1, SPOT><RWTW_AR_ErrorBop.ogg><724.8314><337.8575><0.6956522><0.9413043><1992.304><1701.625><-205.3553><-193.3553><0><1, OMNI><RWTW_AR_Device.ogg><165.5023><233.95><0.3695652><0.276087, 
+FadePalette: 23, 0.3913043, 0.3913043, 0.423913, 0.4673913, 0.4673913, 0.3913043, 0.3913043, 0.3913043, 0.3913043, 0.3913043, 0.3913043, 0.3913043, 0.3913043, 0.3913043, 0.3913043, 0.3913043
+MorePalette0: 34, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25, 0.25

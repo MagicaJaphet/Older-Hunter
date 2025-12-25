@@ -1,0 +1,9 @@
+Template: NONE
+CeilingDrips: 1
+Palette: 11
+EffectColorA: 12
+EffectColorB: 12
+Effects: DirtyWater-0.3478261-20-20, 
+AmbientSounds: OMNI><SO_WAT-OpenFlow.ogg><712.2893><490.5539><0.4782609><1, OMNI><AM_ENV-LightWind.ogg><486.0548><562.5436><0.5><0.8434783, 
+FadePalette: 35, 0.75, 0.75, 0.7608696
+MorePalette0: 9, 0.2282609, 0.2173913, 0.2282609

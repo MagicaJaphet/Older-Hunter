@@ -1,0 +1,21 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 1
+RainIntensity: 1
+RumbleIntensity: 1
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04999999
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.7608696
+RandomItemDensity: 0.6847826
+RandomItemSpearChance: 0.6565217
+Palette: 42
+EffectColorA: 21
+EffectColorB: 8
+Effects: DirtyWater-0.05434782-0-0, SilenceWater-0.5217391-273-18, WaterDepth-0.1195652-273-77, Fog-0.5869565-20-20, LightRain-0.4565217-30-30, 
+PlacedObjects: LightFixture><910.6653><337.6375><RedLight~17.32051~-10~35, LightFixture><312.575><543.9354><RedLight~17.32051~-10~67, DangleFruit><610.5965><504.4252><0~0~2~3, DangleFruit><665.6089><472.4177><0~0~2~3, DangleFruit><640.6789><428.3389><0~0~2~3, 
+AmbientSounds: SPOT><SO_WAT-MoreDrips.ogg><560.3516><576.134><0.5><1><719.3516><383.134><-341.3553><-233.3553><0><0.3717393, SPOT><SO_WAT-ProperDrips.ogg><567.3648><461.1474><0.5><1><2175.365><420.1474><-51.35535><-209.3553><0><0.5456523, SPOT><SO_IND-Fridge.ogg><596.0953><336.8242><0.1847826><1><3371.095><864.8245><-241.3553><-289.3553><0><0.4152175, OMNI><MSC-RitualMetal.ogg><618.4209><251.1461><0.1521739><1, OMNI><MSC-ShadowAlley.ogg><820.4478><140.9706><0.2282609><1, OMNI><MSC-UnrelentingBreakage.ogg><142.2996><517.1938><0.1413043><1, OMNI><Deep Weird Wind.wav><61.70007><209.8063><0.1521739><1, OMNI><SO_WAT-RainishDrips.ogg><701.8862><355.8965><0.5><1, OMNI><AM_RAIN-Rumbles.ogg><546.5838><132.6388><0.5><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>NA_04 - Silicon<eA>vol<eB>0.1260867<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>84.78261<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>209.6836<tB>480.9207<tA>fireChance<tB>1<tA>entrance<tB>2<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>3329.683<tB>1086.921<tA>handlePos<tB>-179.3553<tB>-167.3553, 
+FadePalette: 33, 0.6304348, 0.6304348, 0.6521739, 0.7173913, 0.8586956, 0.8695652, 0.8695652, 0.8804348

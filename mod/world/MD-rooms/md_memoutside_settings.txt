@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: FloodAndRain
+CeilingDrips: 0.6413044
+RumbleIntensity: 0.8804348
+Clouds: 1
+Grime: 0.2717391
+Palette: 10
+EffectColorA: 6
+EffectColorB: 2
+Effects: BrokenZeroG-0.423913-20-20, FireFlies-0.1086956-93-110, Contrast-0.04347826-37-95, Bloom-0.5869565-159-89, 
+PlacedObjects: LightFixture><1183.97><1239.863><RedLight~17.32051~-10~100, LightFixture><490.9499><985.5583><RedLight~17.32051~-10~100, LightFixture><683.2246><1296.657><RedLight~17.32051~-10~100, LightFixture><461><494.0001><RedLight~17.32051~-10~100, LightFixture><963.3673><499.888><RedLight~17.32051~-10~100, LightBeam><770.9066><1057.635><242~479~454~394~349~-320~-399~-182~0~0~0~1~None~0~0, LightSource><907.9813><1061.352><0.4130422~Environment~-529~-104~50~86.60254~1~0~None~0~0, WallMycelia><384.8525><1232.806><-145~85, WallMycelia><1182.219><576.7914><-145~85, CoralStem><519.6057><886.2673><-215~2, LightSource><1215><999.0027><0.4347826~Environment~-453~49~-518~52.60254~1~0~None~0~0, 
+AmbientSounds: OMNI><AM_IND-Midsex02.ogg><769.3746><564.4064><0.3695652><1, OMNI><AM_RAIN-QuietThunder.ogg><516.682><477.5829><0.3369565><1, OMNI><SO_IND-NoiseMech.ogg><699.4487><262.1933><0.1956522><1, OMNI><SO_SFX-Data4.ogg><726.3365><400.6347><0.3152174><0.726087, SPOT><SO_SFX-DataTrans.ogg><733.1364><339.8354><0.326087><0.7065217><1230.202><985.9125><-110.3553><9.644653><0><0.3934784, 
+FadePalette: 23, 1, 1

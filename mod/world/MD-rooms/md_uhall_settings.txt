@@ -1,0 +1,10 @@
+Template: NONE
+DangerType: Flood
+Clouds: 1
+Palette: 10
+EffectColorA: 20
+EffectColorB: 18
+Effects: BrokenZeroG-0.01086957-20-20, Contrast-0.04347826-30-30, SilenceWater-0.7608696-185-86, WaterDepth-0.08695652-183-96, LightBurn-1-33-117, FireFlies-0.173913-40-40, GreenSparks-0.0326087-50-50, 
+PlacedObjects: LightSource><2142.362><314.3641><0.2391304~Environment~-296~127~50~86.60254~1~0~None~0~0, LightSource><2597><585><0.05512005~Environment~-524~93~-254~-211.3975~1~0~None~0~0, LightSource><1555.837><607.1527><0.05499666~White~-499~70~5~-225.3975~1~0~None~0~0, LightFixture><2389.34><430.5217><RedLight~17.32051~-10~87, LightFixture><1467.317><591.4786><RedLight~17.32051~-10~87, LightSource><1296><436><0.2391304~EffectColor2~-170~44~50~86.60254~0~0~None~0~0, LightSource><2505.08><484.8941><0.2391304~EffectColor2~-97~23~50~86.60254~0~0~None~0~0, 
+AmbientSounds: OMNI><SO_WAT-LilDrips.ogg><703.9786><428.6989><0.5><1, OMNI><MSC-LowGroans.ogg><700.8796><294.8403><0.1195652><1.332609, OMNI><AM_IND-SuperStructure.ogg><219.564><227.3236><0.2608696><0.8826087, OMNI><AM_RAIN-MehThunder.ogg><686.6071><338.6399><0.5><1, 
+FadePalette: 25, 0.4347826, 0.4347826

@@ -1,0 +1,8 @@
+Template: NONE
+Clouds: 1
+Palette: 25
+EffectColorA: 1
+Effects: Contrast-0.04347826-20-20, LightBurn-0.2934783-30-30, 
+PlacedObjects: LightFixture><440.5834><599.2693><RedLight~17.32051~-10~72, LightFixture><921.2771><313.5994><RedLight~-59.6795~172~0, LightFixture><463.7059><152.1977><RedLight~17.32051~-10~0, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><800.6475><633.6718><0.07608695><0.9021739, OMNI><SO_NAT-WindTunnel.ogg><801.6251><561.3439><0.1413043><1, OMNI><SO_SFX-Drowning.ogg><804.8347><488.3625><0.3804348><1, OMNI><AM_IND-Welder.ogg><500.5923><189.1774><0.25><0.2565217, 
+FadePalette: 10, 0.3478261

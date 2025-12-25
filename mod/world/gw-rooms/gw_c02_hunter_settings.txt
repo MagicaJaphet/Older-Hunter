@@ -1,0 +1,9 @@
+Clouds: 0.3804348
+Palette: 11
+EffectColorA: 12
+EffectColorB: 13
+Effects: Fog-0.2934783-30-30, 
+PlacedObjects: CustomDecal><467.4625><485.8036><161~-63~76~-202~-73~-95~-317~-322~0.2934783~0.8369565~1~fear iterator~0.25~0.6630435~0.25~0.6630435~0.25~0.6630435~0.25~1, 
+AmbientSounds: OMNI><AM_ENV-WinterTrees.ogg><712.0502><387.9915><0.4021739><0.9413043, OMNI><AM_ENV-LightWind.ogg><734.1574><524.6234><0.423913><0.823913, OMNI><AM_ENV-Pasture.ogg><722.6714><461.6839><0.5><1, 
+FadePalette: 35, 0.7282609, 0.7391304, 0.75
+MorePalette0: 9, 0.1304348, 0.1413043, 0.1521739

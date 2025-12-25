@@ -1,0 +1,15 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 1
+Clouds: 0.9891304
+Grime: 0.25
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 21
+Effects: BrokenZeroG-0.01086957-20-20, Contrast-0.06521739-30-30, Desaturation-0.4021739-40-40, Darkness-0.05434782-50-50, LightRain-0.5-60-60, GreenSparks-0.1086956-51-110, HSLDisplaySnow-0.4347826-778-412-Hue:15.65217-AffectSnowfall:False-Luminosity:0-Saturation:100-Hue:15.65217-AffectSnowfall:False-Luminosity:0-Saturation:100, 
+PlacedObjects: LightSource><-57.51662><1307.137><0.05434782~Environment~660~-271~68.94691~-381.2978~1~1~None~0~0, SnowSource><406.1315><201.3493><Radial~-882~493~50~86.60254~0.4133168~1, SnowSource><587.0001><829.0002><None~-882~493~50~86.60254~0.2938776~1, 
+AmbientSounds: OMNI><SO_WAT-RainishDrips.ogg><721.8647><352.1473><0.5><1, OMNI><AM_NAT-ForestRain.ogg><693.084><500.3885><0.5><1, OMNI><AM_RAIN-RollingThunder.ogg><404.8552><565.83><0.8043478><1, OMNI><MSC-MetalVariety.ogg><694.9306><280.1876><0.1956522><1, OMNI><MSC-UnrelentingBreakage.ogg><715.3558><192.4197><0.09782609><1, OMNI><Noise Wind.wav><122.5934><455.1768><0.3913043><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>RW_72 - Satellite<eA>vol<eB>0.397826<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>84.78261<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>360.1909<tB>282.9402<tA>fireChance<tB>1<tA>entrance<tB>1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>445.3134<tB>263.9063<tA>handlePos<tB>-218.3553<tB>-26.35535, 
+FadePalette: 33, 0.25, 0.25
+BackgroundOffset: -217.3913,-321
+BackgroundType: ATC_OE_Spire

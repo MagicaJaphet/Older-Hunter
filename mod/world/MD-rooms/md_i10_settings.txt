@@ -1,0 +1,14 @@
+Template: NONE
+DangerType: FloodAndRain
+CeilingDrips: 0.8043478
+RainIntensity: 0.7391304
+RumbleIntensity: 0.5978261
+Clouds: 1
+WaterReflectionAlpha: 0
+Palette: 10
+EffectColorA: 19
+EffectColorB: 0
+Effects: BrokenZeroG-0.1304348-20-20, LightBurn-0.1521739-169-61, Contrast-0-155-94, Darkness-0.5-23-122, SilenceWater-0.4456522-40-119, 
+PlacedObjects: LightSource><732.962><1174.447><0.5850213~Environment~-406~36~50~86.60254~1~0~Flash~0.4765114~0, LightSource><737.4294><1171.95><0.6371905~EffectColor1~-283~23~-232~123.6025~1~0~Flash~0.5~0, LightFixture><771.7599><1067.447><RedLight~17.32051~-10~100, LightFixture><667.9603><894.0013><RedLight~17.32051~-10~100, LightFixture><1542><1320><RedLight~17.32051~-10~5, LightSource><1736.924><1019.006><0.05021734~EffectColor1~-91~-1~-232~123.6025~1~1~Flash~0.5~0, WallMycelia><2022.697><1105.5><-171~106, LightSource><2095.765><994.8959><0.173913~Environment~-352~127~-867.9429~172.6077~1~0~None~0~0, LightFixture><1501.437><519.4289><RedSubmersible~17.32051~-10~88, LightFixture><1602.996><176.935><RedSubmersible~17.32051~-10~100, 
+AmbientSounds: SPOT><SO_WAT-OpenFlow.ogg><711.4117><400.1794><0.5><1.136956><587.4117><660.1794><-136.3553><-43.35535><0><0.1760871, OMNI><SO_SFX-DataTrans2.ogg><169.056><258.4516><0.3478261><1, OMNI><MSC-UnrelentingBreakage.ogg><717.6647><186.8866><0.1195652><0.726087, OMNI><AM_RAIN-QuietThunder.ogg><487.8989><222.3275><0.5><1, OMNI><AM_IND-SuperStructure.ogg><688.3716><487.9087><0.2608696><1, 
+FadePalette: 25, 0.3913043, 0.3913043, 0.3913043, 0.3913043

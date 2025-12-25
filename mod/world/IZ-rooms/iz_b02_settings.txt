@@ -1,0 +1,10 @@
+Template: NONE
+CeilingDrips: 1
+Clouds: 1
+Palette: 10
+EffectColorB: 21
+Effects: BrokenZeroG-0.01086957-20-20, Fog-0.4782609-234-226, GreenSparks-0.4673913-249-14, BkgOnlyLightning-1-119-56, ExtraLoudThunder-0.5760869-99-97, LightRain-0.6521739-70-120, 
+PlacedObjects: ExitSymbolHidden><630.1237><279.1228><, LightSource><2173.931><194.837><0.07651022~Environment~-425~64~-712~197.6025~1~0~None~0~0, 
+AmbientSounds: OMNI><so_wat-moredrips.ogg><678.3026><434.5322><0.5><1, OMNI><so_wat-rainishdrips.ogg><677.9199><372.8944><0.5760869><1, OMNI><msc-shadowgully.ogg><722.0516><178.9432><0.5><1, OMNI><msc-lowgroans.ogg><688.0918><240.1276><0.2391304><1, OMNI><AM_WIN-HowlingWnd.ogg><700.0518><547.7767><0.5><1, 
+Triggers: PreRegionBump<tA>event<tB>MusicEvent<eA>songName<eB>moon_siren<eA>vol<eB>0.1695656<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>6<eA>rest<eB>2<eA>fadeIn<eB>26.08696<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>613.9286<tB>305.84<tA>fireChance<tB>1<tA>entrance<tB>1<tA>karma<tB>0<tA>slugcats<tB>, 
+FadePalette: 34, 0.1956522, 0.08695652

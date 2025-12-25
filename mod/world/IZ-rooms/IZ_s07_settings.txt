@@ -1,0 +1,9 @@
+Template: NONE
+DangerType: Flood
+Clouds: 1
+Palette: 10
+EffectColorA: 19
+EffectColorB: 21
+PlacedObjects: LightSource><376.3597><401.1426><1~EffectColor1~0~100~50~86.60254~1~0~Flash~1~0, 
+AmbientSounds: OMNI><so_sfx-underwatersub.ogg><734.0338><506.3029><0.7065217><1, SPOT><AM_IND-Shock01.ogg><703.9749><532.1984><0.5><1><349.9749><418.1984><3.644653><-2.355347><0><0.078261, 
+FadePalette: 34, 0.2391304

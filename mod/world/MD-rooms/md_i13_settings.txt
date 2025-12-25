@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: Flood
+RumbleIntensity: 0.7826087
+Clouds: 1
+Grime: 1
+WaterReflectionAlpha: 1
+Palette: 10
+Effects: BrokenZeroG-0.01086957-20-20, 
+PlacedObjects: LightSource><147.192><456.2468><0.108695~Environment~-914~46~50~86.60254~0~0~None~0~0, LightFixture><472.1406><373.1275><RedSubmersible~-529.6795~-81~15, LightFixture><557><220><RedSubmersible~17.32051~-10~15, LightFixture><334><461><RedSubmersible~-345.6795~-28~15, LightFixture><327><516><RedSubmersible~-341.6795~-25~15, LightFixture><206><271><RedSubmersible~17.32051~-10~15, LightFixture><440><103><RedSubmersible~17.32051~-10~15, LightFixture><391><601><RedSubmersible~17.32051~-10~15, LightFixture><563><382><RedSubmersible~17.32051~-10~15, 
+AmbientSounds: OMNI><waterGurgleLOOP2.wav><719.8585><265.918><0.3804348><0.5304348, OMNI><SO_SFX-BlackWidow2.ogg><736.814><509.5736><0.09782609><1, OMNI><SO_SFX-LakeBottom.ogg><722.1988><162.9781><0.5><1, OMNI><SO_SFX-Data3.ogg><699.3719><411.4037><0.326087><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>OH_02 - Eroded Valve<eA>vol<eB>0.2673917<eA>prio<eB>0.7391304<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>39.13044<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>1001.65<tB>403.5766<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>390.6483<tB>234.5771<tA>handlePos<tB>-35.35534<tB>-35.35534, Spot<tA>event<tB>StopMusicEvent<eA>songName<eB>RW_74 - Aquaphobia<eA>prio<eB>1<eA>type<eB>AllSongs<eA>fadeOut<eB>95.65191<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>664.1626<tB>339.0701<tA>fireChance<tB>1<tA>entrance<tB>2<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>390.1625<tB>235.0701<tA>handlePos<tB>-35.35534<tB>-35.35534, 
+FadePalette: 25, 0.2282609
+MorePalette0: 21, 0.25

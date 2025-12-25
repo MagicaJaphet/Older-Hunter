@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.6413044
+RainIntensity: 0.7282609
+RumbleIntensity: 0.7065217
+Clouds: 1
+Palette: 10
+Effects: BrokenZeroG-0-20-20, FireFlies-0.07608695-30-30, SilenceWater-0.5978261-40-40, Contrast-0.2391304-50-50, 
+PlacedObjects: LightSource><636.5444><637.1951><0.2608696~Environment~-699~-649~81~-273.3975~0~0~None~0~0, LightSource><305.8093><310.3101><0.08695652~Environment~-491~46~50~86.60254~1~0~None~0~0, LightSource><1520.168><620.5676><0.326087~Environment~-570~78~-375~-247.3975~1~0~None~0~0, LightSource><1806><200><0.08695652~Environment~-570~78~-375~-247.3975~1~0~None~0~0, LightFixture><1309.833><550.0679><RedLight~-113.6795~-75~25, LightFixture><1452><652><RedLight~17.32051~-10~25, LightFixture><1117><639><RedLight~17.32051~-10~25, LightFixture><1028><469><RedLight~17.32051~-10~25, LightFixture><1188><307><RedLight~17.32051~-10~25, LightFixture><1674><531><RedLight~17.32051~-10~25, LightFixture><1622><215><RedLight~-265.6795~49~25, LightFixture><1879><299><RedLight~17.32051~-10~25, LightFixture><421><560><RedLight~17.32051~-10~25, LightFixture><310><288><RedLight~17.32051~-10~25, WallMycelia><1476.834><525.0686><-141~-9, WallMycelia><1345.895><618.08><-54~-26, WallMycelia><1240><622><-54~-26, WallMycelia><1133><621><-54~-26, WallMycelia><396><534><-54~-26, 
+AmbientSounds: OMNI><SO_WAT-LilDrips.ogg><727.1556><431.6764><0.5><1, OMNI><waterGurgleLOOP1.wav><710.1935><281.5504><0.1956522><0.7847826, OMNI><SO_IND-Humm.ogg><470.3183><131.188><0.2608696><1, OMNI><MSC-MetalVariety.ogg><708.9325><125.1883><0.08695652><1, OMNI><AM_RAIN-Rumbles.ogg><577.1431><535.169><0.3913043><1, OMNI><AM_IND-SuperStructure.ogg><718.1168><486.8508><0.3043478><0.9413043, SPOT><SO_WAT-Splashes.ogg><742.9181><325.9325><0.5><1><1921.918><290.9325><-78.35535><-44.35535><0><0.4695654, SPOT><SO_WAT-Splashes.ogg><700.0844><324.3622><0.5><1><406.0844><546.3622><-35.35534><-35.35534><0><0.654348, 
+FadePalette: 25, 0.1304348, 0.1304348

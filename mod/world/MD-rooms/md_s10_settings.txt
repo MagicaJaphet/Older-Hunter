@@ -1,0 +1,10 @@
+Template: NONE
+Clouds: 1
+Grime: 0.1086956
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 10
+EffectColorB: 21
+Effects: BrokenZeroG-0.08695652-20-20, 
+AmbientSounds: OMNI><am_rain-quietthunder.ogg><686.775><564.4484><0.1521739><1, OMNI><am_ind-superstructure.ogg><688.054><311.54><0.1195652><1, OMNI><am_sub-blankstate.ogg><712.8097><505.8116><0.326087><1, 
+FadePalette: 33, 0.25

@@ -1,0 +1,14 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 1
+RainIntensity: 0.4891304
+RumbleIntensity: 0.2608696
+Clouds: 1
+Palette: 22
+EffectColorA: 21
+EffectColorB: 6
+Effects: BrokenZeroG-0.5108696-20-20, ZeroG-0.4782609-30-30, Fog-0.3695652-114-106, SuperStructureProjector-0.2608696-238-79, Contrast-0.0326087-57-90, FireFlies-0.2282609-27-153, 
+PlacedObjects: ZapCoil><352.6852><1203.826><37~224, LightFixture><372.8361><1323.635><ZapCoilLight~17.32051~-10~17, SteamPipe><437.8899><1421.333><-21~56, SteamPipe><420.1704><1396.317><-11~76, SteamPipe><402.0999><1012.827><-28~35, LightFixture><232.3015><1095.025><RedLight~0.3204956~-9~76, ColoredLightBeam><796.6998><1276.508><60~258~503~253~514~-271~-690~4~0.8239129~0~0~1~Fade~0.5869565~0~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1~EffectColor1, ZapCoil><347.9499><39.7524><36~235, ZapCoil><606.4102><39.32124><38~223, LightFixture><365.0976><166.0948><ZapCoilLight~17.32051~-10~88, LightFixture><633.1842><168.6134><ZapCoilLight~17.32051~-10~92, SteamPipe><243.556><239.7088><17~52, SteamPipe><310.1254><226.8441><2~100, SteamPipe><286.1533><213.425><-3~68, SteamPipe><308.7247><445.1984><37~-45, ZapCoil><1619.467><407.393><250~36, LightFixture><1751.242><426.8002><ZapCoilLight~17.32051~-10~52, LightFixture><1431.696><1448.311><RedLight~17.32051~-10~12, SteamPipe><1375.641><1216.642><10~78, SteamPipe><1300.889><1409.666><69~61, SteamPipe><1266.71><1437.042><100~32, WallSteamer><1804.575><1128.097><47~-58, LightFixture><1854.91><1069.073><RedLight~17.32051~-10~3, 
+AmbientSounds: OMNI><AM_ENV-SubTerr.ogg><763.1187><605.661><0><1, OMNI><AM_IND-DeepHum.ogg><707.815><315.0609><0.4782609><1, OMNI><so_sfx-datastream.ogg><715.6401><464.3572><0.2065217><1.019565, OMNI><so_sfx-deeplake.ogg><724.55><384.2487><0.4347826><0.6478261, OMNI><so_sfx-lakebottom.ogg><730.1901><244.5592><0><1, OMNI><so_ind-noisemech.ogg><716.8441><528.1253><0><0.9608696, OMNI><AM_RAIN-MehThunder.ogg><335.3124><466.5693><0.5><1, OMNI><AM_IND-SuperStructure.ogg><89.09277><212.6236><0.2934783><0.8434783, 
+FadePalette: 25, 0.8152174, 0.8152174, 0.8043478, 0.8043478
+MorePalette0: 10, 0.5326087, 0.5434783, 0.5978261, 0.6630435

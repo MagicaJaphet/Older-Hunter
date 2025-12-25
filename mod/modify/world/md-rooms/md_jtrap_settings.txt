@@ -1,0 +1,3 @@
+[MERGE]
+PlacedObjects: LightSource><544.4396><2130.059><0.1956516~Environment~-733~-74~50~86.60254~1~1~None~0~0, , 
+[ENDMERGE]

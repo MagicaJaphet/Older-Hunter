@@ -1,0 +1,10 @@
+Template: NONE
+DangerType: FloodAndRain
+Clouds: 1
+BkgDroneVolume: 0.09347833
+Palette: 42
+EffectColorA: 2
+EffectColorB: 21
+Effects: BrokenZeroG-0.08695652-20-20, Fog-0.1521739-30-30, Darkness-0.2608696-40-40, 
+AmbientSounds: OMNI><MSC-Subtundra.ogg><452.7418><114.1998><0.5><1, OMNI><AM_RAIN-Rumbles.ogg><760.0305><57.69766><0.5><1, OMNI><AM_IND-SuperStructure.ogg><709.8633><489.396><0.1413043><1, SPOT><SO_WAT-RainishDrips.ogg><703.2903><355.9459><0.5><1><133.2903><1397.946><-129.3553><-296.3553><0><0.6108697, 
+FadePalette: 32, 0.7608696, 0.8152174

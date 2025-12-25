@@ -1,0 +1,5 @@
+Template: NONE
+Clouds: 1
+Palette: 34
+AmbientSounds: OMNI><SO_SFX-Drowning.ogg><154.8029><378.9429><0.25><1, OMNI><SO_ENV-StrongWnd.ogg><715.1203><476.3477><0.2608696><0.4717391, OMNI><AM_RAIN-Rumbles.ogg><713.129><298.5972><0.3043478><1, SPOT><SO_WAT-Splashes.ogg><691.2464><327.8><0.1521739><1><445.2464><645.8><-35.35534><-35.35534><0><0.4804349, 
+FadePalette: 10, 0.8369565

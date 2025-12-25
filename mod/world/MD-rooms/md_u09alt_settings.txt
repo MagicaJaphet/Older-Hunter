@@ -1,0 +1,16 @@
+Template: NONE
+DangerType: FloodAndRain
+CeilingDrips: 1
+RainIntensity: 0.5
+RumbleIntensity: 0.5217391
+Clouds: 1
+WaterReflectionAlpha: 0
+Palette: 35
+EffectColorA: 18
+EffectColorB: 21
+Effects: BrokenZeroG-0.02173913-20-20, Fog-0.423913-30-30, GreenSparks-0.5434783-40-40, 
+PlacedObjects: LightFixture><1157.839><1585.132><RedLight~17.32051~-10~26, LightFixture><1177.219><1525.948><RedLight~17.32051~-10~88, LightFixture><1843.173><1624.685><RedLight~17.32051~-10~34, LightFixture><108.869><1845.91><RedLight~17.32051~-10~27, LightFixture><3054.942><2738.059><RedLight~17.32051~-10~45, LightFixture><893.852><2682.173><RedLight~17.32051~-10~11, 
+AmbientSounds: OMNI><AM_IND-Midsex01.ogg><730.8799><162.8401><0.326087><1, OMNI><AM_RAIN-Rumbles.ogg><706.2416><293.6998><0.5><1, OMNI><MSC-RitualMetal.ogg><664.6198><66.08978><0.2173913><1, OMNI><SO_WAT-MoreDrips.ogg><712.36><371.8929><0.5><1, SPOT><watergurgleloop3.wav><718.2361><508.9495><0><0.5108696><1543.072><155.9754><-13.35535><-8.355339><0><0.4586958, SPOT><so_wat-splashes.ogg><391.0838><177.6113><0.5><1><1635.184><1131.63><-166.3553><-42.35535><0><0.5456523, OMNI><AM_IND-SuperStructure.ogg><383.7472><432.7><0.4130435><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>moon alarm that is a song because i couldn't fucking convert it into an ambience.<eA>vol<eB>0.03913017<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>19.56522<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>1<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>642.1116<tB>336.834<tA>fireChance<tB>1<tA>entrance<tB>2<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>198.1115<tB>975.8342<tA>handlePos<tB>-35.35534<tB>-35.35534, 
+FadePalette: 10, 0.8478261, 0.8478261, 0.8478261, 0.8478261, 0.8478261, 0.8478261, 0.8478261, 0.8478261
+RoomSpecificScriptActive: ON

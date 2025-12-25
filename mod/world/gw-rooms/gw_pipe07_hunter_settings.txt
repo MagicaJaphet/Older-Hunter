@@ -1,0 +1,15 @@
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.1195652
+Grime: 0.326087
+RandomItemDensity: 0.6086956
+RandomItemSpearChance: 0.2869565
+WaterReflectionAlpha: 0.25
+Palette: 11
+EffectColorB: 13
+Effects: Contrast-0.0326087-71-144, WaterDepth-0.0326087-30-30, WaterViscosity-0.2717391-233-100, DirtyWater-0.3369565-390-297, Brightness-0.02173913-20-20, FireFlies-0-191-39, SkyBloom-1-40-40, BrokenZeroG-0-50-50, 
+PlacedObjects: LightBeam><-21.33545><672.8192><667~840~1270~832~957~-294~-180~200~0.7586955~1~0~1~None~0~0, ExitSymbolHidden><266.8411><1201.379><, 
+AmbientSounds: OMNI><SO_WAT-OpenFlow.ogg><734.6022><492.3847><0.3586957><1, OMNI><AM_ENV-Outside.ogg><683.0627><282.4298><0><1, OMNI><AM_ENV-LightWind.ogg><353.1898><420.4368><0><1.176087, OMNI><AM_WIN-NiceWnd.ogg><605.0519><430.7776><0.3152174><1, OMNI><AM_WIN_Hilltop.ogg><466.9369><217.6788><0.3369565><1, OMNI><MSC-StructureStrain.ogg><113.1627><315.9299><0.1521739><1.508696, 
+FadePalette: 35, 0.6630435, 0.6630435

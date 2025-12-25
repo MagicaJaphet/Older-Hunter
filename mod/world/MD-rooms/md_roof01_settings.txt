@@ -1,0 +1,27 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 1
+RainIntensity: 0.5108696
+RumbleIntensity: 0.2391304
+WaveSpeed: 0.5022463
+WaveLength: 0.9988768
+WaveAmplitude: 0.0003427158
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.9891304
+Grime: 0.1413043
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+RandomItemSpearChance: 0.5260869
+Palette: 35
+EffectColorA: 18
+EffectColorB: 2
+TerrainLight: 0.5978261
+TerrainGooHeight: 0.6847826
+Effects: Contrast-0.0326087-17-57, AboveCloudsView-0-328-23, LightRain-0.3043478-245-141, TinyDragonFly-0.09782609-7-97, DayNight-1-303-301, SkyBloom-0.1956522-20-20, BrokenZeroG-0.04347826-30-30, DenseFog-0.09782609-620-444, 
+PlacedObjects: LightBeam><5348.939><337.8138><148~504~631~441~440~-330~-232~-223~1~0~0~1~None~0~0, DeadSeedCob><4406.945><258.2581><, DeadSeedCob><4354.203><291.0124><, DeadSeedCob><1372.603><302.0651><, SeedCob><1268.073><292.0321><0~0~7~10, CustomDecal><1366.923><51.91476><-2~268~460~212~414~-25~449.0004~157.0015~0.1303804~0.423913~0~rustb1~0.5869565~0.1847826~0.5869565~0.1847826~0.5869565~1~0.5869565~0.1847826, SteamPipe><1096.571><481.3132><21~58, SteamPipe><1178.342><432.1268><-10~55, LightSource><1586.073><533.5207><1~EffectColor1~-214~0~-237~-96.3996~0~0~Flash~0.5~1, LightSource><728.5462><184.1253><0.03222921~EffectColor1~-216~121~-368.5577~144.3846~0~1~None~0~0, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><691.879><541.3408><0.3478261><0.9021739, OMNI><so_wat-rainishdrips.ogg><716.9201><370.1052><0.5><1, OMNI><so_ind-mechhum01.ogg><509.4803><395.199><0.3043478><1, OMNI><rwtw_deeprumble_02.ogg><15.66229><290.1169><0.5><1, OMNI><am_rain-rollingthunder.ogg><173.8181><433.812><0.5><1, OMNI><am_nat-forestrain.ogg><125.3004><134.4436><0.6847826><0.8826087, DIR><msc-metalvariety.ogg><712.0645><492.1754><0.2391304><0.6869565><-175.4898><0, 
+FadePalette: 21, 0.5108696, 0.5108696, 0.5108696, 0.5108696, 0.5108696, 0.5108696
+WetTerrain: OFF
+MorePalette0: 32, 0.1956522, 0.2065217, 0.2065217, 0.2391304, 0.25, 0.2608696
+BackgroundOffset: 217.3913,-18

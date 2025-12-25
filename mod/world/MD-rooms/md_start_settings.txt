@@ -1,0 +1,9 @@
+Template: NONE
+DangerType: None
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 10
+Effects: BrokenZeroG-0.05434782-20-20, 
+PlacedObjects: LightFixture><480.5285><458.3425><RedLight~17.32051~-10~78, LightFixture><335.1987><286.4124><RedLight~17.32051~-10~87, 
+AmbientSounds: OMNI><msc-lowgroans.ogg><563.6143><551.897><0.3586957><1, SPOT><RWTW_FG_FilterSystem.ogg><718.8131><395.4288><0.5><0.9608696><91.8006><522.4041><-35.35534><-35.35534><0><0.904348, 
+FadePalette: 23, 0.2826087

@@ -1,0 +1,5 @@
+Palette: 11
+Effects: WaterDepth-0.09782609-30-30, 
+AmbientSounds: OMNI><so_wat-pour.ogg><715.2973><398.3057><0.3043478><0.4521739, 
+FadePalette: 35, 0.5434783
+MorePalette0: 10, 0.3152174

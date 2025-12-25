@@ -1,0 +1,18 @@
+Template: NONE
+CeilingDrips: 0.7282609
+WaveSpeed: 0.1304348
+WaveLength: 0
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.1086956
+Grime: 0.5217391
+RandomItemSpearChance: 0.7652173
+WaterReflectionAlpha: 0.5
+Palette: 11
+EffectColorA: 7
+EffectColorB: 21
+Effects: Darkness-0.423913-30-30, WaterViscosity-0.2282609-348-110, DirtyWater-0.1847826-42-106, Fog-0.5652174-20-20, Flies-0.2173913-40-61, HeatWave-0.5108696-40-40, LethalWater-1-50-50, Contrast-0.0326087-60-60, ReflectiveWater-1-937-381-Alpha:255-LerpAngle:100, 
+PlacedObjects: MultiplayerItem><535.1331><369.3994><Spear~17.32051~-10~1, CustomDecal><339.3298><345.0667><-17~125~128~228~165~19~-273~38~0.5760869~0.8586956~0~scavmarkdrone~0.4347826~0.7173913~0.4347826~0.5652174~0.4347826~0.8260869~0.4347826~0.6956522, LightSource><464.9852><96.55054><0.6847826~EffectColor1~-936~176~245~134.6025~0~0~None~0~0, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><689.1882><516.3175><0.1521739><0.726087, OMNI><so_wat-openflow.ogg><697.0513><412.7271><0.1956522><0.7652174, OMNI><AM_IND-Factory02.ogg><726.4421><204.4415><0.3586957><0.5891304, OMNI><waterGurgleLOOP2.wav><54.49683><156.3><0.5217391><0.9608696, SPOT><SO_NAT-Burning.ogg><531.1177><234.5883><0.5><1.019565><493.1177><101.5883><-241.3553><2.644653><0><0.5130436, 
+FadePalette: 35, 0.4347826

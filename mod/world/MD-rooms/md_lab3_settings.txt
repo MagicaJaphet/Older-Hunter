@@ -1,0 +1,11 @@
+Template: NONE
+Clouds: 1
+Grime: 0.2934783
+WaterReflectionAlpha: 0
+Palette: 23
+EffectColorA: 2
+EffectColorB: 0
+Effects: BrokenZeroG-0.04347826-20-20, LightBurn-0.25-30-30, Contrast-0.5869565-28-97, ZeroG-0.3695652-40-40, 
+PlacedObjects: LightFixture><98.38763><333.1049><RedLight~17.32051~-10~85, LightFixture><210.1353><56.84943><RedLight~17.32051~-10~85, LightFixture><808.0175><456.9915><RedLight~17.32051~-10~85, LightFixture><816.9564><57.36456><RedLight~17.32051~-10~85, LightSource><581.3965><588.4194><0.5326087~Environment~-796~-314~-231~-295.3975~1~0~None~0~0, WallMycelia><743.6931><377.0522><0~100, 
+AmbientSounds: OMNI><SO_SFX-DataTrans2.ogg><696.2693><413.3009><0.3152174><0.8630434, OMNI><SO_SFX-DataTones.ogg><52.84491><262.6237><0.1956522><1, DIR><MSC-UnrelentingBreakage.ogg><732.4047><189.8241><0.08695652><1><2.05355><0, OMNI><AM_RAIN-Rumbles.ogg><512.6375><380.6653><0.5><1, 
+FadePalette: 26, 0.5978261

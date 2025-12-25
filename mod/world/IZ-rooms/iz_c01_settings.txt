@@ -1,0 +1,9 @@
+Template: NONE
+WaveAmplitude: 0.1304348
+SecondWaveAmplitude: 0.6630435
+Clouds: 1
+Palette: 10
+EffectColorB: 21
+Effects: BrokenZeroG-0.02173913-20-20, Fog-0.423913-30-30, LightRain-0.3913043-92-99, BkgOnlyLightning-1-47-109, ExtraLoudThunder-0.3804348-129-85, GreenSparks-0.326087-273-273, SilenceWater-0.3913043-162-116, WaterFluxMinLevel-0.4021739-186-212, WaterFluxMaxLevel-0.4130435-143-141, WaterFluxFrequency-0.09782609-281-37, WaterDepth-0.0326087-630-446, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><716.0974><519.0753><0.5><0.7456522, OMNI><AM_RAIN-RollingThunder.ogg><706.8461><311.3723><0.9673913><1, OMNI><so_wat-rainishdrips.ogg><455.8408><500.4282><0.4673913><1, OMNI><MSC-ShadowGully.ogg><426.8604><392.3332><0.5652174><1, OMNI><MSC-UnrelentingBreakage.ogg><689.1214><207.8411><0.1630435><1, 
+FadePalette: 34, 0.173913, 0.1630435, 0.1521739, 0.1413043, 0.1413043

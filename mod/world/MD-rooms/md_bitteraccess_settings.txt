@@ -1,0 +1,12 @@
+Template: NONE
+DangerType: FloodAndRain
+Clouds: 1
+BkgDroneVolume: 0
+Palette: 42
+EffectColorA: 11
+EffectColorB: 18
+Effects: BrokenZeroG-0.09782609-20-20, LightBurn-0.173913-30-30, Darkness-0.3586957-40-40, Desaturation-0.1847826-50-50, 
+PlacedObjects: LightSource><914.2726><411.6122><1~EffectColor2~-629~-106~50~86.60254~1~0~None~0~0, LightFixture><392.395><359.3884><RedLight~17.32051~-10~51, LightFixture><587.2486><1256.551><RedLight~17.32051~-10~0, 
+AmbientSounds: OMNI><SO_WAT-LilDrips.ogg><499.4169><641.3601><0.5><1, SPOT><AM_RAIN-Rumbles.ogg><314.7021><343.4442><0.4021739><1><384.7043><1507.458><-225.3553><-290.3553><0><1, OMNI><SO_WAT-RainishDrips.ogg><234.3547><474.9204><0.1630435><1, SPOT><SO_WAT-RainishDrips.ogg><342.7866><585.0533><0.5><1><315.7865><1466.053><-35.35534><-35.35534><0><0.5565219, OMNI><MSC-ShadowGully.ogg><552.355><120.6378><0.1413043><1.078261, SPOT><SO_SFX-Corrosion.ogg><713.6606><461.3211><0.3586957><1.195652><597.6605><455.3211><-35.35534><-35.35534><0><0.328261, SPOT><SO_IND-HVAC.ogg><706.063><328.6791><0.3695652><1><-137.2974><386.8976><-98.35534><-158.3553><0><0.4260871, 
+FadePalette: 32, 0.6304348, 0.6304348
+MorePalette0: 32, 0, 0

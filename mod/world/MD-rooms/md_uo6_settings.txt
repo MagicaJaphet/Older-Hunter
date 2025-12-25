@@ -1,0 +1,14 @@
+Template: NONE
+DangerType: FloodAndRain
+RainIntensity: 0.5760869
+RumbleIntensity: 0.5326087
+Clouds: 1
+WaterReflectionAlpha: 0.2608696
+Palette: 34
+EffectColorA: 19
+EffectColorB: 21
+Effects: BrokenZeroG-0.06521739-20-20, Fog-0.2826087-372-273, GreenSparks-0.6521739-51-123, BkgOnlyLightning-0.5652174-258-30, SilenceWater-0.5978261-196-91, WaterDepth-0.07608695-44-132, BorderPushBack-0.6956522-235-200, 
+PlacedObjects: LightFixture><3786.449><616.3063><RedLight~17.32051~-10~84, LightFixture><3156.75><396.2534><RedLight~17.32051~-10~52, LightSource><3142.205><636.0093><0.25~Environment~-312~-427~-574.9546~-270.2416~1~0~None~0~0, LightFixture><2038.875><576.9333><RedLight~17.32051~-10~47, LightFixture><1432.655><631.5884><RedLight~17.32051~-10~6, LightFixture><1112.343><461.5106><RedLight~17.32051~-10~38, LightFixture><874.9482><489.2233><RedLight~17.32051~-10~66, LightFixture><126.5748><509.1536><RedLight~17.32051~-10~26, ColoredLightBeam><532.7819><277.0637><35~388~117~398~267~-21~-242.8995~-210.3055~0.3916324~0~0~1~Flash~0.8913044~0~EffectColor1~EffectColor1~EffectColor1~EffectColor1, 
+AmbientSounds: OMNI><so_nat-lildrips.ogg><729.6466><565.136><0.8043478><1, OMNI><am_rain-rumbles.ogg><728.3627><411.6454><0.3478261><1, OMNI><am_ind-midsex02.ogg><728.0842><488.0686><0.3043478><1, OMNI><watergurgleloop2.wav><723.33><327.8947><0.3913043><0.5695652, OMNI><MSC-MetalVariety.ogg><716.4275><245.6578><0.2391304><0.9413043, 
+FadePalette: 10, 0.9347826, 0.9347826, 0.9347826, 0.9347826
+MorePalette0: 35, 0.1413043, 0.09782609, 0.09782609, 0.1086956

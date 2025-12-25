@@ -1,0 +1,6 @@
+BkgDroneVolume: 0.2769563
+BkgDroneNoThreatVolume: 1
+Palette: 11
+Effects: Darkness-0.4456522-30-30, WaterViscosity-0.3695652-40-40, DirtyWater-0.1956522-50-50, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><701.0878><521.3203><0.5><0.7847826, OMNI><AM_IND-Factory01.ogg><729.4116><215.6794><0.5><0.5108696, OMNI><MSC-StructureStrain.ogg><405.9647><306.0531><0.06521739><1, 
+FadePalette: 35, 0.6413044

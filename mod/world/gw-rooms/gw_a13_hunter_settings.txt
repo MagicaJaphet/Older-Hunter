@@ -1,0 +1,5 @@
+Palette: 11
+EffectColorA: 12
+EffectColorB: 12
+PlacedObjects: ExitSymbolHidden><674.6998><118.24><, 
+FadePalette: 35, 0.7065217

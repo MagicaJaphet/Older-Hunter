@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.6086956
+RainIntensity: 0.6847826
+Clouds: 1
+Palette: 10
+Effects: HeatWave-0.25-20-20, SilenceWater-0.7391304-30-30, Contrast-0.01086957-40-40, BrokenZeroG-0.01086957-50-50, 
+PlacedObjects: LightFixture><432.696><711.0397><RedLight~17.32051~-10~76, LightFixture><293><570><RedLight~17.32051~-10~76, LightFixture><818><688><RedLight~17.32051~-10~0, LightFixture><927><580><RedLight~17.32051~-10~76, LightFixture><624><377><RedSubmersible~17.32051~-10~76, LightFixture><563><237><RedSubmersible~17.32051~-10~0, LightFixture><472><267><RedSubmersible~17.32051~-10~76, LightFixture><817><156><RedSubmersible~17.32051~-10~0, LightFixture><783><784><RedLight~17.32051~-10~76, LightFixture><189><1049><RedLight~17.32051~-10~0, LightFixture><777><947><RedLight~17.32051~-10~0, LightFixture><522><1341><RedLight~17.32051~-10~76, LightFixture><560><1241><RedLight~17.32051~-10~76, LightFixture><258><758><RedLight~17.32051~-10~0, LightFixture><905><775><RedLight~17.32051~-10~76, 
+AmbientSounds: OMNI><waterGurgleLOOP2.wav><738.6><265.9232><0.2826087><0.9608696, OMNI><SO_WAT-ProperDrips.ogg><724.8083><369.9431><0.5><1, OMNI><AM_RAIN-RollingThunder.ogg><528.3112><440.5659><0.5><1, OMNI><AM_RAIN-Rumbles.ogg><741.4296><146.3379><0.3695652><1, OMNI><AM_IND-SuperStructure.ogg><749.0369><490.1966><0.2282609><1, OMNI><SO_IND-HeatDuct.ogg><578.15><317.8268><0.4673913><1, OMNI><SO_SFX-BlackWidow2.ogg><755.5627><508.82><0.2391304><1, SPOT><SO_WAT-RainishDrips.ogg><1075.102><418.3279><0.5><1><857.1019><913.3279><-57.35535><-40.35535><0><0.3065212, 
+FadePalette: 25, 0.2391304, 0.2391304
+MorePalette0: 26, 0.1521739, 0.1521739

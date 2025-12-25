@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: FloodAndRain
+RainIntensity: 0.9239131
+RumbleIntensity: 0.9130435
+Clouds: 1
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 23
+EffectColorA: 0
+Effects: BrokenZeroG-0.04347826-20-20, LightBurn-0.173913-30-30, Contrast-0.07608695-40-40, 
+PlacedObjects: LightSource><394.3154><574.0198><0.4541779~Environment~-592~-40~-266.1174~-297.4112~0~0~None~0~0, LightSource><1584.099><639.9949><0.4541779~Environment~-592~-40~-266.1174~-297.4112~0~0~None~0~0, LightSource><2980.014><36.99066><0.4541779~Environment~-1083~392~-266.1174~-297.4112~0~0~None~0~0, LightFixture><2887.66><313.8793><RedLight~17.32051~-10~83, LightFixture><1554.756><488.0021><RedLight~17.32051~-10~83, LightFixture><531.0001><603><RedLight~17.32051~-10~83, WallMycelia><1128.816><85.63179><-113~122, WallMycelia><1210.304><623.8457><-112~-66, WallMycelia><287.0001><518><-112~-66, WallMycelia><2857><310.9999><-112~-66, CoralStem><2893.861><390.1582><-112~4, 
+AmbientSounds: OMNI><AM_IND-DeepHum.ogg><701.6862><307.9395><0.5><1, OMNI><AM_ENV-NatWind.ogg><742.0554><490.046><0.326087><1, OMNI><AM_RAIN-Rumbles.ogg><510.388><510.6447><0.5><1, SPOT><SO_WAT-RainishDrips.ogg><724.417><352.8601><0.5><1><103.4827><345.8874><-190.3553><-149.3553><0><0.5130436, SPOT><Noise Wind.wav><694.8359><158.6143><0.2934783><1><104.8358><341.6143><-115.3553><-125.3553><0><0.3065219, 
+FadePalette: 21, 0.2173913, 0.2065217, 0.2173913

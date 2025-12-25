@@ -1,0 +1,10 @@
+Template: NONE
+DangerType: FloodAndRain
+CeilingDrips: 0.7717391
+Clouds: 1
+Palette: 23
+EffectColorA: 1
+Effects: BrokenZeroG-0.08695652-20-20, LightBurn-0.2934783-30-30, Contrast-0.02173913-651-381, SSSwarmers-0.05434782-196-87, ZeroG-0.7065217-162-143, FireFlies-0.09782609-38-96, 
+PlacedObjects: LightFixture><1096.282><538.6939><RedLight~17.32051~-10~70, LightFixture><1147.019><278.0361><RedLight~17.32051~-10~70, LightFixture><2025.479><582.3596><RedLight~17.32051~-10~70, LightFixture><130.9999><495.0055><RedLight~17.32051~-10~70, LightFixture><197.9999><239><RedLight~17.32051~-10~70, LightFixture><173.3069><942.9985><RedLight~17.32051~-10~70, LightFixture><260.2003><1395.208><RedLight~17.32051~-10~70, LightFixture><1356><1019><RedLight~17.32051~-10~70, LightFixture><1198.374><1436.442><RedLight~17.32051~-10~70, LightFixture><1882><1021.999><RedLight~17.32051~-10~70, LightFixture><1883.993><1363><RedLight~17.32051~-10~70, SuperStructureFuses><2012.668><132.2526><50~162, WallMycelia><150.8574><640.4333><-5~97, LightSource><133.7162><80.71419><0.2434878~Environment~-569~-7~-57~250.6025~1~0~None~0~1, LightSource><860.0145><1498.304><0.2434878~Environment~-569~-7~-57~250.6025~1~0~None~0~1, LightSource><1829.502><1444.225><0.0913557~Environment~-569~-7~-303.0204~-225.429~1~0~None~0~1, WallMycelia><1901.621><1127.72><-196~54, 
+AmbientSounds: OMNI><SO_WAT-LilDrips.ogg><709.8256><429.3479><0.3695652><1, OMNI><SO_SFX-Morse.ogg><267.644><453.5804><0.1086956><1, OMNI><SO_SFX-DataTrans2.ogg><22.90106><229.8811><0.2826087><1, OMNI><SO_SFX-Gutleut.ogg><322.1987><103.7724><0.1304348><0.276087, OMNI><AM_RAIN-Rumbles.ogg><693.3227><298.8425><0.1956522><1, OMNI><AM_IND-Midsex03.ogg><445.4197><493.3942><0.3152174><1, OMNI><AM_IND-SuperStructure.ogg><522.8672><278.0879><0.1304348><0.7065217, 
+FadePalette: 31, 0.1847826, 0.1956522, 0.1847826, 0.1847826

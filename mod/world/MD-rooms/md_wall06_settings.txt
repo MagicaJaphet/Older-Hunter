@@ -1,0 +1,19 @@
+Template: NONE
+CeilingDrips: 1
+Clouds: 0.9456522
+Grime: 0.1086956
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0.0326087
+RandomItemDensity: 0.7717391
+RandomItemSpearChance: 0.3847826
+Palette: 21
+EffectColorA: 21
+EffectColorB: 21
+Effects: BrokenZeroG-0.01086957-20-20, LightRain-0.4130435-30-30, Fog-0.7608696-253-111, GreenSparks-0.08695652-20-20, Contrast-0.05434782-40-40, Dustpuffs-0.1304348-50-50, 
+AmbientSounds: OMNI><SO_WAT-RainishDrips.ogg><213.3446><413.6259><0.5><1, OMNI><SO_WAT-MoreDrips.ogg><694.4413><418.6915><0.1630435><1, OMNI><Deep Weird Wind.wav><410.4473><333.533><0.1304348><1, OMNI><MSC-MetalVariety.ogg><177.1205><240.8404><0.07608695><0.6673913, OMNI><AM_RAIN-Rumbles.ogg><404.9183><523.642><0.5><1, 
+FadePalette: 35, 0.3804348, 0.326087, 0.3369565, 0.326087, 0.3152174, 0.326087, 0.3478261, 0.2608696, 0.2826087, 0.2934783, 0.2608696, 0.2717391, 0.2717391
+RoomSpecificScriptActive: ON
+WetTerrain: OFF
+MorePalette0: 57, 0.2391304, 0.25, 0.2608696, 0.25, 0.2608696, 0.25, 0.25, 0.2391304, 0.25, 0.25, 0.2608696, 0.25, 0.25
+BackgroundOffset: 0,-590
+BackgroundType: ATC_OE_Spire

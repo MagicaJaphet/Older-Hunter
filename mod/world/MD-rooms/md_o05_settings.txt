@@ -1,0 +1,18 @@
+Template: NONE
+DangerType: Flood
+RainIntensity: 0.2173913
+RumbleIntensity: 0.2717391
+WaveSpeed: 0.5002812
+WaveLength: 0.9998594
+WaveAmplitude: 5.078539E-06
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 1
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 23
+EffectColorA: 1
+Effects: WaterDepth-0.1956522-280-19, ElectricDeath-0.326087-269-83, BrokenZeroG-0.4673913-20-20, Contrast-0-0-0, ZeroG-0.2391304-13-73, LightBurn-0.09782609-30-30, 
+PlacedObjects: LightFixture><144.8629><1262.665><RedLight~17.32051~-10~0, LightFixture><685.5599><1381.438><RedLight~17.32051~-10~0, LightFixture><1930.502><1344.05><RedLight~17.32051~-10~0, LightFixture><1379.696><1456.29><RedLight~-160.6795~-84~0, LightFixture><1553.449><832.2679><RedLight~17.32051~-10~0, LightFixture><2489.663><1363.43><RedLight~17.32051~-10~0, LightFixture><2824.85><1052.423><RedLight~17.32051~-10~0, LightFixture><2949.852><797.078><RedLight~17.32051~-10~0, LightFixture><708.9788><674.8011><RedLight~17.32051~-10~3, LightFixture><25.18127><630.0843><RedLight~17.32051~-10~0, LightFixture><990.1996><66.01233><RedLight~17.32051~-10~0, LightFixture><63.96417><337.8032><RedLight~17.32051~-10~0, LightFixture><1666.391><522.8583><RedLight~17.32051~-10~0, LightFixture><2010.372><8.841797><RedLight~17.32051~-10~0, LightFixture><2958.677><711.5933><RedLight~17.32051~-10~0, LightFixture><2845.701><97.46247><RedLight~17.32051~-10~0, SteamPipe><1362.071><335.9742><25~86, SteamPipe><1451.681><347.9149><-17~76, SteamPipe><963.9521><330.1438><30~88, SteamPipe><926.8091><355.0589><68~62, ZapCoil><657.748><-4.603916><269~28, LightFixture><789.9464><-4.792355><ZapCoilLight~17.32051~-10~45, SteamPipe><480.0601><364.3246><-16~62, SteamPipe><423.7616><379.6448><15~52, SteamPipe><460.7684><1297.059><9~82, SteamPipe><682.7693><1311.695><0~70, SteamPipe><219.9352><1188.061><-39~56, SteamPipe><180.1261><1144.082><0~100, SteamPipe><801.251><1012.7><-30~-79, SteamPipe><689.684><1010.051><78~-73, SteamPipe><747.851><1037.024><23~-103, SteamPipe><1338.943><1010.942><-23~-85, SteamPipe><1313.804><1006.959><2~-83, WallSteamer><1599.014><1288.452><-43~47, SteamPipe><1525.111><1252.856><11~81, SteamPipe><1750.249><1313.2><41~89, SteamPipe><1735.802><1374.885><56~26, LightSource><2704.123><153.2224><0.1413043~Environment~-385~78~50~86.60254~1~0~None~0~0, LightSource><1623.979><503.644><0.2934783~Environment~-378~39~-296~-368.3975~1~0~None~0~0, LightSource><296.2803><1219.123><0.2823931~Environment~-471~37~50~86.60254~1~0~None~0~0, 
+AmbientSounds: OMNI><so_sfx-lakebottom.ogg><707.886><178.1466><0.3913043><1, OMNI><so_ind-noisemech.ogg><712.9793><280.9489><0><1, OMNI><msc-lowgroans.ogg><668.9457><453.9425><0.3478261><0.5695652, OMNI><am_rain-rumbles.ogg><686.3579><370.3907><0.25><1, OMNI><so_sfx-blackwidow2.ogg><666.3604><565.4167><0.1521739><0.8043478, OMNI><AM_IND-ElectricHum01.ogg><442.3193><416.1644><0.3586952><0.4521739, 
+FadePalette: 10, 0.6956522, 0.6847826, 0.6847826, 0.6956522, 0.6847826, 0.6847826

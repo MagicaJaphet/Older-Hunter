@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 1
+Clouds: 1
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 34
+EffectColorA: 18
+EffectColorB: 21
+Effects: BrokenZeroG-0.02173913-20-20, Fog-0.4347826-40-101, LightRain-0.5-30-30, GreenSparks-0.1413043-82-91, Darkness-0.5652174-79-117, FireFlies-0.1521739-100-147, 
+PlacedObjects: LightSource><-164.5243><3721.569><0.09782609~Environment~691~-670~353~-329.3975~1~1~None~0~0, LightSource><166.9023><3329.092><0.3058153~Environment~745~-191~225.0307~117.6618~1~0~None~0~0, LightSource><309.1298><2478.964><0.1536414~Environment~745~-191~-17.9693~207.6618~1~0~None~0~0, LightSource><-211.9949><510.2711><0.06668489~Environment~745~-191~366.0352~51.68103~1~1~None~0~0, LightFixture><726.7927><442.7198><RedLight~17.32051~-10~38, LightFixture><575.9435><3444.971><RedLight~17.32051~-10~38, LightFixture><714.0001><3117.999><RedLight~17.32051~-10~38, CustomDecal><143.8404><1814.178><-48~207~206~297~431~75~-280~-128~0.3260876~0.7608696~0~rustb3~0.531658~0~0.531658~0~0.531658~0~0.531658~0, LightFixture><768.9987><1753.004><RedLight~17.32051~-10~38, 
+AmbientSounds: OMNI><AM_ENV-CityTone.ogg><713.5573><565.0533><0.5><1, OMNI><AM_NAT-ForestRain.ogg><110.0032><458.8><0.4782609><1, OMNI><AM_RAIN-Rumbles.ogg><329.6237><507.9072><0.6304348><1, OMNI><MSC-MetalVariety.ogg><715.4355><280.8249><0.2282609><1, OMNI><Noise Wind.wav><489.0267><607.3018><0.5><1, 
+FadePalette: 33, 0.6195652, 0.6195652, 0.6195652, 0.6195652, 0.6195652

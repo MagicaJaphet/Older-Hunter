@@ -1,0 +1,7 @@
+Clouds: 0.6630435
+Palette: 11
+EffectColorA: 12
+EffectColorB: 13
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><722.629><521.6592><0.4347826><0.7652174, OMNI><SO_WAT-OpenFlow.ogg><727.2091><486.0542><0><1, SPOT><SO_WAT-OpenFlow.ogg><718.8437><487.1248><0.3695652><1><112.8437><180.1248><-22.35535><-20.35534><0><0.04565231, 
+FadePalette: 35, 0.5108696, 0.5108696
+MorePalette0: 21, 0.2173913, 0.2173913

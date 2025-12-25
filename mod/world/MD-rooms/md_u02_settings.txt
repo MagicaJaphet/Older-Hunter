@@ -1,0 +1,14 @@
+Template: NONE
+DangerType: FloodAndRain
+CeilingDrips: 0.8913044
+RainIntensity: 1
+RumbleIntensity: 1
+Clouds: 1
+Grime: 0.3043478
+Palette: 10
+EffectColorA: 21
+EffectColorB: 2
+Effects: BrokenZeroG-0.3804348-20-20, ZeroG-0.0326087-44-74, Fog-0.4130435-0-0, GreenSparks-0.25-30-30, ElectricDeath-0.4673913-40-40, 
+PlacedObjects: LightFixture><897.6329><1313.662><RedLight~17.32051~-10~50, LightFixture><1977.695><443.7038><RedLight~17.32051~-10~13, LightFixture><1976.01><383.4497><RedLight~17.32051~-10~24, LightFixture><355.5936><444.8233><RedLight~17.32051~-10~59, LightFixture><98.86908><1209.161><RedLight~17.32051~-10~95, LightFixture><234.3757><1456.845><RedLight~17.32051~-10~8, 
+AmbientSounds: OMNI><AM_IND-Midsex03.ogg><739.8244><550.0958><0.5108696><1, OMNI><MSC-LowGroans.ogg><708.4514><292.556><0.3804348><1, OMNI><AM_RAIN-Rumbles.ogg><714.3635><193.6461><0.5><1, 
+FadePalette: 35, 0.1630435, 0.1630435, 0.1630435, 0.1630435

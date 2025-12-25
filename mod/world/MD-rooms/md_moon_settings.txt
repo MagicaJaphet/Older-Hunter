@@ -1,0 +1,30 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5035817
+WaveLength: 0.9982092
+WaveAmplitude: 0.04736541
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 27
+EffectColorA: 13
+EffectColorB: 19
+TerrainLight: 1
+TerrainStainAmount: 1
+TerrainStainBrightness: 1
+TerrainStainHeight: 1
+TerrainWaves: 1
+TerrainEdgeRadius: 200
+TerrainGrain: 1
+TerrainDepth: 5
+TerrainSkyFade: 1
+TerrainPalette: NO PALETTE
+Effects: BrokenZeroG-1-159.4459-0, Bloom-0.6956522-623-477, SunBlock-1-116-163, ZeroGSpecks-0.2826087-34-89, DarkenLights-0-0-0, Darkness-0-0-0, Contrast-0-199.2083-46.24479, 
+PlacedObjects: LightFixture><823.0751><485.6337><RedLight~17.32051~-10~32, LightFixture><176.014><266.2714><RedLight~21.32053~131~71, LightFixture><815.3262><161.4125><RedLight~17.32051~-10~21, LightFixture><776.5798><633.9335><RedLight~17.32051~-10~36, LightSource><178.9026><529.6992><0.4891112~EffectColor1~-779~-31~-101.0363~-222.09~0~0~None~0~0, LightSource><844.0001><186><0.4891112~EffectColor2~-795~56~-101.0363~-222.09~0~0~None~0~0, 
+AmbientSounds: OMNI><weird deep hole.wav><604.9437><572.7997><0.2282609><1, OMNI><rwtw_ar_synthhell.ogg><644.5034><296.55><0.337194><1, OMNI><am_rain-rumbles.ogg><233.2358><438.6995><0.1630435><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>na_11 - digital sundown<eA>vol<eB>0.3349413<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>5<eA>rest<eB>5<eA>fadeIn<eB>162.3983<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>811.045<tB>399.8978<tA>fireChance<tB>0<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB>White|Yellow|Red|Rivulet|Artificer|Saint|Spear|Gourmand<tA>pos<tB>486.0023<tB>291.3488<tA>handlePos<tB>-452.9814<tB>-190.4533, 
+FadePalette: 10, 0.9239131

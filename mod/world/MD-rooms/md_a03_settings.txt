@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 1
+Clouds: 0.9021739
+Palette: 42
+EffectColorA: 12
+Effects: BrokenZeroG-0.01086957-20-20, Desaturation-0.1086956-30-30, Contrast-0.0326087-23-104, Darkness-0.1195652-40-40, LightRain-0.25-34-157, Fog-0.1847826-50-50, 
+PlacedObjects: LightSource><616.55><672.0014><0.05434782~EffectColor1~-70~-107~-66~-334.3975~1~1~None~0~0, LightSource><813><642><0.05434782~EffectColor1~-70~-107~-66~-334.3975~1~1~None~0~0, LightSource><105><655><0.05434782~EffectColor1~-35~-79~-66~-334.3975~1~1~None~0~0, LightSource><513><332><0.05434782~EffectColor1~-35~-79~-66~-334.3975~1~1~None~0~0, LightSource><634><327><0.05434782~EffectColor1~-35~-79~-66~-334.3975~1~1~None~0~0, 
+AmbientSounds: OMNI><SO_WAT-RainishDrips.ogg><702.4837><357.0507><0.5><1, OMNI><AM_RAIN-RollingThunder.ogg><515.4443><466.4528><0.5><1, OMNI><MSC-MetalVariety.ogg><703.2269><282.4487><0.06521739><1.156522, 
+FadePalette: 33, 0.7282609
+BackgroundOffset: 0,108.6956

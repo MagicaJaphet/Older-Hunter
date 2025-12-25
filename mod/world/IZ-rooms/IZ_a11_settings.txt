@@ -1,0 +1,9 @@
+Template: NONE
+DangerType: Flood
+BkgDroneVolume: 0.2769565
+Palette: 34
+EffectColorB: 21
+Effects: Fog-0.5869565-20-20, 
+PlacedObjects: CustomDecal><556.9921><24.30017><-33~737.9239~189.7536~716.9239~142.7536~0~-411~-130~0.07608695~1~0~Rust1~1~1~1~1~0~1~0~1, 
+AmbientSounds: OMNI><AM_WIN-SubWnd.ogg><737.877><485.6545><0.1630435><0.8826087, OMNI><msc-wetconduits.ogg><698.1293><535.5974><0.3369565><1, SPOT><SO_WAT-RainishDrips.ogg><700.0535><445.0374><0.3369565><1><631.0535><629.0374><-35.35534><-35.35534><0><0.1, OMNI><AM_RAIN-QuietThunder.ogg><710.7682><324.8008><0.5217391><1, 
+FadePalette: 10, 0.6847826

@@ -1,0 +1,9 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 1
+Clouds: 0.9782609
+Palette: 33
+EffectColorA: 11
+EffectColorB: 21
+Effects: BrokenZeroG-0.02173913-20-20, LightRain-0.1956522-30-30, Fog-0.173913-40-40, 
+FadePalette: 42, 0.2065217, 0.1956522, 0.1847826, 0.1847826

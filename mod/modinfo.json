@@ -1,0 +1,12 @@
+{
+	"id": "OlderHunterTrimmed"
+	"name": "Older Hunter (Trimmed Down)",
+	"version": "0.99",
+	"hide_version": true,
+	"authors": "Fotolonghi Movies (level editing), Geahgeah on Discord (drawing the mod's thumbnail), Blizzardpsyche 'Winterツ' (Playtesting, sponsorer, cool vibes to the gc), explosive_scug '⊗ Emmi ⊗' (Playtesting, listening to my ideas), Mattomo (Playtesting, assistance in writing), EN4TUN3 (Playtesting, wrote MOUNTAINS of feedback and also apprecciated some parts of my visions, motivated me) & MagicaJaphet (coding) ",
+	"description": "Puts Hunter at an earlier spot in the timeline, suggested if you think Hunter was done dirty by Downpour (like me)",
+	"requirements": ["moreslugcats" "regionkit" "crs"]
+	"requirements_names": ["More Slugcats Expansion" "RegionKit, Custom Region Support."],
+	"priorities": ["Quaeledy.hunterexpansion"],
+	"checksum_override_version": true
+}

@@ -1,0 +1,8 @@
+Template: NONE
+Clouds: 1
+Palette: 10
+EffectColorB: 1
+Effects: BrokenZeroG-0.01086957-20-20, Fog-0.4130435-30-30, 
+AmbientSounds: OMNI><AM_ENV-SubTerr.ogg><723.4678><445.9474><0><1, OMNI><AM_ENV-LightWind.ogg><703.8422><521.3771><0.5><0.7065217, OMNI><so_sfx-deeplake.ogg><216.0407><356.9458><0.4782609><1, OMNI><msc-shadowgully.ogg><768.5419><179.6956><0.5><1, OMNI><am_rain-rumbles.ogg><735.6962><220.7891><0.5><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>moon_siren_ms<eA>vol<eB>0.2021737<eA>prio<eB>0.7065217<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>0<eA>fadeIn<eB>52.17392<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>792.354<tB>352.3867<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB>White|Yellow|Rivulet|Artificer|Saint|Spear|Gourmand<tA>pos<tB>539.2618<tB>1272.4<tA>handlePos<tB>-231.3553<tB>-81.35535, 
+FadePalette: 34, 0.2391304, 0.2391304, 0.2391304, 0.2391304

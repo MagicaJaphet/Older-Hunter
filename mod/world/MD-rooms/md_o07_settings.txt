@@ -1,0 +1,10 @@
+Template: NONE
+CeilingDrips: 0.8695652
+Clouds: 1
+Palette: 24
+EffectColorB: 5
+Effects: BrokenZeroG-0.5978261-20-20, ZeroG-0.4130435-18-104, Fog-0.4565217-30-30, ElectricDeath-0-40-40, Hue-0-50-50, 
+PlacedObjects: ZapCoil><548.2159><483.4449><43~142, ZapCoil><350.433><26.66945><240~45, LightFixture><474.1739><48.90117><ZapCoilLight~181.3205~126~36, LightFixture><559.848><545.8702><ZapCoilLight~308.3205~-54~16, LightFixture><216.2058><140.0866><RedLight~17.32051~-10~44, InsectGroup><441.9199><370.6889><0~100~396~-13~FireFly~0.5, InsectGroup><528.0298><210.0909><129~97~-36~82~FireFly~0.2717391, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><847.9586><634.6957><0><1, OMNI><SO_IND-NoiseMech.ogg><848.0291><562.5521><0.2173913><1, SPOT><SO_IND-Turbine.ogg><844.1108><445.3936><0><1><115.302><131.008><160.6447><-5.355347><0><0.1978262, SPOT><SO_SFX-Drowning.ogg><606.6195><434.1603><0.381341><1><439.1277><321.7313><-814.3553><-328.3553><0><1, SPOT><AM_ENV-WallHum.ogg><838.639><224.4164><0.4891304><0.8434783><649.6382><309.4167><-16.35529><2.644653><0><0.3608697, OMNI><AM_RAIN-QuietThunder.ogg><724.05><328.7498><0.5><1, 
+FadePalette: 10, 0.8586956
+MorePalette0: 21, 0.07608695

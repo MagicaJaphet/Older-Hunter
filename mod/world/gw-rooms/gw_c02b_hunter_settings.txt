@@ -1,0 +1,7 @@
+Clouds: 0.3804348
+Palette: 11
+EffectColorA: 12
+EffectColorB: 13
+Effects: Fog-0.2934783-30-30, 
+AmbientSounds: OMNI><AM_ENV-WinterTrees.ogg><712.0502><387.9915><0.4021739><0.9413043, OMNI><AM_ENV-LightWind.ogg><734.1574><524.6234><0.423913><0.823913, 
+FadePalette: 35, 0.7282609, 0.7391304, 0.75

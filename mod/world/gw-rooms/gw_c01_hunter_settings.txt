@@ -1,0 +1,5 @@
+Palette: 11
+EffectColorB: 12
+Effects: Fog-0.5978261-109-117, 
+FadePalette: 35, 0.7065217, 0.7282609, 0.7282609
+MorePalette0: 9, 0.1956522, 0.1847826, 0.1847826

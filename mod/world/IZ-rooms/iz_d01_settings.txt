@@ -1,0 +1,12 @@
+Template: NONE
+CeilingDrips: 1
+Clouds: 1
+WaterReflectionAlpha: 0
+Palette: 10
+EffectColorA: 19
+EffectColorB: 21
+Effects: Fog-0.6413044-252-43, LightBurn-0.1521739-143-80, LightRain-0.1847826-205-128, AboveCloudsView-0.6195652-43-116, BkgOnlyLightning-1-30-30, BorderPushBack-0.7934783-40-40, BrokenZeroG-0.01086957-20-20, DenseFog-0.5217391-825-470, DenseFogSoundVolume-0.3478261-20-20, 
+PlacedObjects: LightBeam><648.5898><1324.821><-111~279~744~337~886~-31~-586~-88~0.03043465~1~0~1~None~0~0, 
+AmbientSounds: OMNI><so_wat-rainishdrips.ogg><713.9474><367.0318><0.2826087><1, OMNI><so_sfx-escape.ogg><710.8052><264.4422><0><1, OMNI><AM_RAIN-MehThunder.ogg><595.5538><462.539><0.4456522><1, OMNI><AM_RAIN-Rumbles.ogg><437.0454><379.5552><0.4891304><1, OMNI><Noise Wind.wav><712.3011><174.0566><0.25><1, OMNI><msc-unrelentingbreakage.ogg><737.2><549.2485><0.2717391><1, OMNI><msc-shadowgully.ogg><511.315><234.424><0.5><1, 
+FadePalette: 34, 0.2282609, 0.2282609, 0.2282609, 0.2282609
+MorePalette0: 38, 0.09782609, 0.09782609, 0.09782609, 0.09782609

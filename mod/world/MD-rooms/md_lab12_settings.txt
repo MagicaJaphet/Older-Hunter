@@ -1,0 +1,13 @@
+Template: NONE
+DangerType: Flood
+RainIntensity: 0.8804348
+RumbleIntensity: 0.8152174
+Clouds: 1
+BkgDroneVolume: 0.3152174
+BkgDroneNoThreatVolume: 1
+Palette: 23
+EffectColorA: 19
+Effects: Contrast-1-30-30, Bloom-0.6956522-40-40, BrokenZeroG-0.1847826-20-20, ZeroG-0.5434783-50-50, 
+PlacedObjects: LightSource><20.88684><521.5404><1~EffectColor1~271~-175~16~-323.3975~1~0~None~0~0, LightSource><879.8799><236.1086><1~Environment~-270~43~16~-323.3975~1~0~None~0~0, LightSource><847.988><253.1014><0.1736994~EffectColor1~-1322~392~-350~53.60251~1~0~None~0~0, LightFixture><219.1703><378.1538><RedLight~17.32051~-10~95, LightFixture><642.0001><135><RedLight~17.32051~-10~95, LightFixture><59.00006><339><RedLight~17.32051~-10~95, 
+AmbientSounds: OMNI><SO_WAT-LilDrips.ogg><722.177><427.0931><0.5><1, OMNI><AM_IND-Welder.ogg><585.9478><304.2797><0.1847826><0.3152174, OMNI><MSC-HeavyCreaking.ogg><696.0067><231.9499><0.1413043><1.567391, OMNI><SO_SFX-DataStream.ogg><539.2101><409.304><0.4130435><0.9217392, SPOT><SO_SFX-Data5.ogg><51.80817><186.1935><0.5><0.8434783><170.8082><439.1935><-69.35535><-91.35535><0><0.2956523, 
+FadePalette: 26, 0.2173913

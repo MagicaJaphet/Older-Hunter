@@ -1,0 +1,10 @@
+Template: NONE
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Palette: 42
+EffectColorA: 11
+EffectColorB: 21
+Effects: BrokenZeroG-0.0326087-20-20, Fog-0.1195652-30-48, LightRain-0.1304348-26-100, 
+PlacedObjects: LightSource><2774.653><517.482><0.06526118~EffectColor1~-152~82~-619.0428~-77.66962~0~1~None~0~0, LightSource><1941.002><347.9985><0.032614~EffectColor1~-152~82~-619.0428~-77.66962~0~1~None~0~0, LightSource><2358><370><0.05786~EffectColor1~-152~82~-619.0428~-77.66962~0~1~None~0~0, LightSource><2564><227><0.07227226~EffectColor1~-152~82~-619.0428~-77.66962~0~1~None~0~0, LightSource><2744.006><359.6735><0.07386581~EffectColor1~-152~82~-619.0428~-77.66962~0~1~None~0~0, LightSource><1098><338><0.06194272~EffectColor1~-152~82~-619.0428~-77.66962~0~1~None~0~0, LightFixture><257.3397><157.704><RedLight~17.32051~-10~98, LightFixture><538.55><584.95><RedLight~17.32051~-10~0, LightFixture><1592.133><386.3488><RedLight~17.32051~-10~26, LightFixture><2442.636><580.9003><RedLight~17.32051~-10~50, 
+AmbientSounds: OMNI><so_wat-rainishdrips.ogg><694.45><156.9956><0.5><1, OMNI><so_ind-weirdvent.ogg><735.5706><444.0629><0.1630435><0.8826087, SPOT><so_ind-mechhum01.ogg><686.552><532.0283><0.1956522><1><2265.552><-9.971725><-35.35534><-35.35534><0><0.828261, SPOT><so_ind-mechhum01.ogg><347.1258><380.8445><0.326087><1><1350.126><486.8445><-35.35534><-35.35534><0><1, SPOT><so_ind-turbine.ogg><442.9324><152.668><0.326087><1><400.9324><388.668><-35.35534><-35.35534><0><0.8173915, SPOT><am_rain-mehthunder.ogg><221.3633><182.896><0.5><1><2823.999><759.4064><-467.3553><-273.3553><0><1, 
+FadePalette: 33, 0.9021739, 0.8804348, 0.8586956

@@ -1,0 +1,10 @@
+Template: NONE
+DangerType: Flood
+Clouds: 1
+BkgDroneVolume: 0.05434782
+BkgDroneNoThreatVolume: 0
+Palette: 23
+Effects: BrokenZeroG-0.02173913-20-20, Darkness-0-30-30, Contrast-0.09782609-40-68, ZeroGSpecks-0.07608695-245-132, 
+PlacedObjects: LightFixture><1773.312><267.938><RedLight~17.32051~-10~51, LightFixture><838.3321><264.0741><RedLight~17.32051~-10~37, LightFixture><2385.468><479.4475><RedLight~17.32051~-10~92, LightFixture><3669.084><108.6818><RedLight~17.32051~-10~20, SuperStructureFuses><2773.682><109.2614><57~56, SuperStructureFuses><2513.352><118.3649><155~41, SuperStructureFuses><2850.696><129.4469><88~38, SuperStructureFuses><3052.6><88.67493><481~59, SuperStructureFuses><3832.143><308.4211><139~78, SuperStructureFuses><3831.098><188.7012><153~78, InsectGroup><3520.331><341.0671><-681~-341~0~0~Moth~0.3075907, 
+AmbientSounds: SPOT><so_wat-rainishdrips.ogg><725.8275><160.1844><0.5><1><3695.965><673.2146><-107.3553><-87.35535><0.6739131><1, OMNI><am_rain-rumbles.ogg><429.0513><592.7267><0.2391304><1, OMNI><AM_IND-SuperStructure.ogg><298.6498><402.1325><0.2717391><0.9021739, SPOT><SO_IND-WeirdVent.ogg><681.4418><202.5587><0.3152174><0.9217392><3132.898><-24.30249><-35.35534><-35.35534><0><1, SPOT><so_ind-weirdvent.ogg><718.4426><447.3039><0.3043478><0.9608696><2063.442><615.3039><-35.35534><-35.35534><0><1, SPOT><so_ind-weirdvent.ogg><508.7349><339.4494><0.2826087><0.9217392><593.9397><134.2767><-35.35534><-35.35534><0><1, SPOT><so_sfx-datastream.ogg><558.9342><466.1888><0.3369565><1><88.92578><126.1884><-78.35535><-59.35535><0><1, SPOT><so_sfx-datastream.ogg><404.5867><203.1346><0.2934783><0.726087><3954.447><461.7629><-35.35534><-35.35534><0><1, 
+FadePalette: 32, 0.173913, 0.1956522, 0.2282609, 0.25

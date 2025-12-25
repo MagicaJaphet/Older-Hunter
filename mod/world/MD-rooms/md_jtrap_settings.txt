@@ -1,0 +1,9 @@
+Template: NONE
+DangerType: FloodAndRain
+Clouds: 0.9891304
+Palette: 33
+EffectColorB: 21
+Effects: Fog-0.1195652-20-20, Flies-0.2826087-30-30, 
+PlacedObjects: LightSource><357.4396><2222.059><0.01086891~Environment~-733~-74~50~86.60254~1~1~None~0~0, LightFixture><462.1514><1516.424><RedLight~17.32051~-10~89, LightFixture><728.0505><1196.764><RedLight~17.32051~-10~37, LightFixture><712.6992><1163.269><RedLight~17.32051~-10~83, LightFixture><808.7549><1478.95><RedLight~17.32051~-10~4, LightFixture><516><383><RedSubmersible~17.32051~-10~37, LightFixture><755><209><RedSubmersible~17.32051~-10~16, LightFixture><411><275><RedSubmersible~17.32051~-10~80, LightFixture><322><663><RedLight~17.32051~-10~60, 
+AmbientSounds: SPOT><SO_WAT-Splashes.ogg><713.8359><325.9306><0.5><1><617.8359><286.9306><-395.3553><-109.3553><0><0.5891306, OMNI><AM_RAIN-RollingThunder.ogg><62.55096><441.4434><0.5><1, OMNI><AM_IND-Warehouse01.ogg><-4.902649><241.3792><0.4021739><1.332609, 
+FadePalette: 42, 0.2065217, 0.1630435, 0.1304348

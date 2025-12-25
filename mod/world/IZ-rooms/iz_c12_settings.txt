@@ -1,0 +1,12 @@
+Template: NONE
+Clouds: 1
+WaterReflectionAlpha: 1
+Palette: 10
+EffectColorA: 19
+EffectColorB: 21
+Effects: Fog-0.4782609-20-20, SilenceWater-0.3369565-30-30, 
+PlacedObjects: LightFixture><1642.855><461.6382><RedLight~17.32051~-10~64, 
+AmbientSounds: OMNI><AM_WIN-HowlingWnd.ogg><704.5826><548.6094><0.2391304><0.9217392, OMNI><so_sfx-underwatersub.ogg><718.09><508.63><0.3478261><1, SPOT><AM_IND-DeepHum.ogg><685.3689><307.1608><0.5><1><1655.369><470.1608><-1.355347><-21.35535><0><0.1108697, SPOT><msc-unrelentingbreakage.ogg><699.5356><553.5532><0.07608695><1><2898.536><347.5532><16.64465><2.644653><0><0.1326088, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_85 - ascent<eA>vol<eB>0.6043482<eA>prio<eB>1<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>404.5626<tB>294.06<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB>White|Yellow|Rivulet|Artificer|Saint|Spear|Gourmand<tA>pos<tB>1668.563<tB>226.06<tA>handlePos<tB>-64.35535<tB>-56.35535, 
+FadePalette: 34, 0.3369565, 0.3586957, 0.3695652
+MorePalette0: 32, 0, 0, 0

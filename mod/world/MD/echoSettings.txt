@@ -1,0 +1,9 @@
+(X-Artificer)SpawnOnDifficulty
+(Red)priming : false
+size : 1
+minkarma : -1
+minkarmacap : 4
+radius : 6
+echosong : NA_42 - ELSE8
+room : MD_WALL03
+defaultflip : 1

@@ -1,0 +1,7 @@
+Palette: 11
+EffectColorA: 12
+EffectColorB: 13
+Effects: Darkness-0.2717391-30-30, WaterViscosity-0.08695652-40-40, DirtyWater-0.1956522-50-50, 
+PlacedObjects: CentipedeAttractor><1169.052><194.7663><-63~100, CentipedeAttractor><1046><216><-63~100, CustomDecal><753.4016><290.1741><-308~5~-277~105~14~100~-555~-181~0~0.1413043~0~rustb3~0.7608696~0.4347826~0.7608696~0.4347826~0.7608696~0.4347826~0.7608696~0.4347826, CustomDecal><1482><305><176~215~228~200~258~-48~-383~-57~0~0.1304348~0~rustb3~0.423913~0.2065217~0.5652174~0.2065217~0.4456522~0.2065217~0.7282609~0.2065217, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><715.3161><524.6888><0.5><0.726087, OMNI><watergurgleloop2.wav><720.5513><282.0567><0.5><1, OMNI><so_wat-openflow.ogg><276.0501><352.7564><0.173913><1, OMNI><so_ind-generator.ogg><301.8075><122.3043><0.1847826><1, 
+FadePalette: 35, 0.6304348, 0.6304348

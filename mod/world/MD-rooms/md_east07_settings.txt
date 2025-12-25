@@ -1,0 +1,14 @@
+Template: NONE
+DangerType: Flood
+RainIntensity: 0.7065217
+RumbleIntensity: 0.5543478
+Clouds: 1
+Grime: 0.4130435
+Palette: 10
+EffectColorA: 1
+EffectColorB: 1
+Effects: BrokenZeroG-0.3478261-20-20, LightBurn-0.09782609-30-30, SunBlock-1-40-40, Contrast-0.01086957-50-50, FireFlies-0.173913-60-60, Darkness-0.1956522-70-70, DarkenLights-0.4782609-80-80, 
+PlacedObjects: LightSource><4551.792><495.4413><0.1847826~Environment~-335~82~140~-269.3975~1~0~None~0~0, LightSource><3968.816><388.6891><0.1413043~Environment~-438~134~50~86.60254~0~0~None~0~0, LightSource><3244.822><313.1497><0.06521739~Environment~-463~114~50~86.60254~0~0~None~0~0, LightSource><2287.336><324.2709><0.1086956~Environment~-590~145~50~86.60254~0~0~None~0~0, LightSource><2642.096><493.5746><0.07330588~White~-396~65~50~86.60254~0~0~None~0~0, LightFixture><542.9504><402.4888><RedLight~17.32051~-10~64, LightSource><197.6897><564.2439><0.1521739~White~-625~139~-286.1609~-515.9683~0~0~None~0~0, LightFixture><148.9504><347.6078><RedLight~17.32051~-10~52, LightFixture><2220.605><299.7174><RedLight~17.32051~-10~6, LightFixture><2685.013><481.8663><RedLight~17.32051~-10~93, LightFixture><3861.29><339.6354><RedLight~17.32051~-10~28, LightFixture><3540.584><481.8181><RedLight~17.32051~-10~73, LightFixture><4307.808><168.5574><RedLight~17.32051~-10~88, SteamPipe><2469.145><170.6115><-33~76, SteamPipe><2181.307><507.3578><-30~-79, SteamPipe><3067.459><474.9457><-60~-50, SteamPipe><1381.142><513.4716><-2~-81, SteamPipe><1413.396><511.3295><27~-53, WallSteamer><1388.669><199.933><-21~75, SteamPipe><266.6972><603.2827><-3~-77, 
+AmbientSounds: OMNI><so_sfx-deepstonebass.ogg><771.8048><124.9424><0.3804348><1, OMNI><AM_RAIN-QuietThunder.ogg><736.3224><325.9364><0.423913><1, OMNI><MSC-HeavyCreaking.ogg><716.9356><218.5745><0.1521739><0.7847826, OMNI><AM_IND-SuperStructure.ogg><732.6531><490.8787><0.2717391><0.9217392, 
+FadePalette: 35, 0.1956522, 0.1956522, 0.1956522, 0.1956522, 0.1956522
+MorePalette0: 23, 0.4347826, 0.3369565, 0.3043478, 0.2934783, 0.2608696

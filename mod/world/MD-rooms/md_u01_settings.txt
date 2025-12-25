@@ -1,0 +1,21 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 1
+RainIntensity: 0.2391304
+RumbleIntensity: 0.3695652
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04991015
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 1
+Grime: 0.1413043
+Palette: 23
+EffectColorA: 19
+EffectColorB: 1
+Effects: GreenSparks-0.09782609-24-130, BrokenZeroG-0.6521739-30-30, FireFlies-0.1956522-282-85, ElectricDeath-0.2826087-277-142, Darkness-0.6521739-321-281, ZeroG-0.2717391-26-68, Fog-0.5760869-689-343, 
+PlacedObjects: LightFixture><210.4514><571.6227><RedLight~17.32051~-10~0, WallMycelia><331.5582><184.6804><0~100, WallMycelia><596.9999><178><0~100, LightSource><583.9741><100.7572><0.4456704~Environment~-500~112~50~86.60254~0~0~Flash~0.7600867~0, 
+AmbientSounds: OMNI><AM_IND-SuperStructure.ogg><831.6995><647.735><0><1, OMNI><AM_RAIN-RollingThunder.ogg><832.8148><569.3254><0><1, OMNI><AM_RAIN-Rumbles.ogg><832.1821><492.5619><0.3913043><1, SPOT><AM_IND-Midsex02.ogg><747.4349><562.9391><0.4891304><1><442.7234><-7.561085><-213.3553><-13.35534><0><0.6739131, SPOT><MSC-MetalVariety.ogg><733.2553><278.7><0.173913><1><444.5959><-7.639938><-64.35535><-36.35534><0><0.9695653, 
+FadePalette: 10, 0.3369565
+BackgroundOffset: -5000,-5000
+BackgroundType: atc_oe_spire

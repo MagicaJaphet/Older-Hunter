@@ -1,0 +1,8 @@
+Template: NONE
+RumbleIntensity: 0.3913043
+Palette: 10
+EffectColorA: 19
+Effects: BrokenZeroG-0.173913-306-81, ElectricDeath-0.2934783-30-30, ZeroG-0.1956522-20-20, Contrast-0.0326087-40-40, HeatWave-0.5108696-50-50, 
+PlacedObjects: LightSource><1821.087><656.4934><0.08570796~EffectColor1~-1942~-520~-29~-149.3976~0~0~Fade~0.3478274~0, LightSource><-23.60186><517.0201><0.2605823~EffectColor1~2098~-155~50~86.60254~0~0~Fade~0.1956522~0, LightFixture><1501.035><445.764><RedSubmersible~27.32086~233.002~0, LightFixture><425.3616><154.6088><RedSubmersible~17.32051~-10~0, LightFixture><1208.461><908.8027><RedSubmersible~17.32051~-10~0, LightFixture><823.4947><371.5634><RedSubmersible~17.32051~-10~0, SteamPipe><1082.432><772.6106><0~100, SteamPipe><1145.022><763.5511><-45~88, SteamPipe><1191.372><688.8909><27~61, SteamPipe><1282.253><680.05><-21~93, SteamPipe><1143.864><523.2145><-44~26, SteamPipe><1703.947><581.0375><95~59, 
+AmbientSounds: OMNI><AM_IND-DeepHum.ogg><794.0775><423.3988><0.4456522><0.9021739, OMNI><watergurgleloop3.wav><640.8589><493.9177><0.3478261><0.55, OMNI><so_sfx-blackwidow2.ogg><738.5703><597.6623><0.2282609><1, OMNI><SO_IND-HeatDuct.ogg><477.8365><619.6152><0.3478261><1, 
+FadePalette: 27, 0.1521739, 0.1521739

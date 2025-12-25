@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: Flood
+CeilingDrips: 0.7391304
+RainIntensity: 0.8804348
+RumbleIntensity: 0.7826087
+Clouds: 1
+Palette: 23
+Effects: BrokenZeroG-0.1630435-20-20, Contrast-0.01086957-30-30, GreenSparks-0.1521739-40-40, 
+PlacedObjects: LightFixture><2981.921><216.4334><RedLight~17.32051~-10~21, LightFixture><2782.001><421><RedLight~17.32051~-10~100, LightFixture><2347.001><351><RedLight~17.32051~-10~21, LightFixture><2524.001><236><RedLight~17.32051~-10~21, LightFixture><2366><396><RedLight~17.32051~-10~100, LightFixture><1422><436><RedLight~17.32051~-10~21, LightFixture><1095><54><RedLight~17.32051~-10~21, LightFixture><1538><157><RedLight~17.32051~-10~21, LightFixture><399.9999><420><RedLight~17.32051~-10~100, LightFixture><659.9999><357><RedLight~17.32051~-10~21, LightFixture><473.9999><240><RedLight~17.32051~-10~21, WallMycelia><429.4846><396.1994><-95~80, WallMycelia><2122><322><-95~80, WallMycelia><2967.001><170><-95~80, SteamPipe><2703.303><357.5272><13~89, SteamPipe><2843.001><344><-27~93, SteamPipe><908.0009><368.0013><32~69, SteamPipe><1041><344><-27~93, SteamPipe><587.9999><431><-58~41, SteamPipe><636.9999><493><-112~1, 
+AmbientSounds: OMNI><Weird Deep Hole.wav><718.8205><235.8382><0.2282609><1, OMNI><SO_IND-MechHum01.ogg><222.7479><360.55><0.3043478><0.8630434, OMNI><MSC-MetalVariety.ogg><362.8417><421.1222><0.1304348><1, OMNI><AM_RAIN-QuietThunder.ogg><548.2765><548.8018><0.4782609><1, OMNI><SO_WAT-LilDrips.ogg><313.1062><248.861><0.5><1, 
+FadePalette: 8, 0.09782609, 0.09782609, 0.09782609, 0.09782609

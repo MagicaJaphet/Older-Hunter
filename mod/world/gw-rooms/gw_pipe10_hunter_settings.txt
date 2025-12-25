@@ -1,0 +1,5 @@
+CeilingDrips: 1
+Palette: 11
+Effects: Darkness-0.4347826-30-30, SilenceWater-0.5869565-40-40, 
+AmbientSounds: OMNI><so_sfx-underwatersub.ogg><693.5858><500.3193><0><1.430435, OMNI><watergurgleloop3.wav><749.9472><269.4668><0.1413043><0.9021739, OMNI><AM_IND-Factory02.ogg><752.3129><165.0706><0.5><0.4521739, 
+FadePalette: 35, 0.7608696

@@ -1,0 +1,8 @@
+Clouds: 0.5217391
+WaterReflectionAlpha: 0.3152174
+Palette: 11
+EffectColorB: 12
+Effects: LightBurn-0.1304348-30-30, SkyBloom-0.2173913-40-40, WaterViscosity-0.4347826-50-50, DirtyWater-0.1630435-60-60, LethalWater-0-70-70, 
+PlacedObjects: LightBeam><290.8652><2028.602><67~268~322~266~401~-3~-282~-211~0.4543477~1~0~1~None~0~0, 
+AmbientSounds: OMNI><AM_ENV-Outside.ogg><680.6066><475.1395><0.5><1, OMNI><AM_ENV-Forest.ogg><62.60461><97.36267><0.2608696><1, OMNI><AM_ENV-Pasture.ogg><149.8212><248.8131><0.5><1, 
+FadePalette: 35, 0.6195652, 0.6195652, 0.6195652

@@ -1,0 +1,11 @@
+Template: NONE
+Clouds: 0.6847826
+Palette: 11
+EffectColorA: 12
+EffectColorB: 13
+Effects: LightBurn-0.2608696-20-20, 
+PlacedObjects: Corruption><852.3414><1250.372><-114~39, Corruption><268.1405><1299.168><-81~122, Corruption><447.6501><1459.882><-33~39, CorruptionTube><315.6704><1301.105><130~157, CorruptionTube><312.9491><1288.77><586~-17, Corruption><586.9922><561.1998><-415~154, FirecrackerPlant><897.3755><1051.156><0~0~2~3, FirecrackerPlant><849.0551><1034.795><0~0~2~3, 
+AmbientSounds: OMNI><so_wat-openflow.ogg><706.9987><416.3><0.5434783><1, OMNI><AM_ENV-LightWind.ogg><698.931><519.3352><0.5><0.7847826, 
+FadePalette: 35, 0.7173913, 0.7173913, 0.75
+MorePalette0: 9, 0.1413043, 0.1413043, 0.1304348
+MorePalette1: 21, 0.3478261, 0.3369565, 0.3369565

@@ -1,0 +1,8 @@
+Template: NONE
+Palette: 6
+EffectColorA: 0
+EffectColorB: 0
+Effects: Darkness-0.25-158-60, SkyBloom-1-20-20, SkyAndLightBloom-0-92-118, LightBurn-0-177-205, LightRain-0.09782609-30-30, 
+AmbientSounds: OMNI><AM_ENV-LightWind.ogg><696.6022><518.6719><0.5><0.8826087, OMNI><AM_ENV-CityTone.ogg><304.3152><405.8109><0.2282609><1, OMNI><so_wat-rainishdrips.ogg><670.8101><372.3129><0.5><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_82 - trusted component<eA>vol<eB>0.3<eA>prio<eB>0.9021739<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>-1<eA>fadeIn<eB>19.56522<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>670.4079<tB>385.0724<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB>White|Yellow|Rivulet|Artificer|Saint|Spear|Gourmand<tA>pos<tB>347.4079<tB>491.0724<tA>handlePos<tB>-55.35535<tB>-47.35535, Spot<tA>event<tB>StopMusicEvent<eA>songName<eB>NO SONG<eA>prio<eB>1<eA>type<eB>AllSongs<eA>fadeOut<eB>43.478<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>255.4075<tB>412.1773<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB>White|Yellow|Rivulet|Artificer|Saint|Spear|Gourmand<tA>pos<tB>1113.407<tB>198.1773<tA>handlePos<tB>-77.35535<tB>-56.35535, 
+FadePalette: 42, 0.423913, 0.423913, 0.4347826, 0.423913

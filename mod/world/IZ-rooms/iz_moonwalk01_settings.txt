@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: Rain
+CeilingDrips: 1
+Clouds: 1
+Grime: 0.05434782
+Palette: 34
+Effects: BrokenZeroG-0.02173913-20-20, LightRain-0.3478261-30-30, BkgOnlyLightning-0.1304348-40-40, GreenSparks-0.08695652-50-50, Desaturation-0.5108696-60-60, Contrast-0.02173913-70-70, 
+PlacedObjects: LightFixture><4408.653><1543.175><RedLight~17.32051~-10~44, LightFixture><3968.878><1329.979><RedLight~17.32051~-10~10, LightFixture><3690.718><1569.439><RedLight~17.32051~-10~69, LightFixture><3141.844><1463.01><RedLight~17.32051~-10~69, 
+AmbientSounds: OMNI><SO_WAT-RainishDrips.ogg><703.2715><358.9489><0.5><1, SPOT><SO_SFX-DataTrans.ogg><595.3065><456.8006><0.1847826><1><4621.322><1749.969><-164.3553><-90.35535><0><1, SPOT><SO_SFX-Doomsday.ogg><731.1584><282.8779><0.173913><1><4350.077><1558.959><-736.3553><-446.3553><0><1, OMNI><AM_WIN-StrongWnd2.ogg><446.1456><630.6371><0.326087><1, OMNI><MSC-LowGroans.ogg><621.816><116.5612><0.3369565><1, OMNI><AM_RAIN-RollingThunder.ogg><763.2588><574.6998><0.5><1, SPOT><MSC-UnrelentingBreakage.ogg><715.8536><190.8863><0.25><1><2077.854><1818.887><-35.35534><-35.35534><0><1, OMNI><rwtw_heavyrain_loop.ogg><350.3882><276.8945><0.1630435><1, 
+FadePalette: 10, 0.6630435, 0.6630435, 0.6630435, 0.6630435, 0.6630435, 0.6956522, 0.6956522, 0.6847826, 0.75, 0.7934783
+MorePalette0: 23, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.2065217
